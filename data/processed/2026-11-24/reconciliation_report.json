@@ -1,0 +1,107 @@
+{
+  "target_date": "2026-11-24",
+  "tz": "Europe/Madrid",
+  "total_tenders": 620,
+  "by_region": {
+    "Andalucía": 24,
+    "Cataluña": 131,
+    "Comunidad de Madrid": 6,
+    "Galicia": 6,
+    "Navarra": 4,
+    "PLACSP (Estatal/Adheridas)": 414,
+    "País Vasco": 35
+  },
+  "by_source": {
+    "placsp_1044": 161,
+    "catalunya_socrata": 47,
+    "placsp_643": 412
+  },
+  "feeds": {
+    "placsp_643": {
+      "source": "placsp_643",
+      "root_url": "https://contrataciondelestado.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3.atom",
+      "pages_fetched": 31,
+      "pages_from_cache": 30,
+      "raw_entries_seen": 15148,
+      "unique_tenders": 13471,
+      "min_updated_seen": "2026-11-23T12:48:28.034000+01:00",
+      "max_updated_seen": "2026-11-30T20:07:41.554000+01:00",
+      "reached_cutoff": true,
+      "stopped_reason": "cutoff_plus_buffer"
+    },
+    "placsp_1044": {
+      "source": "placsp_1044",
+      "root_url": "https://contrataciondelestado.es/sindicacion/sindicacion_1044/PlataformasAgregadasSinMenores.atom",
+      "pages_fetched": 15,
+      "pages_from_cache": 14,
+      "raw_entries_seen": 6913,
+      "unique_tenders": 5899,
+      "min_updated_seen": "2026-11-22T09:11:00.903000+01:00",
+      "max_updated_seen": "2026-12-01T02:00:04.334000+01:00",
+      "reached_cutoff": true,
+      "stopped_reason": "cutoff_plus_buffer"
+    },
+    "madrid_atom": {
+      "source": "madrid_atom",
+      "root_url": "https://contratos-publicos.comunidad.madrid/feed/licitaciones2",
+      "pages_fetched": 27,
+      "pages_from_cache": 26,
+      "raw_entries_seen": 810,
+      "unique_tenders": 809,
+      "min_updated_seen": "2026-11-23T07:50:29+01:00",
+      "max_updated_seen": "2026-12-01T19:28:28+01:00",
+      "reached_cutoff": true,
+      "stopped_reason": "cutoff_plus_buffer"
+    },
+    "catalunya_socrata": {
+      "source": "catalunya_socrata",
+      "raw_rows": 257,
+      "excluded_rows": 4,
+      "tenders_extracted": 124
+    },
+    "navarra_ckan": {
+      "source": "navarra_ckan",
+      "raw_rows": 1802,
+      "excluded_rows": 0,
+      "tenders_extracted": 0
+    }
+  },
+  "kept_before_reconciliation": {
+    "placsp_643": 414,
+    "placsp_1044": 162,
+    "madrid_atom": 6,
+    "catalunya_socrata": 124,
+    "navarra_ckan": 0
+  },
+  "exclusions_by_reason": {
+    "anuncio_previo_PRE": 65,
+    "exclusion_por_titulo_menor_encargo_consulta": 2
+  },
+  "reconciliation": {
+    "catalunya_enriched": 77,
+    "catalunya_added": 47,
+    "madrid_enriched": 6,
+    "madrid_added": 0,
+    "navarra_enriched": 0,
+    "navarra_added": 0,
+    "placsp_643_1044_overlap": 1
+  },
+  "doue_edge_cases": [
+    {
+      "expediente": "PcPG/2026/829643",
+      "source": "placsp_1044",
+      "region": "Galicia",
+      "first_cn_date": "2026-11-23",
+      "first_perfil_cn_date": "2026-11-24",
+      "title": "AMT-2027-0017: Servicio de evolución, mantenimiento y soporte técnico especializado del sistema de gestión de toponímia."
+    },
+    {
+      "expediente": "PcPG/2026/829642",
+      "source": "placsp_1044",
+      "region": "Galicia",
+      "first_cn_date": "2026-11-23",
+      "first_perfil_cn_date": "2026-11-24",
+      "title": "AB-ASS1-26-071. Servicio de soporte de segundo nivel de las aplicaciones informáticas gestionadas en él Área Sanitario de Santiago de Compostela y Barbanza"
+    }
+  ]
+}

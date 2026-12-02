@@ -1,0 +1,412 @@
+{
+  "date": "2026-11-24",
+  "approved_candidates": 7,
+  "expedientes_count": 6,
+  "has_missing_docs": false,
+  "has_scanned_docs": false,
+  "has_captcha_blocked": false,
+  "expedientes": [
+    {
+      "expediente": "006_26001719",
+      "sanitized": "006_26001719",
+      "region": "Cataluña",
+      "captcha_blocked": false,
+      "missing_docs": [],
+      "bundle_path": "/home/fabio/projects/licitaciones/data/processed/2026-11-24/pliegos_extracted/006_26001719.json",
+      "documents": [
+        {
+          "doc_type": "PCAP",
+          "filename": "006_26001719_PCAP.pdf",
+          "file_format": "pdf",
+          "page_count": 65,
+          "total_chars": 174633,
+          "scanned_pages": [],
+          "is_scanned": false,
+          "extraction_warning": null
+        },
+        {
+          "doc_type": "PPT",
+          "filename": "006_26001719_PPT.pdf",
+          "file_format": "pdf",
+          "page_count": 23,
+          "total_chars": 55144,
+          "scanned_pages": [],
+          "is_scanned": false,
+          "extraction_warning": null
+        },
+        {
+          "doc_type": "ANEXO",
+          "filename": "006_26001719_DEUC.pdf",
+          "file_format": "pdf",
+          "page_count": 23,
+          "total_chars": 28424,
+          "scanned_pages": [],
+          "is_scanned": false,
+          "extraction_warning": null
+        },
+        {
+          "doc_type": "ANEXO",
+          "filename": "006_26001719_DEUC.xml",
+          "file_format": "xml",
+          "page_count": 0,
+          "total_chars": 0,
+          "scanned_pages": [],
+          "is_scanned": false,
+          "extraction_warning": "Formato no soportado para extracción de texto: xml"
+        },
+        {
+          "doc_type": "ANEXO",
+          "filename": "006_26001719_InformeNecessitat.pdf",
+          "file_format": "pdf",
+          "page_count": 22,
+          "total_chars": 57867,
+          "scanned_pages": [],
+          "is_scanned": false,
+          "extraction_warning": null
+        }
+      ]
+    },
+    {
+      "expediente": "CONMIX-0310/2026",
+      "sanitized": "CONMIX-0310_2026",
+      "region": "Cataluña",
+      "captcha_blocked": false,
+      "missing_docs": [],
+      "bundle_path": "/home/fabio/projects/licitaciones/data/processed/2026-11-24/pliegos_extracted/CONMIX-0310_2026.json",
+      "documents": [
+        {
+          "doc_type": "PCAP",
+          "filename": "PCAP_dilignciat.pdf",
+          "file_format": "pdf",
+          "page_count": 63,
+          "total_chars": 141101,
+          "scanned_pages": [],
+          "is_scanned": false,
+          "extraction_warning": null
+        },
+        {
+          "doc_type": "PPT",
+          "filename": "Plec_prescripcions_t_cniques_dilig.pdf",
+          "file_format": "pdf",
+          "page_count": 47,
+          "total_chars": 99675,
+          "scanned_pages": [],
+          "is_scanned": false,
+          "extraction_warning": null
+        },
+        {
+          "doc_type": "ANEXO",
+          "filename": "Anunci_de_licitaci_.pdf",
+          "file_format": "pdf",
+          "page_count": 8,
+          "total_chars": 20228,
+          "scanned_pages": [],
+          "is_scanned": false,
+          "extraction_warning": null
+        },
+        {
+          "doc_type": "ANEXO",
+          "filename": "Informe_de_necessitats.pdf",
+          "file_format": "pdf",
+          "page_count": 17,
+          "total_chars": 40414,
+          "scanned_pages": [],
+          "is_scanned": false,
+          "extraction_warning": null
+        }
+      ]
+    },
+    {
+      "expediente": "CONTR/2026/0000000550",
+      "sanitized": "CONTR_2026_0000000550",
+      "region": "Cataluña",
+      "captcha_blocked": false,
+      "missing_docs": [],
+      "bundle_path": "/home/fabio/projects/licitaciones/data/processed/2026-11-24/pliegos_extracted/CONTR_2026_0000000550.json",
+      "documents": [
+        {
+          "doc_type": "PCAP",
+          "filename": "POS159-26_Plec_Administratiu.pdf",
+          "file_format": "pdf",
+          "page_count": 63,
+          "total_chars": 145112,
+          "scanned_pages": [],
+          "is_scanned": false,
+          "extraction_warning": null
+        },
+        {
+          "doc_type": "PPT",
+          "filename": "POS159-26_Plec_T_cnic.pdf",
+          "file_format": "pdf",
+          "page_count": 12,
+          "total_chars": 29883,
+          "scanned_pages": [],
+          "is_scanned": false,
+          "extraction_warning": null
+        },
+        {
+          "doc_type": "ANEXO",
+          "filename": "POS159-26_Annex_2_Plec_t_cnic.pdf",
+          "file_format": "pdf",
+          "page_count": 4,
+          "total_chars": 5071,
+          "scanned_pages": [
+            1
+          ],
+          "is_scanned": false,
+          "extraction_warning": null
+        },
+        {
+          "doc_type": "ANEXO",
+          "filename": "ANNEX 1A_Condicions per participar.docx",
+          "file_format": "docx",
+          "page_count": 1,
+          "total_chars": 4721,
+          "scanned_pages": [],
+          "is_scanned": false,
+          "extraction_warning": null
+        },
+        {
+          "doc_type": "ANEXO",
+          "filename": "ANNEX 1C_Declaració de vincles.docx",
+          "file_format": "docx",
+          "page_count": 1,
+          "total_chars": 1406,
+          "scanned_pages": [],
+          "is_scanned": false,
+          "extraction_warning": null
+        },
+        {
+          "doc_type": "ANEXO",
+          "filename": "ANNEX 2 Oferta econòmica.docx",
+          "file_format": "docx",
+          "page_count": 1,
+          "total_chars": 1208,
+          "scanned_pages": [],
+          "is_scanned": false,
+          "extraction_warning": null
+        },
+        {
+          "doc_type": "ANEXO",
+          "filename": "ANNEX 2 Oferta tècnica.docx",
+          "file_format": "docx",
+          "page_count": 1,
+          "total_chars": 1216,
+          "scanned_pages": [],
+          "is_scanned": false,
+          "extraction_warning": null
+        },
+        {
+          "doc_type": "ANEXO",
+          "filename": "ANNEX 5_Model d'aval.docx",
+          "file_format": "docx",
+          "page_count": 1,
+          "total_chars": 1527,
+          "scanned_pages": [],
+          "is_scanned": false,
+          "extraction_warning": null
+        },
+        {
+          "doc_type": "ANEXO",
+          "filename": "ANNEX 6_Assegurança de caució.docx",
+          "file_format": "docx",
+          "page_count": 1,
+          "total_chars": 1862,
+          "scanned_pages": [],
+          "is_scanned": false,
+          "extraction_warning": null
+        },
+        {
+          "doc_type": "ANEXO",
+          "filename": "ANNEX 8_Retenció en factura.docx",
+          "file_format": "docx",
+          "page_count": 1,
+          "total_chars": 604,
+          "scanned_pages": [],
+          "is_scanned": false,
+          "extraction_warning": null
+        },
+        {
+          "doc_type": "ANEXO",
+          "filename": "POS159-26_Esmena_PCAP_-_signed.pdf",
+          "file_format": "pdf",
+          "page_count": 2,
+          "total_chars": 2648,
+          "scanned_pages": [],
+          "is_scanned": false,
+          "extraction_warning": null
+        },
+        {
+          "doc_type": "ANEXO",
+          "filename": "POS159-26_Informe_de_necessitat_i_mem_ria_justificativa_-_signed.pdf",
+          "file_format": "pdf",
+          "page_count": 12,
+          "total_chars": 34749,
+          "scanned_pages": [],
+          "is_scanned": false,
+          "extraction_warning": null
+        }
+      ]
+    },
+    {
+      "expediente": "PR-2027-50",
+      "sanitized": "PR-2027-50",
+      "region": "Cataluña",
+      "captcha_blocked": false,
+      "missing_docs": [],
+      "bundle_path": "/home/fabio/projects/licitaciones/data/processed/2026-11-24/pliegos_extracted/PR-2027-50.json",
+      "documents": [
+        {
+          "doc_type": "PCAP",
+          "filename": "50_PCAP_S.pdf",
+          "file_format": "pdf",
+          "page_count": 49,
+          "total_chars": 145563,
+          "scanned_pages": [],
+          "is_scanned": false,
+          "extraction_warning": null
+        },
+        {
+          "doc_type": "PPT",
+          "filename": "50_PPT_S.pdf",
+          "file_format": "pdf",
+          "page_count": 5,
+          "total_chars": 11354,
+          "scanned_pages": [],
+          "is_scanned": false,
+          "extraction_warning": null
+        },
+        {
+          "doc_type": "ANEXO",
+          "filename": "50_Inf_complementari_S.pdf",
+          "file_format": "pdf",
+          "page_count": 3,
+          "total_chars": 7758,
+          "scanned_pages": [],
+          "is_scanned": false,
+          "extraction_warning": null
+        },
+        {
+          "doc_type": "ANEXO",
+          "filename": "50_Inf_Jus_S.pdf",
+          "file_format": "pdf",
+          "page_count": 8,
+          "total_chars": 20728,
+          "scanned_pages": [],
+          "is_scanned": false,
+          "extraction_warning": null
+        }
+      ]
+    },
+    {
+      "expediente": "2026000129/SERV/HAC",
+      "sanitized": "2026000129_SERV_HAC",
+      "region": "PLACSP (Estatal/Adheridas)",
+      "captcha_blocked": false,
+      "missing_docs": [],
+      "bundle_path": "/home/fabio/projects/licitaciones/data/processed/2026-11-24/pliegos_extracted/2026000129_SERV_HAC.json",
+      "documents": [
+        {
+          "doc_type": "PCAP",
+          "filename": "PCAP.pdf",
+          "file_format": "pdf",
+          "page_count": 33,
+          "total_chars": 76963,
+          "scanned_pages": [],
+          "is_scanned": false,
+          "extraction_warning": null
+        },
+        {
+          "doc_type": "PPT",
+          "filename": "PPT.pdf",
+          "file_format": "pdf",
+          "page_count": 44,
+          "total_chars": 105018,
+          "scanned_pages": [],
+          "is_scanned": false,
+          "extraction_warning": null
+        },
+        {
+          "doc_type": "ANEXO",
+          "filename": "Dec_Responsable.doc",
+          "file_format": "doc",
+          "page_count": 0,
+          "total_chars": 0,
+          "scanned_pages": [],
+          "is_scanned": false,
+          "extraction_warning": "Formato binario legado .doc (OLE); omitida extracción de texto."
+        },
+        {
+          "doc_type": "ANEXO",
+          "filename": "Anexo_II.doc",
+          "file_format": "doc",
+          "page_count": 0,
+          "total_chars": 0,
+          "scanned_pages": [],
+          "is_scanned": false,
+          "extraction_warning": "Formato binario legado .doc (OLE); omitida extracción de texto."
+        },
+        {
+          "doc_type": "ANEXO",
+          "filename": "Mod_Proposicion.doc",
+          "file_format": "doc",
+          "page_count": 0,
+          "total_chars": 0,
+          "scanned_pages": [],
+          "is_scanned": false,
+          "extraction_warning": "Formato binario legado .doc (OLE); omitida extracción de texto."
+        }
+      ]
+    },
+    {
+      "expediente": "310/26",
+      "sanitized": "310_26",
+      "region": "PLACSP (Estatal/Adheridas)",
+      "captcha_blocked": false,
+      "missing_docs": [],
+      "bundle_path": "/home/fabio/projects/licitaciones/data/processed/2026-11-24/pliegos_extracted/310_26.json",
+      "documents": [
+        {
+          "doc_type": "PCAP",
+          "filename": "Pliego_de_clausulas_administrativas_particulares.pdf",
+          "file_format": "pdf",
+          "page_count": 38,
+          "total_chars": 105608,
+          "scanned_pages": [],
+          "is_scanned": false,
+          "extraction_warning": null
+        },
+        {
+          "doc_type": "PPT",
+          "filename": "Pliego_de_prescripciones_tecnicas.pdf",
+          "file_format": "pdf",
+          "page_count": 6,
+          "total_chars": 15880,
+          "scanned_pages": [],
+          "is_scanned": false,
+          "extraction_warning": null
+        },
+        {
+          "doc_type": "ANEXO",
+          "filename": "Cuadro_de_caracteristicas.pdf",
+          "file_format": "pdf",
+          "page_count": 19,
+          "total_chars": 25377,
+          "scanned_pages": [],
+          "is_scanned": false,
+          "extraction_warning": null
+        },
+        {
+          "doc_type": "ANEXO",
+          "filename": "Anexos.pdf",
+          "file_format": "pdf",
+          "page_count": 2,
+          "total_chars": 1587,
+          "scanned_pages": [],
+          "is_scanned": false,
+          "extraction_warning": null
+        }
+      ]
+    }
+  ]
+}

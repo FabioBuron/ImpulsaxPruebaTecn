@@ -1,0 +1,565 @@
+[
+  {
+    "candidate_id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997736",
+    "expediente": "006_26001719",
+    "organo_contratacion": "Institut de Cultura de Barcelona",
+    "titulo_castellano": "Servicio de oficina técnica especializada en la planificación, coordinación y seguimiento de proyectos web, aplicaciones y otros servicios digitales dirigidos a la ciudadanía, y apoyo a la definición de soluciones tecnológicas en el ámbito digital, con medidas de contratación pública sostenible",
+    "titulo_original": "Les prestacions consisteixen en el servei d’oficina tècnica especialitzada per donar suport a la planificació, coordinació i seguiment dels projectes web impulsats per l’Institut de Cultura de Barcelona (ICUB), així com per aportar capacitat d’anàlisi i suport tècnic en la definició de solucions tecnològiques en l’àmbit digital.",
+    "lote_id": null,
+    "lote_titulo": null,
+    "enlace_directo": "https://contractaciopublica.cat/ca/detall-publicacio/11d02b68-ffda-455e-9986-2ff66b62ef0f/300946888",
+    "estado": "PUB",
+    "ccaa_plataforma": "Cataluña (PSCP / PLACSP 1044)",
+    "aviso_supera_70k_con_iva": true,
+    "incluida_en_informe_final": true,
+    "motivo_exclusion_post_ppt": null,
+    "decision_ppt_nota": "Incluida tras lectura del PPT: oficina técnica web (Drupal 10+, coordinación de proyectos digitales, Festival Grec, definición de arquitecturas y requerimientos), sin ejecución directa de código pero con fuerte componente de ingeniería y gobernanza de soluciones digitales. Se mantiene aviso ⚠️ >70k con IVA (PBL sin IVA 57.953,80 € < 70.000 €, PBL con IVA 70.124,10 € >= 70.000 €).",
+    "que_piden": {
+      "resumen_objeto": "Servicio de oficina técnica especializada para dar soporte a la planificación, coordinación global y seguimiento de los proyectos web y digitales impulsados por el Institut de Cultura de Barcelona (ICUB) —incluido el proyecto web del Festival Grec—, así como aportar análisis y apoyo técnico en la definición y validación de soluciones tecnológicas alineadas con los estándares municipales (Drupal, IMI/IMBIT, Microsoft 365/Planner), sin incluir desarrollos directos.",
+      "trabajos_concretos": [
+        "Coordinación global y seguimiento operativo de proyectos web (Festival Grec y aprox. 3 proyectos web adicionales/año) mediante herramientas de Microsoft 365 (Planner o equivalentes), con reporting mensual mínimo.",
+        "Análisis de necesidades, definición de requerimientos, arquitecturas conceptuales y validación de soluciones tecnológicas compatibles con el CMS Drupal vigente.",
+        "Apoyo técnico al responsable del contrato en el seguimiento, control y validación del contrato de mantenimiento web y coordinación con proveedores externos y áreas municipales (IMI/IMBIT)."
+      ],
+      "citas": [
+        "006_26001719_PCAP.pdf, Cláusula 1.1.1, p. 3",
+        "006_26001719_PPT.pdf, Apartados 1 y 3.1-3.6, pp. 1 y 3-7"
+      ]
+    },
+    "cuanto_pagan": {
+      "pbl_sin_iva": 57953.8,
+      "tipo_iva_pct": 21.0,
+      "pbl_con_iva": 70124.1,
+      "vec": 278178.24,
+      "duracion": "1 año a partir del 1 de enero de 2027 o desde el acta de inicio si es posterior (precios unitarios máximos: 66,44 €/h ingeniero sénior/coordinador [545 h/año] y 27,18 €/h ingeniero júnior [800 h/año], sin IVA; presupuesto limitativo DA 33ª LCSP).",
+      "prorrogas": "Hasta 3 años adicionales (más prórroga extraordinaria de hasta 9 meses conforme art. 29.4 LCSP si no se ha formalizado nuevo contrato; modificaciones previstas de hasta el 20 % anual).",
+      "forma_pago": "Factura electrónica mensual correspondiente a las prestaciones ejecutadas en el mes, revisada y conformada en un plazo máximo de 10 días naturales.",
+      "citas": [
+        "006_26001719_PCAP.pdf, Carátula p. 1, Cláusulas 2.1-2.2 pp. 4-6, Cláusula 3 pp. 7, Cláusula 17.4 p. 28, Cláusula 21.1 p. 34"
+      ]
+    },
+    "baremo": {
+      "puntuacion_maxima_declarada": 100.0,
+      "criterios": [
+        {
+          "criterio": "Criterio B1. Propuesta metodológica y de organización del servicio",
+          "puntos": 15.0,
+          "tipo": "juicio_valor",
+          "como_se_calcula": "Plan de trabajo (máx. 15 págs. PDF): definición de metodología (6 pts), organización y reparto de tareas (5 pts) y adaptación al contexto ICUB (4 pts), valorados según escala Excelente 100 % / Muy buena 80 % / Buena 60 % / Aceptable 40 % / Insuficiente 0 %.",
+          "cita": "006_26001719_PCAP.pdf, Cláusulas 10.1, 10.3 y 10.3.1, pp. 17-19"
+        },
+        {
+          "criterio": "Criterio B2. Propuesta de coordinación y gobernanza del servicio",
+          "puntos": 15.0,
+          "tipo": "juicio_valor",
+          "como_se_calcula": "Modelo de gobernanza y toma de decisiones (5 pts), coordinación entre agentes (5 pts) y gestión de dependencias entre proyectos (5 pts), con la misma escala porcentual.",
+          "cita": "006_26001719_PCAP.pdf, Cláusula 10.3.2, pp. 19-20"
+        },
+        {
+          "criterio": "Criterio B3. Propuesta técnica en definición de soluciones digitales",
+          "puntos": 15.0,
+          "tipo": "juicio_valor",
+          "como_se_calcula": "Capacidad de análisis de necesidades y requerimientos (5 pts), criterios técnicos de escalabilidad/mantenibilidad/interoperabilidad (6 pts) e integración en el ecosistema municipal (4 pts).",
+          "cita": "006_26001719_PCAP.pdf, Cláusula 10.3.3, p. 20"
+        },
+        {
+          "criterio": "Criterio C1. Oferta económica (precio/hora ingeniero sénior: 15 pts; precio/hora ingeniero júnior: 10 pts)",
+          "puntos": 25.0,
+          "tipo": "automatico",
+          "como_se_calcula": "Fórmula lineal proporcional por cada precio unitario (máx. 66,44 €/h sénior y 27,18 €/h júnior) respecto al mejor precio unitario admisible.",
+          "cita": "006_26001719_PCAP.pdf, Cláusula 10.4.1, p. 21"
+        },
+        {
+          "criterio": "Criterio C2. Mejora en los mecanismos de seguimiento de los proyectos",
+          "puntos": 10.0,
+          "tipo": "automatico",
+          "como_se_calcula": "Declaración responsable de compromiso: sistema avanzado de indicadores/KPIs (5 pts) + mecanismos automatizados de monitorización/dashboards integrados (5 pts).",
+          "cita": "006_26001719_PCAP.pdf, Cláusula 10.4.2, pp. 21-22"
+        },
+        {
+          "criterio": "Criterio C3. Mejora en la periodicidad y detalle del reporting",
+          "puntos": 10.0,
+          "tipo": "automatico",
+          "como_se_calcula": "Incremento de frecuencia sobre el mínimo mensual: informe quincenal adicional (3 pts) o semanal adicional (5 pts); más informes ejecutivos con análisis de riesgos y desviaciones (5 pts).",
+          "cita": "006_26001719_PCAP.pdf, Cláusula 10.4.3, p. 22"
+        },
+        {
+          "criterio": "Criterio C4. Mejora en la gestión de riesgos e incidencias",
+          "puntos": 10.0,
+          "tipo": "automatico",
+          "como_se_calcula": "Sistema estructurado de clasificación y priorización (3 pts) + procedimientos documentados de respuesta y escalado (3 pts) + registro y trazabilidad integrado en herramientas corporativas (4 pts).",
+          "cita": "006_26001719_PCAP.pdf, Cláusula 10.4.4, p. 22"
+        }
+      ],
+      "formula_precio_literal": "((Preu unitari màx. - preu unitari ofert) / (preu unitari màx - millor preu unitari ofert)) × Punts màx = Puntuació resultant [aplicada separadamente a Precio/hora ingeniero sénior (máx. 66,44 €/h, 15 pts) y Precio/hora ingeniero júnior (máx. 27,18 €/h, 10 pts)].",
+      "criterio_anormalidad_baja_temeraria": "Diferencial del 10 % por debajo de la media aritmética de las ofertas presentadas o, en caso de un único licitador, baja superior al 20 % respecto al presupuesto neto de licitación; exclusión si los precios unitarios salariales resultan inferiores al precio de mercado (Cláusula 10.6-10.7).",
+      "citas": [
+        "006_26001719_PCAP.pdf, Cláusula 10, pp. 17-23",
+        "006_26001719_InformeNecessitat.pdf, Apartado 11, p. 17"
+      ]
+    },
+    "cierre": {
+      "fecha_hora_cierre": "2026-12-28 12:00:00 (Europe/Madrid)",
+      "medio_presentacion": "Exclusivamente electrónica a través del Portal de Contratación Electrónica del Ayuntamiento de Barcelona (https://seuelectronica.ajuntament.barcelona.cat/licitacioelectronica) en tres sobres (A, B y C).",
+      "citas": [
+        "006_26001719_PCAP.pdf, Cláusulas 8.1 y 9.6-9.8, pp. 10 y 14",
+        "PSCP JSON (dataTerminiPresentacioOSolicitud: 2026-12-28T11:00:00.000Z)"
+      ]
+    }
+  },
+  {
+    "candidate_id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997668",
+    "expediente": "CONMIX-0310/2026",
+    "organo_contratacion": "Ajuntament de Reus",
+    "titulo_castellano": "Suministro de un sistema de digitalización y clasificación automática de documentos del archivo en papel de recursos humanos (RRHH) y de un chatbot para el espacio laboral",
+    "titulo_original": "L’objecte del contracte és el subministrament d’un sistema de digitalització i classificació automàtica de documents de l’arxiu en paper de recursos humans (RRHH) i d’un xatbot per l’espai laboral.",
+    "lote_id": null,
+    "lote_titulo": null,
+    "enlace_directo": "https://contractaciopublica.cat/ca/detall-publicacio/d1a0b606-81fb-462d-b1c7-4766eb3b33f6/300948441",
+    "estado": "PUB",
+    "ccaa_plataforma": "Cataluña (PSCP / PLACSP 1044)",
+    "aviso_supera_70k_con_iva": false,
+    "incluida_en_informe_final": true,
+    "motivo_exclusion_post_ppt": null,
+    "decision_ppt_nota": null,
+    "que_piden": {
+      "resumen_objeto": "Contrato mixto de suministro y servicios para implantar un sistema en la nube (ENS categoría media) de digitalización, OCR y clasificación automática mediante IA de ~3.500 expedientes de RRHH (120.000 hojas) con firma por sello de órgano vía API REST y cumplimiento ENI, más un asistente virtual/chatbot con IA Generativa instalado on-premise en el portal del empleado (epsilon RH) de la intranet municipal.",
+      "trabajos_concretos": [
+        "Sistema de digitalización y clasificación automática en la nube con agente de ingesta desde carpeta de red, OCR + modelos IA para corte automático de expedientes, interfaz de validación asistida, firma electrónica vía WS API REST municipal y exportación SQL/JSON conforme al ENI, más 1 año de soporte y consumo cloud/IA.",
+        "Asistente virtual web / chatbot conversacional basado en IA Generativa instalado on-premise en la intranet municipal (epsilon RH de Grupo Castilla) para consultas sobre normativa, instrucciones y convenio laboral.",
+        "Integración SSO con IAM municipal y Directorio Activo, formación y plan de retorno/borrado de datos al finalizar el servicio en la nube."
+      ],
+      "citas": [
+        "PCAP_dilignciat.pdf, Quadre de Característiques Apartat A, p. 4",
+        "Plec_prescripcions_t_cniques_dilig.pdf, Apartats 1-6 y 22, pp. 4-13 y 41-42"
+      ]
+    },
+    "cuanto_pagan": {
+      "pbl_sin_iva": 28181.76,
+      "tipo_iva_pct": 21.0,
+      "pbl_con_iva": 34099.93,
+      "vec": 33818.11,
+      "duracion": "1 año y 6 meses desde el día siguiente a la formalización (máximo 6 meses para suministro/implantación de ambos sistemas + 1 año de soporte, mantenimiento y servicio en la nube).",
+      "prorrogas": "No se contemplan prórrogas (VEC incluye 20 % de posibles modificaciones = 5.636,35 € sin IVA).",
+      "forma_pago": "Facturación electrónica (formato Facturae con NIO y nº de expediente): implantación de cada sistema tras el acta de recepción conforme; soporte y mantenimiento en la nube trimestralmente a servicios prestados. Pago dentro de los plazos del art. 198 LCSP (máx. 30 días aprobación + 30 días pago).",
+      "citas": [
+        "PCAP_dilignciat.pdf, Apartat B, pp. 5-7, Cláusula 27, pp. 40-41",
+        "Plec_prescripcions_t_cniques_dilig.pdf, Apartats 3, 17 y 18, pp. 4-5 y 35",
+        "Anunci_de_licitaci_.pdf, Apartat 2.1.j, p. 3"
+      ]
+    },
+    "baremo": {
+      "puntuacion_maxima_declarada": 100.0,
+      "criterios": [
+        {
+          "criterio": "1. Precio suministro e instalación sistema de digitalización y clasificación automática de RRHH (máx. 18.798,50 € sin IVA)",
+          "puntos": 67.0,
+          "tipo": "automatico",
+          "como_se_calcula": "Fórmula proporcional directa sobre la baja respecto al importe máximo de licitación: Pi = Pmax * (IMax - Ov) / (IMax - Om).",
+          "cita": "PCAP_dilignciat.pdf, Quadre Apartat H, p. 13"
+        },
+        {
+          "criterio": "2. Precio suministro e instalación sistema Asistente Virtual web o Chatbot conversacional (máx. 3.759,70 € sin IVA)",
+          "puntos": 13.0,
+          "tipo": "automatico",
+          "como_se_calcula": "Fórmula proporcional directa sobre la baja respecto al importe máximo de licitación: Pi = Pmax * (IMax - Ov) / (IMax - Om).",
+          "cita": "PCAP_dilignciat.pdf, Quadre Apartat H, p. 13"
+        },
+        {
+          "criterio": "3. Precio de soporte y mantenimiento y del servicio en la nube (máx. 5.623,56 € sin IVA)",
+          "puntos": 20.0,
+          "tipo": "automatico",
+          "como_se_calcula": "Fórmula proporcional directa sobre la baja respecto al importe máximo de licitación: Pi = Pmax * (IMax - Ov) / (IMax - Om).",
+          "cita": "PCAP_dilignciat.pdf, Quadre Apartat H, p. 13"
+        }
+      ],
+      "formula_precio_literal": "Pi = Pmax * (IMax – Ov) / (IMax – Om), donde Pmax = puntuación máxima del criterio, Pi = puntuación del licitador, Om = importe total más bajo ofertado (IVA excl.), Ov = importe total del licitador que se valora (IVA excl.), IMax = importe máximo de licitación (IVA excl.). Redondeo a dos decimales.",
+      "criterio_anormalidad_baja_temeraria": "Sobre el precio global ofertado: 1 licitador: inferior en >25 puntos porcentuales al PBL; 2 licitadores: inferior en >20 puntos porcentuales a la otra oferta; 3 licitadores: inferior en >10 puntos porcentuales a la media aritmética (excluyendo la oferta superior en >10 p.p. a la media); >=4 licitadores: inferior en >10 p.p. a la media recalculada sin ofertas >10 p.p. sobre la media (mínimo sobre las 3 de menor cuantía).",
+      "citas": [
+        "PCAP_dilignciat.pdf, Quadre Apartats H e I, pp. 13 y 15"
+      ]
+    },
+    "cierre": {
+      "fecha_hora_cierre": "2026-12-09 23:59:00 (Europe/Madrid)",
+      "medio_presentacion": "Exclusivamente electrónica (Sobre Único electrónico en PDF firmado electrónicamente) a través de eLicita / Perfil de Contratante del Ayuntamiento de Reus en la PSCP (https://contractaciopublica.gencat.cat).",
+      "citas": [
+        "PCAP_dilignciat.pdf, Cláusula 11, pp. 27-28",
+        "Anunci_de_licitaci_.pdf, Apartat 4.2, p. 8",
+        "PSCP JSON (dataTerminiPresentacioOSolicitud: 2026-12-09T22:59:00.000Z)"
+      ]
+    }
+  },
+  {
+    "candidate_id": "catalunya:CONTR/2026/0000000550",
+    "expediente": "CONTR/2026/0000000550",
+    "organo_contratacion": "Ferrocarrils de la Generalitat de Catalunya",
+    "titulo_castellano": "Servicio de analítica de rendimiento de sitios web, aplicaciones y tiendas en línea de los negocios turísticos de FGC (ref. POS159/26)",
+    "titulo_original": "Servei d’analítica de rendiment de llocs web, aplicacions i botigues en línia dels negocis turístics d'FGC (ref. POS159/26)",
+    "lote_id": null,
+    "lote_titulo": null,
+    "enlace_directo": "https://contractaciopublica.cat/ca/detall-publicacio/8a694412-474c-415a-8f12-49c302358fb4/300948025",
+    "estado": "ANUNCI DE LICITACIÓ",
+    "ccaa_plataforma": "Cataluña (PSCP)",
+    "aviso_supera_70k_con_iva": false,
+    "incluida_en_informe_final": true,
+    "motivo_exclusion_post_ppt": null,
+    "decision_ppt_nota": "Afectado por POS159-26_Esmena_PCAP_-_signed.pdf: sustituye 'Looker Studio' por 'Google Data Studio' y amplía la acreditación de certificaciones (Google o terceros) en solvencia (Anexo 1B) y baremo (Anexo 4, punto 2.3).",
+    "que_piden": {
+      "resumen_objeto": "Servicio integral de monitorización y analítica de rendimiento de los sitios web, apps móviles (Android/iOS Pirineu365) y tiendas e-commerce de FGC Turisme (contratación conjunta FGC 25.800 €, Vallter 1.800 € y AMSA 2.400 € sin IVA), incluyendo mantenimiento y evolutivos del plan de medición en Google Analytics 4 y Google Tag Manager, cuadros de mando (Google Data Studio/Looker Studio, Power BI y BigQuery) y sistema de gestión de consentimiento de cookies.",
+      "trabajos_concretos": [
+        "Fase 1 (auditoría inicial, máx. 2 meses): auditoría del plan de medición actual, cuadros de mando y sistema de gestión de consentimiento de cookies (CMP) en todos los dominios y subdominios.",
+        "Fase 2 (evolutivo y mantenimiento hasta fin de contrato): filtros, dimensiones y métricas personalizadas en GA4, ecommerce mejorado y capas de datos, conexión BigQuery y dashboards en Google Data Studio y Power BI.",
+        "Implementación y gestión delegada de licencias de herramienta de consentimiento de cookies (CMP) y consultoría especializada en analítica digital y compliance RGPD/LOPD."
+      ],
+      "citas": [
+        "POS159-26_Plec_Administratiu.pdf, Quadre Apartats A y B.2, pp. 2 y 4",
+        "POS159-26_Plec_T_cnic.pdf, Apartados 1-3.2, pp. 3-6",
+        "POS159-26_Esmena_PCAP_-_signed.pdf, pp. 1-2"
+      ]
+    },
+    "cuanto_pagan": {
+      "pbl_sin_iva": 30000.0,
+      "tipo_iva_pct": 21.0,
+      "pbl_con_iva": 36300.0,
+      "vec": 36000.0,
+      "duracion": "Desde la fecha de formalización hasta el 31 de diciembre de 2028 (Fase 1 auditoría inicial: máximo 2 meses; Fase 2 hasta fin de contrato).",
+      "prorrogas": "No prorrogable (VEC incluye 6.000,00 € sin IVA para posibles modificaciones por nuevas funcionalidades de Google o nuevas instalaciones).",
+      "forma_pago": "Facturación parcial por transferencia bancaria previa conformidad de FGC/Vallter/AMSA: 5 % a la formalización del contrato, 10 % a la finalización de la Fase 1 y 85 % correspondiente a la Fase 2 prorrateado mensualmente hasta la finalización del contrato.",
+      "citas": [
+        "POS159-26_Plec_Administratiu.pdf, Quadre Apartats B.1, B.2, C, K.4 y Cláusula 11, pp. 3-5, 7 y 32"
+      ]
+    },
+    "baremo": {
+      "puntuacion_maxima_declarada": 100.0,
+      "criterios": [
+        {
+          "criterio": "1.1 Oferta económica (precio global)",
+          "puntos": 49.0,
+          "tipo": "automatico",
+          "como_se_calcula": "Fórmula Directriu 1/2020 de la DGCP: Pv = [1 - ((Ov - Om) / IL) * (1 / Vp)] * 49, con Vp = 1.",
+          "cita": "POS159-26_Plec_Administratiu.pdf, Annex 4, punt 1.1, p. 52"
+        },
+        {
+          "criterio": "2.1 Proyectos adicionales del responsable del servicio y/o analista digital (2024-2026)",
+          "puntos": 20.0,
+          "tipo": "automatico",
+          "como_se_calcula": "1 punto por profesional y proyecto adicional a la solvencia en 4 tipologías (GA4 con plan de medición, GA4 ecommerce >=500k €/año, Google Data Studio/Looker Studio, CMP cookies), máx. 5 pts por tipología.",
+          "cita": "POS159-26_Plec_Administratiu.pdf, Annex 4, punt 2.1, p. 53"
+        },
+        {
+          "criterio": "2.2 Reducción del plazo de ejecución de la Fase 1 (auditoría inicial)",
+          "puntos": 7.0,
+          "tipo": "automatico",
+          "como_se_calcula": "Menor plazo ofertado entre 4 y 8 semanas: Puntos = (Menor plazo ofertado / Plazo de la oferta) * 7 (8 semanas = 0 pts; <4 semanas computa como 4 semanas).",
+          "cita": "POS159-26_Plec_Administratiu.pdf, Annex 4, punt 2.2, pp. 53-54"
+        },
+        {
+          "criterio": "2.3 Certificaciones adicionales en Google Analytics, Google Tag Manager y Google Data Studio (antes Looker Studio)",
+          "puntos": 8.0,
+          "tipo": "automatico",
+          "como_se_calcula": "2 puntos por cada certificación adicional a la solvencia (acreditación por Google o por terceros según Enmienda PCAP), hasta 8 pts.",
+          "cita": "POS159-26_Plec_Administratiu.pdf, Annex 4, punt 2.3, p. 54; POS159-26_Esmena_PCAP_-_signed.pdf, pp. 1-2"
+        },
+        {
+          "criterio": "2.4 Certificación Microsoft Power BI Data Analyst Associate",
+          "puntos": 4.0,
+          "tipo": "automatico",
+          "como_se_calcula": "2 puntos por cada miembro del equipo profesional mínimo que acredite la certificación expedida por Microsoft.",
+          "cita": "POS159-26_Plec_Administratiu.pdf, Annex 4, punt 2.4, pp. 54-55"
+        },
+        {
+          "criterio": "2.5 Adscripción de especialistas adicionales de apoyo (SEO y compliance RGPD/LOPDGDD)",
+          "puntos": 2.0,
+          "tipo": "automatico",
+          "como_se_calcula": "1 punto por especialista acreditado en SEO y 1 punto por especialista en compliance protección de datos / DPD.",
+          "cita": "POS159-26_Plec_Administratiu.pdf, Annex 4, punt 2.5, p. 55"
+        },
+        {
+          "criterio": "2.6 Calidad social: porcentaje de personal adscrito con contrato indefinido",
+          "puntos": 4.0,
+          "tipo": "automatico",
+          "como_se_calcula": "Puntos = (% contrato indefinido oferta / Mayor % ofertado) * 4 (dedicación mínima del 50 %).",
+          "cita": "POS159-26_Plec_Administratiu.pdf, Annex 4, punt 2.6, pp. 55-56"
+        },
+        {
+          "criterio": "2.7 Igualdad de género: porcentaje de mujeres adscritas al equipo",
+          "puntos": 3.0,
+          "tipo": "automatico",
+          "como_se_calcula": "Puntos = (% mujeres oferta / Mayor % ofertado) * 3.",
+          "cita": "POS159-26_Plec_Administratiu.pdf, Annex 4, punt 2.7, p. 56"
+        },
+        {
+          "criterio": "2.8 Medidas de conciliación personal y laboral adicionales al convenio",
+          "puntos": 2.0,
+          "tipo": "automatico",
+          "como_se_calcula": "1 punto por cada medida adicional acreditada en plantilla adscrita, hasta 2 pts.",
+          "cita": "POS159-26_Plec_Administratiu.pdf, Annex 4, punt 2.8, pp. 56-57"
+        },
+        {
+          "criterio": "2.9 Condiciones medioambientales: vehículo eléctrico o de bajas emisiones",
+          "puntos": 1.0,
+          "tipo": "automatico",
+          "como_se_calcula": "Compromiso de uso de 1 vehículo con distintivo 0 o ECO DGT = 1 pt; distintivo C = 0,5 pts.",
+          "cita": "POS159-26_Plec_Administratiu.pdf, Annex 4, punt 2.9, p. 57"
+        }
+      ],
+      "formula_precio_literal": "Pv = [1 - ((Ov - Om) / IL) × (1 / Vp)] × 49, donde Pv = Puntuación de la oferta a valorar, Om = Oferta Mejor, Ov = Oferta a Valorar, IL = presupuesto de licitación (30.000,00 €), Vp = valor de ponderación = 1.",
+      "criterio_anormalidad_baja_temeraria": "1 licitador: baja >= 25 % sobre PBL; 2 licitadores: baja >= 20 % sobre PBL; 3 o >=4 licitadores: oferta inferior en >15 % a la media aritmética de las ofertas presentadas (si hay ofertas >10 p.p. por encima de la media, se recalcula excluyéndolas manteniendo el umbral del 15 %; en grupos empresariales solo computa la más baja). También es anormal incumplir el convenio colectivo sectorial vigente.",
+      "citas": [
+        "POS159-26_Plec_Administratiu.pdf, Cláusula 6.1.2 y Annex 4, pp. 21-22 y 52-57",
+        "POS159-26_Esmena_PCAP_-_signed.pdf, pp. 1-2"
+      ]
+    },
+    "cierre": {
+      "fecha_hora_cierre": "2026-12-01 12:00:00 (Europe/Madrid)",
+      "medio_presentacion": "Exclusivamente electrónica en Sobre Único mediante la herramienta Sobre Digital de la Plataforma de Serveis de Contractació Pública (https://contractaciopublica.gencat.cat).",
+      "citas": [
+        "POS159-26_Plec_Administratiu.pdf, Quadre Apartats F, G, K.1 y Cláusulas 4.1-4.2, pp. 5-6 y 13-19",
+        "PSCP JSON (dataTerminiPresentacioOSolicitud: 2026-12-01T11:00:00.000Z)"
+      ]
+    }
+  },
+  {
+    "candidate_id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008927#lot-1",
+    "expediente": "2026000129/SERV/HAC",
+    "organo_contratacion": "Concejalía Delegada de Modernización Administrativa y Digitalización del Ayuntamiento de Burgos",
+    "titulo_castellano": "Servicio de mantenimiento del sistema de control de presencia y de las tabletas de firma electrónica biométrica",
+    "titulo_original": "Servicio de mantenimiento del sistema de control de presencia y de las tabletas de firma electrónica biométrica",
+    "lote_id": "1",
+    "lote_titulo": "Mantenimiento del sistema de firma electrónica biométrica VIDsigner",
+    "enlace_directo": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=O9%2BDVW%2BvRuY4NavIWzMcHA%3D%3D",
+    "estado": "PUB",
+    "ccaa_plataforma": "PLACSP (Estatal/Adheridas)",
+    "aviso_supera_70k_con_iva": false,
+    "incluida_en_informe_final": true,
+    "motivo_exclusion_post_ppt": null,
+    "decision_ppt_nota": null,
+    "que_piden": {
+      "resumen_objeto": "Mantenimiento integral, soporte técnico y actualización del sistema de firma electrónica biométrica VIDsigner (Validated ID) del Ayuntamiento de Burgos, con número ilimitado de firmas y hasta 10 tabletas de captura simultáneamente activas, incluyendo mantenimiento correctivo/preventivo/adaptativo, integraciones con tramitación electrónica y certificación ENS categoría ALTA.",
+      "trabajos_concretos": [
+        "Mantenimiento del servicio VIDsigner (licencias de uso y firmas ilimitadas) y hasta 10 tabletas de firma biométrica activas, con sustitución o reparación de tabletas averiadas.",
+        "Actualización a nuevas versiones de software cliente, controladores e integraciones con sistemas de gestión documental y tramitación electrónica municipales.",
+        "Soporte técnico L-V de 8:00 a 19:00 h con ANS estrictos (disponibilidad mensual mínima 99,5 %, respuesta crítica <= 1 h hábil y resolución <= 4 h hábiles) y certificación ENS categoría ALTA."
+      ],
+      "citas": [
+        "PCAP.pdf, Cláusulas 1 y 31, pp. 3 y 22",
+        "PPT.pdf, Apartados 2 y 4.1-4.4, pp. 5-8"
+      ]
+    },
+    "cuanto_pagan": {
+      "pbl_sin_iva": 11925.0,
+      "tipo_iva_pct": 21.0,
+      "pbl_con_iva": 14429.25,
+      "vec": null,
+      "duracion": "3 años (3.975,00 €/año sin IVA; 4.809,75 €/año con IVA) desde el 1 de noviembre de 2026 o fecha del acta de inicio si la formalización es posterior.",
+      "prorrogas": "Prórroga anual hasta un máximo de 2 años adicionales (art. 29.2 LCSP; VEC global del contrato para los dos lotes = 42.000,00 € sin IVA, sin desglose individual por lote en pliegos).",
+      "forma_pago": "Abonos mensuales según prestaciones realizadas, previa presentación de factura electrónica debidamente conformada con códigos DIR3 (OC GE0003029 / OG GE0003030 / UT GE0003042).",
+      "citas": [
+        "PCAP.pdf, Cláusulas 3, 5 y 20, pp. 4-5 y 15",
+        "PPT.pdf, Apartado 3, p. 6"
+      ]
+    },
+    "baremo": {
+      "puntuacion_maxima_declarada": 100.0,
+      "criterios": [
+        {
+          "criterio": "Proposición económica (precio por anualidad)",
+          "puntos": 100.0,
+          "tipo": "automatico",
+          "como_se_calcula": "Único criterio de adjudicación (precio máximo 3.975,00 €/año sin IVA), mediante fórmula proporcional inversa a la mayor baja admisible: Pi = Pmax (Ofx/Ofi).",
+          "cita": "PCAP.pdf, Cláusula 11 y Modelo de Proposición, pp. 8 y 23"
+        }
+      ],
+      "formula_precio_literal": "Pi = Pmax (Ofx/Ofi) [Nota de auditoría: sic en el PCAP; la redacción literal del Ayuntamiento invierte el cociente al definir Ofx/Ofi como porcentajes de baja en lugar de importes], siendo Pi = puntuación de la oferta a valorar, Pmax = puntuación máxima del criterio (100 puntos), Ofx = mayor porcentaje de baja que no incurra en temeridad, Ofi = porcentaje de baja de la oferta a valorar.",
+      "criterio_anormalidad_baja_temeraria": "Se aplicarán los criterios objetivos del artículo 85 del Reglamento General de la Ley de Contratos de las Administraciones Públicas (RD 1098/2001), tramitando el procedimiento del artículo 149.4 LCSP.",
+      "citas": [
+        "PCAP.pdf, Cláusula 11, pp. 8-9"
+      ]
+    },
+    "cierre": {
+      "fecha_hora_cierre": "2026-12-10 23:59:00 (Europe/Madrid)",
+      "medio_presentacion": "Exclusivamente electrónica a través de la Plataforma de Contratación del Sector Público (PLACSP, https://contrataciondelestado.es) en Archivo Electrónico Único (A); requisito de inscripción en ROLECE.",
+      "citas": [
+        "PCAP.pdf, Cláusulas 12 y 13, pp. 9-10"
+      ]
+    }
+  },
+  {
+    "candidate_id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008927#lot-2",
+    "expediente": "2026000129/SERV/HAC",
+    "organo_contratacion": "Concejalía Delegada de Modernización Administrativa y Digitalización del Ayuntamiento de Burgos",
+    "titulo_castellano": "Servicio de mantenimiento del sistema de control de presencia y de las tabletas de firma electrónica biométrica",
+    "titulo_original": "Servicio de mantenimiento del sistema de control de presencia y de las tabletas de firma electrónica biométrica",
+    "lote_id": "2",
+    "lote_titulo": "Mantenimiento de la aplicación de control de presencia Evalos 8 (Primion-Digitek)",
+    "enlace_directo": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=O9%2BDVW%2BvRuY4NavIWzMcHA%3D%3D",
+    "estado": "PUB",
+    "ccaa_plataforma": "PLACSP (Estatal/Adheridas)",
+    "aviso_supera_70k_con_iva": false,
+    "incluida_en_informe_final": true,
+    "motivo_exclusion_post_ppt": null,
+    "decision_ppt_nota": null,
+    "que_piden": {
+      "resumen_objeto": "Mantenimiento integral de la aplicación de control de presencia y gestión de permisos y vacaciones Evalos 8 (Primion-Digitek) sobre SQL/Oracle para hasta 3.000 usuarios activos (incluyendo Portal del Empleado y Módulo Servicios Web), con integraciones a sistemas municipales de personal y directorio corporativo, más una bolsa de 50 horas anuales de servicio técnico especializado y certificación ENS categoría MEDIA o superior.",
+      "trabajos_concretos": [
+        "Mantenimiento de licencias Evalos 8 (>3000), Portal del Empleado y Módulo Servicios Web, incluyendo diagnóstico remoto, reparación de software, mantenimiento preventivo, parches y adecuación normativa.",
+        "Bolsa de 50 horas/año de asistencia técnica especializada para parametrizaciones, adaptación de informes, migraciones, formación, actualizaciones mayores, integraciones y análisis de rendimiento.",
+        "Integración continua con los sistemas municipales de gestión de personal y directorio corporativo bajo certificación ENS categoría MEDIA o superior."
+      ],
+      "citas": [
+        "PCAP.pdf, Cláusulas 1 y 31, pp. 3 y 22",
+        "PPT.pdf, Apartados 2 y 5.1-5.4, pp. 5 y 9-12"
+      ]
+    },
+    "cuanto_pagan": {
+      "pbl_sin_iva": 13275.0,
+      "tipo_iva_pct": 21.0,
+      "pbl_con_iva": 16062.75,
+      "vec": null,
+      "duracion": "3 años (4.425,00 €/año sin IVA; 5.354,25 €/año con IVA) desde el 15 de noviembre de 2026 o fecha del acta de inicio si la formalización es posterior.",
+      "prorrogas": "Prórroga anual hasta un máximo de 2 años adicionales (art. 29.2 LCSP; VEC global del contrato para los dos lotes = 42.000,00 € sin IVA, sin desglose individual por lote en pliegos).",
+      "forma_pago": "Abonos mensuales según prestaciones realizadas, previa presentación de factura electrónica debidamente conformada con códigos DIR3 (OC GE0003029 / OG GE0003030 / UT GE0003042).",
+      "citas": [
+        "PCAP.pdf, Cláusulas 3, 5 y 20, pp. 4-5 y 15",
+        "PPT.pdf, Apartado 3, p. 6"
+      ]
+    },
+    "baremo": {
+      "puntuacion_maxima_declarada": 100.0,
+      "criterios": [
+        {
+          "criterio": "Proposición económica (precio por anualidad)",
+          "puntos": 100.0,
+          "tipo": "automatico",
+          "como_se_calcula": "Único criterio de adjudicación (precio máximo 4.425,00 €/año sin IVA), mediante fórmula proporcional inversa a la mayor baja admisible: Pi = Pmax (Ofx/Ofi).",
+          "cita": "PCAP.pdf, Cláusula 11 y Modelo de Proposición, pp. 8 y 23"
+        }
+      ],
+      "formula_precio_literal": "Pi = Pmax (Ofx/Ofi) [Nota de auditoría: sic en el PCAP; la redacción literal del Ayuntamiento invierte el cociente al definir Ofx/Ofi como porcentajes de baja en lugar de importes], siendo Pi = puntuación de la oferta a valorar, Pmax = puntuación máxima del criterio (100 puntos), Ofx = mayor porcentaje de baja que no incurra en temeridad, Ofi = porcentaje de baja de la oferta a valorar.",
+      "criterio_anormalidad_baja_temeraria": "Se aplicarán los criterios objetivos del artículo 85 del Reglamento General de la Ley de Contratos de las Administraciones Públicas (RD 1098/2001), tramitando el procedimiento del artículo 149.4 LCSP.",
+      "citas": [
+        "PCAP.pdf, Cláusula 11, pp. 8-9"
+      ]
+    },
+    "cierre": {
+      "fecha_hora_cierre": "2026-12-10 23:59:00 (Europe/Madrid)",
+      "medio_presentacion": "Exclusivamente electrónica a través de la Plataforma de Contratación del Sector Público (PLACSP, https://contrataciondelestado.es) en Archivo Electrónico Único (A); requisito de inscripción en ROLECE.",
+      "citas": [
+        "PCAP.pdf, Cláusulas 12 y 13, pp. 9-10"
+      ]
+    }
+  },
+  {
+    "candidate_id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997673",
+    "expediente": "PR-2027-50",
+    "organo_contratacion": "Departament de la Presidència",
+    "titulo_castellano": "Servicio de prestación de trabajos técnicos de gestión documental especializado para anonimizar datos personales y/o identificativos de documentos (resoluciones y comunicaciones sustitutivas en materia de derecho de acceso) que se deben publicar en el Portal de la transparencia de la Generalitat de Catalunya",
+    "titulo_original": "Servei de prestació de treballs tècnics de gestió documental especialitzat per anonimitzar dades personals i/o identificatives de documents (resolucions i comunicacions substitutives en matèria de dret d'accés) que s'han de publicar al Portal de la transparència de la Generalitat de Catalunya",
+    "lote_id": null,
+    "lote_titulo": null,
+    "enlace_directo": "https://contractaciopublica.cat/ca/detall-publicacio/c95c7518-40bc-4aed-bf2d-e391ddb591e5/300948211",
+    "estado": "PUB",
+    "ccaa_plataforma": "Cataluña (PSCP / PLACSP 1044)",
+    "aviso_supera_70k_con_iva": false,
+    "incluida_en_informe_final": false,
+    "motivo_exclusion_post_ppt": "Excluida tras lectura del PPT: servicio BPO puramente manual de revisión, anonimización y accesibilidad PDF de ~6.715 documentos SAIP (2,12 €/unidad sin IVA), sin desarrollo ni suministro de software/IA/automatización (50_PPT_S.pdf, pp. 1-3, apartados 1-3).",
+    "decision_ppt_nota": "Excluida post-PPT (`PR-2027-50`): aunque entró por CPV `72512000-7`, el PPT (50_PPT_S.pdf, p. 1, apart. 1) indica expresamente que la herramienta corporativa `GD. Anonimitzador` ya existe y que «cal una tasca manual de supervisió o revisió per a garantir la completa, adequada i segura anonimització... Aquesta tasca comporta deu minuts de mitjana per cada document», contratándose trabajos manuales de gestión documental y accesibilidad PDF a 2,12 €/SAIP (50_PPT_S.pdf, pp. 2-3 y 5).",
+    "que_piden": {
+      "resumen_objeto": "Trabajos técnicos manuales de gestión documental especializada para revisar, anonimizar datos personales e identificativos (nombres, DNI, firmas electrónicas, CSV, QR, datos indirectos) y dotar de accesibilidad universal (Decreto 209/2023) a unos 6.715 documentos PDF de resoluciones SAIP para su publicación en el Portal de Transparencia.",
+      "trabajos_concretos": [
+        "Revisión y anonimización manual de 6.715 resoluciones/comunicaciones SAIP estimadas para 2027 (precio unitario máximo 2,12 €/documento sin IVA).",
+        "Adaptación de cada PDF a requisitos de accesibilidad digital y control de calidad con resolución de incidencias en máximo 120 horas."
+      ],
+      "citas": [
+        "50_PPT_S.pdf, Apartados 1-3, pp. 1-3",
+        "50_PCAP_S.pdf, Quadre Apartat A1, p. 1"
+      ]
+    },
+    "cuanto_pagan": {
+      "pbl_sin_iva": 14235.8,
+      "tipo_iva_pct": 21.0,
+      "pbl_con_iva": 17225.32,
+      "vec": 51248.88,
+      "duracion": "Del 1 de enero de 2027 (o aceptación de adjudicación si es posterior) al 31 de diciembre de 2027.",
+      "prorrogas": "Prorrogable anualmente hasta el 31 de diciembre de 2029 (más posible modificación de hasta el 20 % anual).",
+      "forma_pago": "Factura electrónica mensual (e.FACT o FACe) tras conformidad y aceptación del servicio.",
+      "citas": [
+        "50_PCAP_S.pdf, Quadre Apartats B1, B2, D, Q, pp. 1-2 y 7",
+        "50_PPT_S.pdf, Apartado 5, pp. 4-5"
+      ]
+    },
+    "baremo": {
+      "puntuacion_maxima_declarada": 100.0,
+      "criterios": [],
+      "formula_precio_literal": "No consta en ficha resumida (excluida post-PPT por tratarse de BPO manual sin software/automatización).",
+      "criterio_anormalidad_baja_temeraria": "Remisión a art. 149 LCSP y art. 85 RGLCAP con umbrales específicos del Apartado H2 del PCAP (50_PCAP_S.pdf, p. 5).",
+      "citas": [
+        "50_PCAP_S.pdf, Apartado H2, p. 5"
+      ]
+    },
+    "cierre": {
+      "fecha_hora_cierre": "2026-12-09 14:00:00 (Europe/Madrid)",
+      "medio_presentacion": "Electrónica a través de la PSCP (https://contractaciopublica.gencat.cat/perfil/presidencia).",
+      "citas": [
+        "50_PCAP_S.pdf, Apartado R, p. 8",
+        "PSCP JSON (dataTerminiPresentacioOSolicitud: 2026-12-09T13:00:00.000Z)"
+      ]
+    }
+  },
+  {
+    "candidate_id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009809",
+    "expediente": "310/26",
+    "organo_contratacion": "Junta de Gobierno del Ayuntamiento de Santander",
+    "titulo_castellano": "Suministro de Licencias DocuWare y bolsa de horas para actuaciones técnicas de la plataforma",
+    "titulo_original": "Suministro de Licencias DocuWare y bolsa de horas para actuaciones técnicas de la plataforma.",
+    "lote_id": null,
+    "lote_titulo": null,
+    "enlace_directo": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=3eYPthX%2B0J4ZDGvgaZEVxQ%3D%3D",
+    "estado": "PUB",
+    "ccaa_plataforma": "PLACSP (Estatal/Adheridas)",
+    "aviso_supera_70k_con_iva": false,
+    "incluida_en_informe_final": false,
+    "motivo_exclusion_post_ppt": "Excluida tras lectura del PPT y Cuadro de Características: contrato de suministro cuya prestación principal (74,1 % del PBL, CPV 48218000-9) es la renovación de licencias comerciales DocuWare on-premise; la bolsa accesoria de 50 h (25,9 %) se limita a actualizaciones de versión, migración/adaptación de infraestructura y soporte puntual a integraciones existentes, sin desarrollo a medida ni nuevos flujos (PPT, pp. 1, 5-6, apartados 1, 15 y 16).",
+    "decision_ppt_nota": "Excluida post-PPT (`310/26`): el PPT (Pliego_de_prescripciones_tecnicas.pdf, p. 1, apart. 1; p. 5, apart. 15) establece que «La prestación principal del contrato es el suministro de licencias, suscripciones, actualizaciones y componentes necesarios para mantener operativo el sistema DocuWare existente» (17.170,00 € sin IVA en 2027-2029, 74,1 %) y que la bolsa de 50 horas (6.000,00 € sin IVA, 25,9 %) «tiene carácter accesorio y estará vinculada exclusivamente a actuaciones técnicas concretas necesarias para la actualización, adaptación o migración de la plataforma» (pp. 5-6, apart. 16), sin desarrollo de software ni personalización funcional.",
+    "que_piden": {
+      "resumen_objeto": "Suministro de renovación de licencias DocuWare en entorno on-premise (2027-2029) con mantenimiento de fabricante y soporte asociado, más una bolsa accesoria de 50 horas de consultoría técnica limitada a actualizaciones de versión, migración/adaptación en infraestructura municipal y ajustes en configuraciones o integraciones ya existentes.",
+      "trabajos_concretos": [
+        "Renovación y mantenimiento de licencias DocuWare on-premise para los ejercicios 2027 (5.600 €), 2028 (5.720 €) y 2029 (5.850 €).",
+        "Bolsa accesoria de 50 horas (6.000 € sin IVA) para actualizaciones técnicas, migración/adaptación de plataforma, ajustes de infraestructura y soporte puntual a integraciones existentes."
+      ],
+      "citas": [
+        "Pliego_de_prescripciones_tecnicas.pdf, Apartados 1, 6, 15 y 16, pp. 1-2 y 5-6",
+        "Cuadro_de_caracteristicas.pdf, Apartados 1, 2 y 6, pp. 1-2 y 4"
+      ]
+    },
+    "cuanto_pagan": {
+      "pbl_sin_iva": 23170.0,
+      "tipo_iva_pct": 21.0,
+      "pbl_con_iva": 28035.7,
+      "vec": 23170.0,
+      "duracion": "36 meses (1 de enero de 2027 a 31 de diciembre de 2029).",
+      "prorrogas": "No procede ampliación de plazo / prórroga.",
+      "forma_pago": "Una única factura electrónica anual (FACe / Sede Electrónica, DIR3 L01390759) por cada año de licencia, más las horas técnicas utilizadas debidamente justificadas mediante parte de trabajo.",
+      "citas": [
+        "Cuadro_de_caracteristicas.pdf, Apartados 5, 6, 7 y 29, pp. 4-5 y 14",
+        "Pliego_de_prescripciones_tecnicas.pdf, Apartados 15 y 16, pp. 5-6"
+      ]
+    },
+    "baremo": {
+      "puntuacion_maxima_declarada": 100.0,
+      "criterios": [],
+      "formula_precio_literal": "P = 75 * (PL - Pov) / (PL - Pob) (hasta 75 pts precio + 25 pts experiencia DocuWare on-premise + 5 pts técnicos certificados; excluida post-PPT por renovación de licencias).",
+      "criterio_anormalidad_baja_temeraria": "Oferta inferior en más de 10 unidades porcentuales a la media aritmética de las ofertas admitidas (Cuadro Apartado 18, p. 11).",
+      "citas": [
+        "Cuadro_de_caracteristicas.pdf, Apartados 15 y 18, pp. 8-11"
+      ]
+    },
+    "cierre": {
+      "fecha_hora_cierre": "2026-12-10 23:59:00 (Europe/Madrid)",
+      "medio_presentacion": "Electrónica a través de la Plataforma de Contratación del Sector Público (PLACSP) en sobre único.",
+      "citas": [
+        "Cuadro_de_caracteristicas.pdf, Apartados 10 y 15, pp. 5-6 y 8"
+      ]
+    }
+  }
+]

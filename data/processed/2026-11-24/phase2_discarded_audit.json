@@ -1,0 +1,2725 @@
+[
+  {
+    "candidate_id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009380#lot-5",
+    "atom_id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009380",
+    "expediente": "LIC_000014/2026",
+    "title": "Subministrament d´equipament informàtic i llicència d´Autocad LT.",
+    "organo_contratacion": "Consejería Delegada de Servicios Informáticos Local de Menorca, S.A.",
+    "region": "PLACSP (Estatal/Adheridas)",
+    "source": "placsp_643",
+    "status_code": "PUB",
+    "lot_id": "5",
+    "lot_title": "Lote 5 - Dispositiu apuntador sense fil per a presentacions.",
+    "pbl_sin_iva": 41.32,
+    "pbl_con_iva": 50.0,
+    "vec": null,
+    "parent_pbl_sin_iva": null,
+    "cpv_codes": [
+      "30237400",
+      "48000000",
+      "30213300",
+      "30200000",
+      "32522000",
+      "32420000",
+      "30213100",
+      "72268000",
+      "30230000"
+    ],
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=xpSApMdhJMvN3k3tjedSGw%3D%3D",
+    "url_json_licitacio": null,
+    "documents": [
+      {
+        "doc_type": "PCAP",
+        "doc_id": "PCAP.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=P58Z26Ns4HsL8qFLSC2g8Tfjm9X025Fx4TfEbAX%2BNiPdQ0i1/ECO5mNfcdDglem81YN3WeXxCeE86rCBPGfKG/R0VOfjzFKMUMXt/8pxRk0ZyAJWGsSt0OzTSTyw9JAs"
+      },
+      {
+        "doc_type": "PPT",
+        "doc_id": "PPT.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=1JNPi5gbZ6xxK/LDHEBZuG0Ga0g7CZW83ySH9Ao2YAstSegQTE2ilAcKrUjnMPXFr/zTTVPVZ5OkxM1q6wDJYYEpqYIqvwH9ESAUIh/JxpaB0nvVKRzfe4rpHcnlPhSZ"
+      },
+      {
+        "doc_type": "ANEXO",
+        "doc_id": "LIC_000014_2026.xml",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=J8D7qk5zynL%2BvMCkO0E/f07CaYErTFvcTDmIgiN/HOzK7AV%2BntFYce8vw0QQW6B/GdmVmQeRd2ZFu4cJZI8k0ZzDR91FR2fMtsIi7Jo/u0EC1/zDIE0Kw/PWNnLS0Z0z"
+      },
+      {
+        "doc_type": "ANEXO",
+        "doc_id": "ANNEXOS EDITABLES.docx",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=F1/IifTYmuJbAxqccFu5sbEiMuVOLWDVWhJePRvQ/8an4tRxfQqse0yuMqUYYy49kXfpWWD4DaFKXvAqKKiki8s4uNLptkhGxes0UtTQ8qgZyAJWGsSt0OzTSTyw9JAs"
+      }
+    ],
+    "is_cancelled_or_withdrawn": false,
+    "flags": [
+      "Lote 5"
+    ],
+    "tech_prefilter_match": true,
+    "tech_match_reasons": [
+      "CPV:48000000,72268000"
+    ],
+    "budget_band": "within_budget",
+    "decision": "discarded",
+    "discard_reason": "Exclusión temática: compra o renovación pura de licencias comerciales estándar",
+    "first_cn_date": "2026-11-24",
+    "deadline_date": "2026-12-09",
+    "deadline_time": "23:59:00"
+  },
+  {
+    "candidate_id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009380#lot-6",
+    "atom_id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009380",
+    "expediente": "LIC_000014/2026",
+    "title": "Subministrament d´equipament informàtic i llicència d´Autocad LT.",
+    "organo_contratacion": "Consejería Delegada de Servicios Informáticos Local de Menorca, S.A.",
+    "region": "PLACSP (Estatal/Adheridas)",
+    "source": "placsp_643",
+    "status_code": "PUB",
+    "lot_id": "6",
+    "lot_title": "Lote 6 - Motxilles de transport per a equips portàtils corporatius.",
+    "pbl_sin_iva": 100.0,
+    "pbl_con_iva": 121.0,
+    "vec": null,
+    "parent_pbl_sin_iva": null,
+    "cpv_codes": [
+      "30200000",
+      "32420000",
+      "30237400",
+      "30230000",
+      "30213300",
+      "48000000",
+      "30213100",
+      "32522000",
+      "72268000"
+    ],
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=xpSApMdhJMvN3k3tjedSGw%3D%3D",
+    "url_json_licitacio": null,
+    "documents": [
+      {
+        "doc_type": "PCAP",
+        "doc_id": "PCAP.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=P58Z26Ns4HsL8qFLSC2g8Tfjm9X025Fx4TfEbAX%2BNiPdQ0i1/ECO5mNfcdDglem81YN3WeXxCeE86rCBPGfKG/R0VOfjzFKMUMXt/8pxRk0ZyAJWGsSt0OzTSTyw9JAs"
+      },
+      {
+        "doc_type": "PPT",
+        "doc_id": "PPT.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=1JNPi5gbZ6xxK/LDHEBZuG0Ga0g7CZW83ySH9Ao2YAstSegQTE2ilAcKrUjnMPXFr/zTTVPVZ5OkxM1q6wDJYYEpqYIqvwH9ESAUIh/JxpaB0nvVKRzfe4rpHcnlPhSZ"
+      },
+      {
+        "doc_type": "ANEXO",
+        "doc_id": "LIC_000014_2026.xml",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=J8D7qk5zynL%2BvMCkO0E/f07CaYErTFvcTDmIgiN/HOzK7AV%2BntFYce8vw0QQW6B/GdmVmQeRd2ZFu4cJZI8k0ZzDR91FR2fMtsIi7Jo/u0EC1/zDIE0Kw/PWNnLS0Z0z"
+      },
+      {
+        "doc_type": "ANEXO",
+        "doc_id": "ANNEXOS EDITABLES.docx",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=F1/IifTYmuJbAxqccFu5sbEiMuVOLWDVWhJePRvQ/8an4tRxfQqse0yuMqUYYy49kXfpWWD4DaFKXvAqKKiki8s4uNLptkhGxes0UtTQ8qgZyAJWGsSt0OzTSTyw9JAs"
+      }
+    ],
+    "is_cancelled_or_withdrawn": false,
+    "flags": [
+      "Lote 6"
+    ],
+    "tech_prefilter_match": true,
+    "tech_match_reasons": [
+      "CPV:48000000,72268000"
+    ],
+    "budget_band": "within_budget",
+    "decision": "discarded",
+    "discard_reason": "Exclusión temática: compra o renovación pura de licencias comerciales estándar",
+    "first_cn_date": "2026-11-24",
+    "deadline_date": "2026-12-09",
+    "deadline_time": "23:59:00"
+  },
+  {
+    "candidate_id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009380#lot-3",
+    "atom_id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009380",
+    "expediente": "LIC_000014/2026",
+    "title": "Subministrament d´equipament informàtic i llicència d´Autocad LT.",
+    "organo_contratacion": "Consejería Delegada de Servicios Informáticos Local de Menorca, S.A.",
+    "region": "PLACSP (Estatal/Adheridas)",
+    "source": "placsp_643",
+    "status_code": "PUB",
+    "lot_id": "3",
+    "lot_title": "Lote 3 - Suministro de monitor.",
+    "pbl_sin_iva": 124.0,
+    "pbl_con_iva": 150.04,
+    "vec": null,
+    "parent_pbl_sin_iva": null,
+    "cpv_codes": [
+      "30200000",
+      "32420000",
+      "48000000",
+      "32522000",
+      "72268000",
+      "30237400",
+      "30213300",
+      "30230000",
+      "30213100"
+    ],
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=xpSApMdhJMvN3k3tjedSGw%3D%3D",
+    "url_json_licitacio": null,
+    "documents": [
+      {
+        "doc_type": "PCAP",
+        "doc_id": "PCAP.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=P58Z26Ns4HsL8qFLSC2g8Tfjm9X025Fx4TfEbAX%2BNiPdQ0i1/ECO5mNfcdDglem81YN3WeXxCeE86rCBPGfKG/R0VOfjzFKMUMXt/8pxRk0ZyAJWGsSt0OzTSTyw9JAs"
+      },
+      {
+        "doc_type": "PPT",
+        "doc_id": "PPT.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=1JNPi5gbZ6xxK/LDHEBZuG0Ga0g7CZW83ySH9Ao2YAstSegQTE2ilAcKrUjnMPXFr/zTTVPVZ5OkxM1q6wDJYYEpqYIqvwH9ESAUIh/JxpaB0nvVKRzfe4rpHcnlPhSZ"
+      },
+      {
+        "doc_type": "ANEXO",
+        "doc_id": "LIC_000014_2026.xml",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=J8D7qk5zynL%2BvMCkO0E/f07CaYErTFvcTDmIgiN/HOzK7AV%2BntFYce8vw0QQW6B/GdmVmQeRd2ZFu4cJZI8k0ZzDR91FR2fMtsIi7Jo/u0EC1/zDIE0Kw/PWNnLS0Z0z"
+      },
+      {
+        "doc_type": "ANEXO",
+        "doc_id": "ANNEXOS EDITABLES.docx",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=F1/IifTYmuJbAxqccFu5sbEiMuVOLWDVWhJePRvQ/8an4tRxfQqse0yuMqUYYy49kXfpWWD4DaFKXvAqKKiki8s4uNLptkhGxes0UtTQ8qgZyAJWGsSt0OzTSTyw9JAs"
+      }
+    ],
+    "is_cancelled_or_withdrawn": false,
+    "flags": [
+      "Lote 3"
+    ],
+    "tech_prefilter_match": true,
+    "tech_match_reasons": [
+      "CPV:48000000,72268000"
+    ],
+    "budget_band": "within_budget",
+    "decision": "discarded",
+    "discard_reason": "Exclusión temática: compra o renovación pura de licencias comerciales estándar",
+    "first_cn_date": "2026-11-24",
+    "deadline_date": "2026-12-09",
+    "deadline_time": "23:59:00"
+  },
+  {
+    "candidate_id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009380#lot-7",
+    "atom_id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009380",
+    "expediente": "LIC_000014/2026",
+    "title": "Subministrament d´equipament informàtic i llicència d´Autocad LT.",
+    "organo_contratacion": "Consejería Delegada de Servicios Informáticos Local de Menorca, S.A.",
+    "region": "PLACSP (Estatal/Adheridas)",
+    "source": "placsp_643",
+    "status_code": "PUB",
+    "lot_id": "7",
+    "lot_title": "Lote 7 - Punt d’accés sense fils corporatiu per a l’ampliació de la xarxa inalàmbrica.",
+    "pbl_sin_iva": 220.0,
+    "pbl_con_iva": 266.2,
+    "vec": null,
+    "parent_pbl_sin_iva": null,
+    "cpv_codes": [
+      "32420000",
+      "30230000",
+      "48000000",
+      "72268000",
+      "30213300",
+      "30200000",
+      "30213100",
+      "30237400",
+      "32522000"
+    ],
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=xpSApMdhJMvN3k3tjedSGw%3D%3D",
+    "url_json_licitacio": null,
+    "documents": [
+      {
+        "doc_type": "PCAP",
+        "doc_id": "PCAP.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=P58Z26Ns4HsL8qFLSC2g8Tfjm9X025Fx4TfEbAX%2BNiPdQ0i1/ECO5mNfcdDglem81YN3WeXxCeE86rCBPGfKG/R0VOfjzFKMUMXt/8pxRk0ZyAJWGsSt0OzTSTyw9JAs"
+      },
+      {
+        "doc_type": "PPT",
+        "doc_id": "PPT.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=1JNPi5gbZ6xxK/LDHEBZuG0Ga0g7CZW83ySH9Ao2YAstSegQTE2ilAcKrUjnMPXFr/zTTVPVZ5OkxM1q6wDJYYEpqYIqvwH9ESAUIh/JxpaB0nvVKRzfe4rpHcnlPhSZ"
+      },
+      {
+        "doc_type": "ANEXO",
+        "doc_id": "LIC_000014_2026.xml",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=J8D7qk5zynL%2BvMCkO0E/f07CaYErTFvcTDmIgiN/HOzK7AV%2BntFYce8vw0QQW6B/GdmVmQeRd2ZFu4cJZI8k0ZzDR91FR2fMtsIi7Jo/u0EC1/zDIE0Kw/PWNnLS0Z0z"
+      },
+      {
+        "doc_type": "ANEXO",
+        "doc_id": "ANNEXOS EDITABLES.docx",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=F1/IifTYmuJbAxqccFu5sbEiMuVOLWDVWhJePRvQ/8an4tRxfQqse0yuMqUYYy49kXfpWWD4DaFKXvAqKKiki8s4uNLptkhGxes0UtTQ8qgZyAJWGsSt0OzTSTyw9JAs"
+      }
+    ],
+    "is_cancelled_or_withdrawn": false,
+    "flags": [
+      "Lote 7"
+    ],
+    "tech_prefilter_match": true,
+    "tech_match_reasons": [
+      "CPV:48000000,72268000"
+    ],
+    "budget_band": "within_budget",
+    "decision": "discarded",
+    "discard_reason": "Exclusión temática: compra o renovación pura de licencias comerciales estándar",
+    "first_cn_date": "2026-11-24",
+    "deadline_date": "2026-12-09",
+    "deadline_time": "23:59:00"
+  },
+  {
+    "candidate_id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009630#lot-1",
+    "atom_id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009630",
+    "expediente": "S-04790-2026",
+    "title": "Londres - Linea Internet Fibra y Firewall Protección de Red",
+    "organo_contratacion": "Compras de la Corporación de Radio y Televisión Española S.A.",
+    "region": "PLACSP (Estatal/Adheridas)",
+    "source": "placsp_643",
+    "status_code": "PUB",
+    "lot_id": "1",
+    "lot_title": "Lote 1",
+    "pbl_sin_iva": 797.44,
+    "pbl_con_iva": 797.44,
+    "vec": null,
+    "parent_pbl_sin_iva": null,
+    "cpv_codes": [
+      "48732000"
+    ],
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=q7FNF4boseO7JOCXkOhcDg%3D%3D",
+    "url_json_licitacio": null,
+    "documents": [
+      {
+        "doc_type": "PCAP",
+        "doc_id": "PLIEGOCONDGENERALES.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=aKOU3WH6VbDOtXftsSSqXJp/mPeDrk1TYPF5QWxXCy5gXdBYIrzOW7yIsICsYkwg5tHt13oZz08HGw0vNBR%2BS0/bCTSaJbSfRfqMRngB5SLDdQD9RyhUmzT4jZ2In4zL"
+      },
+      {
+        "doc_type": "PPT",
+        "doc_id": "PLIEGOTECNICO.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=REzdDAHhlvzeKZliL4xk4YOa2oJnRRZdtMQIZvQlLx09FeLBZ9f4H2i6Lcv81oMmYHauD9RikSIS6EIucJL7eKFCqt1F/4oUnfyJ3S0zz1qHAj0WEJrB5sP7amrh2jBD"
+      }
+    ],
+    "is_cancelled_or_withdrawn": false,
+    "flags": [
+      "Lote 1"
+    ],
+    "tech_prefilter_match": true,
+    "tech_match_reasons": [
+      "CPV:48732000"
+    ],
+    "budget_band": "within_budget",
+    "decision": "discarded",
+    "discard_reason": "Exclusión temática: telecomunicaciones o conectividad pura",
+    "first_cn_date": "2026-11-24",
+    "deadline_date": "2026-12-11",
+    "deadline_time": "14:00:00"
+  },
+  {
+    "candidate_id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009380#lot-4",
+    "atom_id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009380",
+    "expediente": "LIC_000014/2026",
+    "title": "Subministrament d´equipament informàtic i llicència d´Autocad LT.",
+    "organo_contratacion": "Consejería Delegada de Servicios Informáticos Local de Menorca, S.A.",
+    "region": "PLACSP (Estatal/Adheridas)",
+    "source": "placsp_643",
+    "status_code": "PUB",
+    "lot_id": "4",
+    "lot_title": "Lote 4 - Llicència de programari AutoCAD LT.",
+    "pbl_sin_iva": 1500.0,
+    "pbl_con_iva": 1815.0,
+    "vec": null,
+    "parent_pbl_sin_iva": null,
+    "cpv_codes": [
+      "48000000",
+      "30237400",
+      "72268000",
+      "30230000",
+      "30213300",
+      "32522000",
+      "30213100",
+      "30200000",
+      "32420000"
+    ],
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=xpSApMdhJMvN3k3tjedSGw%3D%3D",
+    "url_json_licitacio": null,
+    "documents": [
+      {
+        "doc_type": "PCAP",
+        "doc_id": "PCAP.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=P58Z26Ns4HsL8qFLSC2g8Tfjm9X025Fx4TfEbAX%2BNiPdQ0i1/ECO5mNfcdDglem81YN3WeXxCeE86rCBPGfKG/R0VOfjzFKMUMXt/8pxRk0ZyAJWGsSt0OzTSTyw9JAs"
+      },
+      {
+        "doc_type": "PPT",
+        "doc_id": "PPT.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=1JNPi5gbZ6xxK/LDHEBZuG0Ga0g7CZW83ySH9Ao2YAstSegQTE2ilAcKrUjnMPXFr/zTTVPVZ5OkxM1q6wDJYYEpqYIqvwH9ESAUIh/JxpaB0nvVKRzfe4rpHcnlPhSZ"
+      },
+      {
+        "doc_type": "ANEXO",
+        "doc_id": "LIC_000014_2026.xml",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=J8D7qk5zynL%2BvMCkO0E/f07CaYErTFvcTDmIgiN/HOzK7AV%2BntFYce8vw0QQW6B/GdmVmQeRd2ZFu4cJZI8k0ZzDR91FR2fMtsIi7Jo/u0EC1/zDIE0Kw/PWNnLS0Z0z"
+      },
+      {
+        "doc_type": "ANEXO",
+        "doc_id": "ANNEXOS EDITABLES.docx",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=F1/IifTYmuJbAxqccFu5sbEiMuVOLWDVWhJePRvQ/8an4tRxfQqse0yuMqUYYy49kXfpWWD4DaFKXvAqKKiki8s4uNLptkhGxes0UtTQ8qgZyAJWGsSt0OzTSTyw9JAs"
+      }
+    ],
+    "is_cancelled_or_withdrawn": false,
+    "flags": [
+      "Lote 4"
+    ],
+    "tech_prefilter_match": true,
+    "tech_match_reasons": [
+      "CPV:48000000,72268000",
+      "CPV302+kw:30237400,30230000,30213300,30213100,30200000",
+      "kw:software"
+    ],
+    "budget_band": "within_budget",
+    "decision": "discarded",
+    "discard_reason": "Exclusión temática: compra o renovación pura de licencias comerciales estándar",
+    "first_cn_date": "2026-11-24",
+    "deadline_date": "2026-12-09",
+    "deadline_time": "23:59:00"
+  },
+  {
+    "candidate_id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009380#lot-2",
+    "atom_id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009380",
+    "expediente": "LIC_000014/2026",
+    "title": "Subministrament d´equipament informàtic i llicència d´Autocad LT.",
+    "organo_contratacion": "Consejería Delegada de Servicios Informáticos Local de Menorca, S.A.",
+    "region": "PLACSP (Estatal/Adheridas)",
+    "source": "placsp_643",
+    "status_code": "PUB",
+    "lot_id": "2",
+    "lot_title": "Lote 2 - Ordinador gamma mitjana.",
+    "pbl_sin_iva": 1630.0,
+    "pbl_con_iva": 1972.3,
+    "vec": null,
+    "parent_pbl_sin_iva": null,
+    "cpv_codes": [
+      "30200000",
+      "32420000",
+      "30213300",
+      "32522000",
+      "30230000",
+      "30213100",
+      "72268000",
+      "30237400",
+      "48000000"
+    ],
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=xpSApMdhJMvN3k3tjedSGw%3D%3D",
+    "url_json_licitacio": null,
+    "documents": [
+      {
+        "doc_type": "PCAP",
+        "doc_id": "PCAP.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=P58Z26Ns4HsL8qFLSC2g8Tfjm9X025Fx4TfEbAX%2BNiPdQ0i1/ECO5mNfcdDglem81YN3WeXxCeE86rCBPGfKG/R0VOfjzFKMUMXt/8pxRk0ZyAJWGsSt0OzTSTyw9JAs"
+      },
+      {
+        "doc_type": "PPT",
+        "doc_id": "PPT.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=1JNPi5gbZ6xxK/LDHEBZuG0Ga0g7CZW83ySH9Ao2YAstSegQTE2ilAcKrUjnMPXFr/zTTVPVZ5OkxM1q6wDJYYEpqYIqvwH9ESAUIh/JxpaB0nvVKRzfe4rpHcnlPhSZ"
+      },
+      {
+        "doc_type": "ANEXO",
+        "doc_id": "LIC_000014_2026.xml",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=J8D7qk5zynL%2BvMCkO0E/f07CaYErTFvcTDmIgiN/HOzK7AV%2BntFYce8vw0QQW6B/GdmVmQeRd2ZFu4cJZI8k0ZzDR91FR2fMtsIi7Jo/u0EC1/zDIE0Kw/PWNnLS0Z0z"
+      },
+      {
+        "doc_type": "ANEXO",
+        "doc_id": "ANNEXOS EDITABLES.docx",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=F1/IifTYmuJbAxqccFu5sbEiMuVOLWDVWhJePRvQ/8an4tRxfQqse0yuMqUYYy49kXfpWWD4DaFKXvAqKKiki8s4uNLptkhGxes0UtTQ8qgZyAJWGsSt0OzTSTyw9JAs"
+      }
+    ],
+    "is_cancelled_or_withdrawn": false,
+    "flags": [
+      "Lote 2"
+    ],
+    "tech_prefilter_match": true,
+    "tech_match_reasons": [
+      "CPV:72268000,48000000"
+    ],
+    "budget_band": "within_budget",
+    "decision": "discarded",
+    "discard_reason": "Exclusión temática: compra o renovación pura de licencias comerciales estándar",
+    "first_cn_date": "2026-11-24",
+    "deadline_date": "2026-12-09",
+    "deadline_time": "23:59:00"
+  },
+  {
+    "candidate_id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009630#lot-2",
+    "atom_id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009630",
+    "expediente": "S-04790-2026",
+    "title": "Londres - Linea Internet Fibra y Firewall Protección de Red",
+    "organo_contratacion": "Compras de la Corporación de Radio y Televisión Española S.A.",
+    "region": "PLACSP (Estatal/Adheridas)",
+    "source": "placsp_643",
+    "status_code": "PUB",
+    "lot_id": "2",
+    "lot_title": "Lote 2",
+    "pbl_sin_iva": 1636.86,
+    "pbl_con_iva": 1636.86,
+    "vec": null,
+    "parent_pbl_sin_iva": null,
+    "cpv_codes": [
+      "72411000"
+    ],
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=q7FNF4boseO7JOCXkOhcDg%3D%3D",
+    "url_json_licitacio": null,
+    "documents": [
+      {
+        "doc_type": "PCAP",
+        "doc_id": "PLIEGOCONDGENERALES.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=aKOU3WH6VbDOtXftsSSqXJp/mPeDrk1TYPF5QWxXCy5gXdBYIrzOW7yIsICsYkwg5tHt13oZz08HGw0vNBR%2BS0/bCTSaJbSfRfqMRngB5SLDdQD9RyhUmzT4jZ2In4zL"
+      },
+      {
+        "doc_type": "PPT",
+        "doc_id": "PLIEGOTECNICO.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=REzdDAHhlvzeKZliL4xk4YOa2oJnRRZdtMQIZvQlLx09FeLBZ9f4H2i6Lcv81oMmYHauD9RikSIS6EIucJL7eKFCqt1F/4oUnfyJ3S0zz1qHAj0WEJrB5sP7amrh2jBD"
+      }
+    ],
+    "is_cancelled_or_withdrawn": false,
+    "flags": [
+      "Lote 2"
+    ],
+    "tech_prefilter_match": true,
+    "tech_match_reasons": [
+      "CPV:72411000"
+    ],
+    "budget_band": "within_budget",
+    "decision": "discarded",
+    "discard_reason": "Exclusión temática: telecomunicaciones o conectividad pura",
+    "first_cn_date": "2026-11-24",
+    "deadline_date": "2026-12-11",
+    "deadline_time": "14:00:00"
+  },
+  {
+    "candidate_id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009380#lot-1",
+    "atom_id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009380",
+    "expediente": "LIC_000014/2026",
+    "title": "Subministrament d´equipament informàtic i llicència d´Autocad LT.",
+    "organo_contratacion": "Consejería Delegada de Servicios Informáticos Local de Menorca, S.A.",
+    "region": "PLACSP (Estatal/Adheridas)",
+    "source": "placsp_643",
+    "status_code": "PUB",
+    "lot_id": "1",
+    "lot_title": "Lote 1 - Ordinador portàtil gamma alta.",
+    "pbl_sin_iva": 11570.24,
+    "pbl_con_iva": 13999.99,
+    "vec": null,
+    "parent_pbl_sin_iva": null,
+    "cpv_codes": [
+      "30213100",
+      "72268000",
+      "30200000",
+      "30230000",
+      "30213300",
+      "48000000",
+      "32522000",
+      "30237400",
+      "32420000"
+    ],
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=xpSApMdhJMvN3k3tjedSGw%3D%3D",
+    "url_json_licitacio": null,
+    "documents": [
+      {
+        "doc_type": "PCAP",
+        "doc_id": "PCAP.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=P58Z26Ns4HsL8qFLSC2g8Tfjm9X025Fx4TfEbAX%2BNiPdQ0i1/ECO5mNfcdDglem81YN3WeXxCeE86rCBPGfKG/R0VOfjzFKMUMXt/8pxRk0ZyAJWGsSt0OzTSTyw9JAs"
+      },
+      {
+        "doc_type": "PPT",
+        "doc_id": "PPT.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=1JNPi5gbZ6xxK/LDHEBZuG0Ga0g7CZW83ySH9Ao2YAstSegQTE2ilAcKrUjnMPXFr/zTTVPVZ5OkxM1q6wDJYYEpqYIqvwH9ESAUIh/JxpaB0nvVKRzfe4rpHcnlPhSZ"
+      },
+      {
+        "doc_type": "ANEXO",
+        "doc_id": "LIC_000014_2026.xml",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=J8D7qk5zynL%2BvMCkO0E/f07CaYErTFvcTDmIgiN/HOzK7AV%2BntFYce8vw0QQW6B/GdmVmQeRd2ZFu4cJZI8k0ZzDR91FR2fMtsIi7Jo/u0EC1/zDIE0Kw/PWNnLS0Z0z"
+      },
+      {
+        "doc_type": "ANEXO",
+        "doc_id": "ANNEXOS EDITABLES.docx",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=F1/IifTYmuJbAxqccFu5sbEiMuVOLWDVWhJePRvQ/8an4tRxfQqse0yuMqUYYy49kXfpWWD4DaFKXvAqKKiki8s4uNLptkhGxes0UtTQ8qgZyAJWGsSt0OzTSTyw9JAs"
+      }
+    ],
+    "is_cancelled_or_withdrawn": false,
+    "flags": [
+      "Lote 1"
+    ],
+    "tech_prefilter_match": true,
+    "tech_match_reasons": [
+      "CPV:72268000,48000000"
+    ],
+    "budget_band": "within_budget",
+    "decision": "discarded",
+    "discard_reason": "Exclusión temática: compra o renovación pura de licencias comerciales estándar",
+    "first_cn_date": "2026-11-24",
+    "deadline_date": "2026-12-09",
+    "deadline_time": "23:59:00"
+  },
+  {
+    "candidate_id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009516",
+    "atom_id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009516",
+    "expediente": "115909/2026",
+    "title": "Servicio de estudio y seguimiento de fauna invertebrada en las acciones Tipo B del Proyecto Castellón Naturaleza en Red que cuenta con el apoyo de la Fundación Biodiversidad del Ministerio para la Transición Ecológica y el Reto Demográfico financiado por la Unión Europea mediante la convocatoria de Ayudas FEDER para el impulso de la renaturalización",
+    "organo_contratacion": "Junta de Gobierno del Ayuntamiento de Castellón de la Plana",
+    "region": "PLACSP (Estatal/Adheridas)",
+    "source": "placsp_643",
+    "status_code": "PUB",
+    "lot_id": null,
+    "lot_title": null,
+    "pbl_sin_iva": 18000.0,
+    "pbl_con_iva": 21780.0,
+    "vec": 18000.0,
+    "parent_pbl_sin_iva": null,
+    "cpv_codes": [
+      "73110000"
+    ],
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=14PF7%2BUAWjfXOjazN1Dw9Q%3D%3D",
+    "url_json_licitacio": null,
+    "documents": [
+      {
+        "doc_type": "PCAP",
+        "doc_id": "PCAP SEGUIMIENTO FAUNA.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Y499Bvvor41B8cNK4OQxjztg2jvm24KoeYBl9s7zIHz9Sj2/ZRcO1zDNO0fkMZzu4qLPlpsu6APrREK1NtDeZArRxNgxNyCScSEYT61StzcZyAJWGsSt0OzTSTyw9JAs"
+      },
+      {
+        "doc_type": "PPT",
+        "doc_id": "PPTP SEGUIMIENTO INVERTEBRADOS.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=2ZvIcE1ts7ob0saO1omZPYqhreVJE8uHyZ7fyE7V5Q2ZUSBnlPvlnUbQvEAc9Kj%2BiiQs3DWuOjSDF1%2BPY6V2xkAwM0m7Z23Bcy0%2BkXmuevHfdyQgZAdTm3EfcUAC7CJ6"
+      }
+    ],
+    "is_cancelled_or_withdrawn": false,
+    "flags": [],
+    "tech_prefilter_match": true,
+    "tech_match_reasons": [
+      "CPV:73110000"
+    ],
+    "budget_band": "within_budget",
+    "decision": "discarded",
+    "discard_reason": "Exclusión temática: I+D (CPV 73*) ajeno a software, datos o IA",
+    "first_cn_date": "2026-11-24",
+    "deadline_date": "2026-12-09",
+    "deadline_time": "23:59:00"
+  },
+  {
+    "candidate_id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009788",
+    "atom_id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009788",
+    "expediente": "26/ANT/59252",
+    "title": "Suministro final de la licencia Signals ChemDraw University Edition Medium 151 a 300 usuarios con cobertura de servicios de mantenimiento y soporte, siendo necesaria para la docencia en la Universidad de Sevilla.",
+    "organo_contratacion": "Rectorado de la Universidad de Sevilla",
+    "region": "PLACSP (Estatal/Adheridas)",
+    "source": "placsp_643",
+    "status_code": "PUB",
+    "lot_id": null,
+    "lot_title": null,
+    "pbl_sin_iva": 21098.0,
+    "pbl_con_iva": 25528.58,
+    "vec": 21098.0,
+    "parent_pbl_sin_iva": null,
+    "cpv_codes": [
+      "48000000"
+    ],
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=QbMA4HVOSVV9PLkba5eRog%3D%3D",
+    "url_json_licitacio": null,
+    "documents": [
+      {
+        "doc_type": "PCAP",
+        "doc_id": "03 PCAP.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=K7DqUoR/vq4ernjbruHTPxbcvHKzaAAQ0tYb5IFLBgeKptu9u27XzCS4OTzeFuG/z/0tnRACEhSPpNE4N2zBfw2LqpuA5xqnEew6YdJjdb4C1/zDIE0Kw/PWNnLS0Z0z"
+      },
+      {
+        "doc_type": "PPT",
+        "doc_id": "06 PPT.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=n2%2B1gp/CtdxkgKMD1hXRNrVwolo7Fa3Ig4V3EwQ4A%2B6gE94Xd0m/Ahc59l3wVdUrdIIagG3HKDz%2BGg3Ajb60QzJfQb3LqR3GB9XgQcJiyXj6CYyL7SIrUOBFfNf52ZqA"
+      },
+      {
+        "doc_type": "ANEXO",
+        "doc_id": "05 Modelos PCAP.docx",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=4%2BajQpcbYjjY6o13Mi2XgbICr9sKK%2BPwyDe7eFWBeNgwg57yKW0ZEZ/3MPMT2QowG4716Uof7TzrUQWj2asQYD/gMExttxhI//8c93iRXJe1aXEvq3KHa/AEHgtDrQw0"
+      },
+      {
+        "doc_type": "ANEXO",
+        "doc_id": "0 Autorizacion Admon Reajuste Anualidades.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=1cdkRIcijSHgvYlNa1dFM%2BONFzN5m/m4Ww4wkkzZ4ITSDRQcbiUALSl9v6dQ90tICQcS9j3E3q6hC5zrhvf%2Bo3M/LqaG5du4kFe%2BmgMmENV45ClyWkoJ44mKM70IFcOu"
+      },
+      {
+        "doc_type": "ANEXO",
+        "doc_id": "04 ANEXOS PCAP.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=brX3wV%2B897xRCeVWAd4dZV39oulPO93yWZIZuwsgeQHKwDqxjuxPomrkZaWzzAzXfn%2BxCCPwsTd0Qjm/drL8h1QTO1immNJJK/6AmYaqcuDVTD3T98KC0nSgQFM0q%2B5s"
+      }
+    ],
+    "is_cancelled_or_withdrawn": false,
+    "flags": [],
+    "tech_prefilter_match": true,
+    "tech_match_reasons": [
+      "CPV:48000000"
+    ],
+    "budget_band": "within_budget",
+    "decision": "discarded",
+    "discard_reason": "Exclusión temática: compra o renovación pura de licencias comerciales estándar",
+    "first_cn_date": "2026-11-24",
+    "deadline_date": "2026-12-10",
+    "deadline_time": "18:00:00"
+  },
+  {
+    "candidate_id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997733",
+    "atom_id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997733",
+    "expediente": "2611MS04",
+    "title": "Renovar per un any més la subscripció de les llicències de RedHat actuals. * 17 Red Hat Enterprise Linux Server, Standard (Physical or Virtual Nodes) * 1 Red Hat JBoss Enterprise Application Platform, 16-Core Standard",
+    "organo_contratacion": "Corporació Catalana de Mitjans Audiovisuals, SA (CCMA, SA)",
+    "region": "Cataluña",
+    "source": "placsp_1044",
+    "status_code": "PUB",
+    "lot_id": null,
+    "lot_title": null,
+    "pbl_sin_iva": 22000.0,
+    "pbl_con_iva": 26620.0,
+    "vec": 22000.0,
+    "parent_pbl_sin_iva": null,
+    "cpv_codes": [
+      "48700000",
+      "48700000-5"
+    ],
+    "link": "https://contractaciopublica.cat/ca/detall-publicacio/4f2c6e23-791f-4bcb-abf9-fda32fbc0089/300947898",
+    "url_json_licitacio": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300947898/bogY4H9iN3MX3ohmm6vuaIuXGVodj_KgmcpWX4cSiVUo5Tk8qnDiLcYteMnlUgf0yAxxkjyiONXCcf_9obRMpDeI8y-jEl_bk5tY_MjXc2whh1nvOmoPJjb-SlUwRcHYxKrfl7h9GbJmOCA-pMxHLa5CtO-uqtB106q0zZefwhTgxdcqDBKKGJxz7tefvzZIlxQCPXhmFXX7Gz4bTOu4GhjE1ktkKUlGL5D1a_3TKmfMyleEXr-xS4oSxC0XDaw4UBWo7pU_q0bV5xC6TNxkZqRmTE-ySfxNU-dKhBI4JBJSljbhElX7Zt8JYx6gYN4hM6YFJQdk_xHJk0YLBRC4JQ==",
+    "documents": [
+      {
+        "doc_type": "PCAP",
+        "doc_id": "PCA QC 2611MS04.pdf",
+        "title": null,
+        "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302829724/7FAD866EDDC8DBBACBE3752C26E01977"
+      },
+      {
+        "doc_type": "PPT",
+        "doc_id": "PPT 2611MS04.pdf",
+        "title": null,
+        "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302829725/925E93E27BC2C1A81C6AF6B604672CAA"
+      }
+    ],
+    "is_cancelled_or_withdrawn": false,
+    "flags": [],
+    "tech_prefilter_match": true,
+    "tech_match_reasons": [
+      "CPV:48700000,48700000-5"
+    ],
+    "budget_band": "within_budget",
+    "decision": "discarded",
+    "discard_reason": "Exclusión temática: compra o renovación pura de licencias comerciales estándar",
+    "first_cn_date": "2026-11-24",
+    "deadline_date": "2026-12-09",
+    "deadline_time": "13:00:59"
+  },
+  {
+    "candidate_id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009809",
+    "atom_id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009809",
+    "expediente": "310/26",
+    "title": "Suministro de Licencias DocuWare y bolsa de horas para actuaciones técnicas de la plataforma.",
+    "organo_contratacion": "Junta de Gobierno del Ayuntamiento de Santander",
+    "region": "PLACSP (Estatal/Adheridas)",
+    "source": "placsp_643",
+    "status_code": "PUB",
+    "lot_id": null,
+    "lot_title": null,
+    "pbl_sin_iva": 23170.0,
+    "pbl_con_iva": 28035.7,
+    "vec": 23170.0,
+    "parent_pbl_sin_iva": null,
+    "cpv_codes": [
+      "48218000"
+    ],
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=3eYPthX%2B0J4ZDGvgaZEVxQ%3D%3D",
+    "url_json_licitacio": null,
+    "documents": [
+      {
+        "doc_type": "PCAP",
+        "doc_id": "Pliego de clausulas administrativas particulares.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=fK0uhojQdzpHk8Vw2lCmQOSiuWym3wTLoRJeFxHmrAWmYTqv%2BXpcdB%2B8g3Au7JHDcje16/RuggqotHDsiWeR921ji6hT9b%2BY5C4Yc/ciL1ht/o8fNevwsujgRzaBbugn"
+      },
+      {
+        "doc_type": "PPT",
+        "doc_id": "Pliego de prescripciones tecnicas.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=4gMYFPFbisNH4/nvIJkihwSxBInHFPpFnHGSIzKk4j2azHt1spXCJeG4aCng7VxebkClBoLJ6Mhz6oTt/Oroh69VwHQOHGvSz0uCcW0zvnmB0nvVKRzfe4rpHcnlPhSZ"
+      },
+      {
+        "doc_type": "ANEXO",
+        "doc_id": "Cuadro de caracteristicas.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=4NOq0sGdPZyckAU0h2gir3YP5pCpa6cQG8W252vOBsOHYUBQUPJbXIPU7oHDXjrvzkPKtiij7jQXQ/QN6uEI14CT0UpNA35RUjiSu%2Bb4xzi1aXEvq3KHa/AEHgtDrQw0"
+      },
+      {
+        "doc_type": "ANEXO",
+        "doc_id": "Anexos.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Ni8vmjYGnY7TfhTmvCJxkJ1/hkVI1hxfUJlqfIu3oKVU/eyp%2BjN70DX7XR7x02Q38bJajAr3gaWgGEz8nOAqLXDQuhGXQZRR12JyDauA6EP3GVhXrFFqN7yFncy7YfRK"
+      }
+    ],
+    "is_cancelled_or_withdrawn": false,
+    "flags": [],
+    "tech_prefilter_match": true,
+    "tech_match_reasons": [
+      "CPV:48218000"
+    ],
+    "budget_band": "within_budget",
+    "decision": "discarded",
+    "discard_reason": "Exclusión temática: compra o renovación pura de licencias comerciales estándar",
+    "first_cn_date": "2026-11-24",
+    "deadline_date": "2026-12-10",
+    "deadline_time": "23:59:00"
+  },
+  {
+    "candidate_id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009773",
+    "atom_id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009773",
+    "expediente": "1126.1026R",
+    "title": "Suministro e instalación del sistema de megafonía.",
+    "organo_contratacion": "Presidencia de la Diputación Provincial de Cáceres",
+    "region": "PLACSP (Estatal/Adheridas)",
+    "source": "placsp_643",
+    "status_code": "PUB",
+    "lot_id": null,
+    "lot_title": null,
+    "pbl_sin_iva": 25938.99,
+    "pbl_con_iva": 31386.18,
+    "vec": 25938.99,
+    "parent_pbl_sin_iva": null,
+    "cpv_codes": [
+      "48952000"
+    ],
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=1v7l5lkVrYeGCFcHcNGIlQ%3D%3D",
+    "url_json_licitacio": null,
+    "documents": [
+      {
+        "doc_type": "PCAP",
+        "doc_id": "4225520-PliegodeC-7CRCPCAP11261026R_SUBSANADOF.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=QeM03088B25TepjEjOGgaNsQ2L1BaVFGjKP2l7Yn5/uVevJvHBDfXp03kaiKjywfq8GfuD5KARG9KeRLEXmZwy63QImuF0KjR5tVrqwSKYAC1/zDIE0Kw/PWNnLS0Z0z"
+      },
+      {
+        "doc_type": "PPT",
+        "doc_id": "4222935-Pliego-61PPTMegafoniaPintoressubsanado.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=TFunwTPjTgAewV4BwdIWjY/3CeO5Twrg80FL3WkKvPvnHQlEq5mdJILlYuTXQn1aB4kxA60Icj4TkF5rmLoPdFXfcvNuxQTF2GTKNRMI3euB0nvVKRzfe4rpHcnlPhSZ"
+      }
+    ],
+    "is_cancelled_or_withdrawn": false,
+    "flags": [],
+    "tech_prefilter_match": true,
+    "tech_match_reasons": [
+      "CPV:48952000"
+    ],
+    "budget_band": "within_budget",
+    "decision": "discarded",
+    "discard_reason": "Exclusión temática: hardware puro o soporte microinformático físico",
+    "first_cn_date": "2026-11-24",
+    "deadline_date": "2026-12-10",
+    "deadline_time": "23:59:00"
+  },
+  {
+    "candidate_id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009879",
+    "atom_id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009879",
+    "expediente": "300/2026/00590",
+    "title": "Contrato de suministro de una plataforma para la gestión de clubs de lectura virtuales y las licencias de ebooks necesarias para su desarrollo",
+    "organo_contratacion": "Área de Gobierno de Cultura, Turismo y Deporte",
+    "region": "PLACSP (Estatal/Adheridas)",
+    "source": "placsp_643",
+    "status_code": "PUB",
+    "lot_id": null,
+    "lot_title": null,
+    "pbl_sin_iva": 28820.96,
+    "pbl_con_iva": 34873.36,
+    "vec": 57641.92,
+    "parent_pbl_sin_iva": null,
+    "cpv_codes": [
+      "30211300"
+    ],
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=8B%2BBQLiuBxw3vLk2DU2Ddg%3D%3D",
+    "url_json_licitacio": null,
+    "documents": [
+      {
+        "doc_type": "PCAP",
+        "doc_id": "28887833-PliegodeClusulasAdminist-001001PCA_OE.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=WGglP8hnlLCE1wW48ebeDnY9v19wtE4T/6QtdoYAnBVRkheuRajZZnZRSG93yvdsj23F5JRZ0AeU7Y6wk9I0PP/d%2BBCstsjh/23c1QMG4cffdyQgZAdTm3EfcUAC7CJ6"
+      },
+      {
+        "doc_type": "PPT",
+        "doc_id": "29250643--PPTClubLecturaVirtualfirmado_2026102.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Z5vv4YzyFjNHHEWJL6DlszXJIzmxTbAbMtZORBurClColOGEb3ChaHFJMemJlaaM7ygwPdoZzfOiRhZ%2BJv3Srjwf66Zx612p1zMC41pIkSgZyAJWGsSt0OzTSTyw9JAs"
+      }
+    ],
+    "is_cancelled_or_withdrawn": false,
+    "flags": [],
+    "tech_prefilter_match": true,
+    "tech_match_reasons": [
+      "CPV302+kw:30211300",
+      "kw:plataforma_sede"
+    ],
+    "budget_band": "within_budget",
+    "decision": "discarded",
+    "discard_reason": "Exclusión temática: compra o renovación pura de licencias comerciales estándar",
+    "first_cn_date": "2026-11-24",
+    "deadline_date": "2026-12-11",
+    "deadline_time": "23:59:00"
+  },
+  {
+    "candidate_id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997632#lot-0",
+    "atom_id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997632",
+    "expediente": "PcPG/2026/829652",
+    "title": "AMT-2027-0009: Contratación del suministro de las suscripciones del software comercial para la textualización y el dictado Invox en el Instituto de Medicina Legal de Galicia",
+    "organo_contratacion": "Axencia para a Modernización Tecnolóxica de Galicia (AMTEGA)",
+    "region": "Galicia",
+    "source": "placsp_1044",
+    "status_code": "PUB",
+    "lot_id": "0",
+    "lot_title": "L0 - AMT-2027-0009: Contratación del suministro de las suscripciones del software comercial para la textu ...",
+    "pbl_sin_iva": 29040.0,
+    "pbl_con_iva": null,
+    "vec": 24000.0,
+    "parent_pbl_sin_iva": null,
+    "cpv_codes": [
+      "48000000"
+    ],
+    "link": "https://www.contratosdegalicia.gal/licitacion?N=829652",
+    "url_json_licitacio": null,
+    "documents": [],
+    "is_cancelled_or_withdrawn": false,
+    "flags": [
+      "Galicia: posible importe con IVA en XML"
+    ],
+    "tech_prefilter_match": true,
+    "tech_match_reasons": [
+      "CPV:48000000",
+      "kw:software"
+    ],
+    "budget_band": "within_budget",
+    "decision": "discarded",
+    "discard_reason": "Exclusión temática: compra o renovación pura de licencias comerciales estándar",
+    "first_cn_date": "2026-11-24",
+    "deadline_date": "2026-12-11",
+    "deadline_time": "14:00:00"
+  },
+  {
+    "candidate_id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997661",
+    "atom_id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997661",
+    "expediente": "914787/26",
+    "title": "Contracte administratiu de subministrament consistent en la subscripció de llicencies del programari BIMcollab",
+    "organo_contratacion": "Àrea Metropolitana de Barcelona",
+    "region": "Cataluña",
+    "source": "placsp_1044",
+    "status_code": "PUB",
+    "lot_id": null,
+    "lot_title": null,
+    "pbl_sin_iva": 32793.0,
+    "pbl_con_iva": 39679.53,
+    "vec": 32793.0,
+    "parent_pbl_sin_iva": null,
+    "cpv_codes": [
+      "48000000",
+      "48000000-8"
+    ],
+    "link": "https://contractaciopublica.cat/ca/detall-publicacio/570d7a9a-2ec6-4a26-89d0-4990beadccff/300948704",
+    "url_json_licitacio": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300948704/rYN-YuTgPMdHI3jzhHDC_wZnWUw7Dj5uDDUO7uKqZBmXale4_z6tO2J5xgaeVIKyjUnw2DKiKgUKiOJcFldl_NMRLXUO2LyCWpjVdtQQhtLTEe_2Z1rksuzuEohqNK-MFRuzXXjcKeV9xRQwfKj1B0VrqGQVIg-r-rk0Mu6Ntp6QM68h-iRbKXPfBnSWzlqgBAvbsIeyK5UADlsIdTRf1YRl6OdY2vmB0KbdcK4n-v8hYHjITsW01qbJdzJHZD6fjGUdNWJOoWUf6RRqmUr0GqvB4Aq2hJKY1rOOtE82L2lFPh7Iom4_JBWl07uz3v0BoMgyQ4Ykw3OxykcUoUsmag==",
+    "documents": [
+      {
+        "doc_type": "PCAP",
+        "doc_id": "914787-26 plec administratiu.pdf",
+        "title": null,
+        "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302832984/EF1E0635F2287EBC3D59A69CD4E58ECD"
+      },
+      {
+        "doc_type": "PPT",
+        "doc_id": "914787-26 plec tècnic.pdf",
+        "title": null,
+        "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302832987/98FF69252160B7565D9957764062280C"
+      }
+    ],
+    "is_cancelled_or_withdrawn": false,
+    "flags": [],
+    "tech_prefilter_match": true,
+    "tech_match_reasons": [
+      "CPV:48000000,48000000-8",
+      "kw:software"
+    ],
+    "budget_band": "within_budget",
+    "decision": "discarded",
+    "discard_reason": "Exclusión temática: compra o renovación pura de licencias comerciales estándar",
+    "first_cn_date": "2026-11-24",
+    "deadline_date": "2026-12-09",
+    "deadline_time": "14:00:00"
+  },
+  {
+    "candidate_id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009461",
+    "atom_id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009461",
+    "expediente": "2026CONTRA000112",
+    "title": "La  adquisición de tres licencias de Autodesk Architecture, Engineering and Construcction Collection, para el departamento de Urbanismo del Ayuntamiento de Antequera, con una vigencia de tres años, así como el servicio de soporte técnico necesario para su instalación y mantenimiento durante dicho periodo.",
+    "organo_contratacion": "Teniente de Alcalde de Contratación del Ayuntamiento de Antequera",
+    "region": "PLACSP (Estatal/Adheridas)",
+    "source": "placsp_643",
+    "status_code": "PUB",
+    "lot_id": null,
+    "lot_title": null,
+    "pbl_sin_iva": 33600.0,
+    "pbl_con_iva": 40656.0,
+    "vec": 33600.0,
+    "parent_pbl_sin_iva": null,
+    "cpv_codes": [
+      "48321000"
+    ],
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Qyvu%2BZ7rojcaF6cS8TCh%2FA%3D%3D",
+    "url_json_licitacio": null,
+    "documents": [
+      {
+        "doc_type": "PCAP",
+        "doc_id": "PCAP 2026-112.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=%2Bl0bg3tkbr33KSyq1vY4dExWnP369BokrlPLXB/fATmwD4hd82JT7lC6SabBcv5v5cJA3aw7reRgCOn2wrnT/vxeTid5BYlR%2BmqxcVV1pPJJOVDbGCDM%2BMigrvuVS7Rv"
+      },
+      {
+        "doc_type": "PPT",
+        "doc_id": "PPT 2026-112.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=3G3vQoC%2BSko6j12vE62hL7pFgUez6GH2Rd/XVPieLt2ZKzZYkepeRZz%2BmL4obRdiS2z77kWdi63oh6dxK3ktnkYYhCiI/9zd0GoRE/NB9uY//q7NB2iMZvNyf0xrJmjt"
+      }
+    ],
+    "is_cancelled_or_withdrawn": false,
+    "flags": [],
+    "tech_prefilter_match": true,
+    "tech_match_reasons": [
+      "CPV:48321000"
+    ],
+    "budget_band": "within_budget",
+    "decision": "discarded",
+    "discard_reason": "Exclusión temática: compra o renovación pura de licencias comerciales estándar",
+    "first_cn_date": "2026-11-24",
+    "deadline_date": "2026-12-09",
+    "deadline_time": "23:59:00"
+  },
+  {
+    "candidate_id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997692",
+    "atom_id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997692",
+    "expediente": "2026-02",
+    "title": "Contratación del servicio integral de comunicación, difusión y gestión del entorno digital de Mobility Lab Vitoria-Gasteiz, incluyendo la comunicación y diseminación de los proyectos del Programa del Espacio de Datos.",
+    "organo_contratacion": "Fundación Vitoria-Gasteiz Araba Mobility Lab-Director Gerente",
+    "region": "País Vasco",
+    "source": "placsp_1044",
+    "status_code": "PUB",
+    "lot_id": null,
+    "lot_title": null,
+    "pbl_sin_iva": 42000.0,
+    "pbl_con_iva": null,
+    "vec": 42000.0,
+    "parent_pbl_sin_iva": null,
+    "cpv_codes": [
+      "79340000"
+    ],
+    "link": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso744343/es_doc/index.html",
+    "url_json_licitacio": null,
+    "documents": [
+      {
+        "doc_type": "PCAP",
+        "doc_id": "PCAP_Comunicacion.pdf",
+        "title": null,
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=13996675&R01HNoPortal=true"
+      },
+      {
+        "doc_type": "PPT",
+        "doc_id": "PPTP_Comunicación.pdf",
+        "title": null,
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=13996677&R01HNoPortal=true"
+      }
+    ],
+    "is_cancelled_or_withdrawn": false,
+    "flags": [],
+    "tech_prefilter_match": true,
+    "tech_match_reasons": [
+      "kw:web_dev",
+      "kw:datos_analitica"
+    ],
+    "budget_band": "within_budget",
+    "decision": "discarded",
+    "discard_reason": "Exclusión temática: comunicación/marketing (CPV 7934*) con gestión de entorno digital accesoria",
+    "first_cn_date": "2026-11-24",
+    "deadline_date": "2026-12-09",
+    "deadline_time": "23:59:00"
+  },
+  {
+    "candidate_id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997613",
+    "atom_id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997613",
+    "expediente": "2026/CO_SSUM/0046",
+    "title": "Renovación soporte y mantenimiento de 10 licencias perpetuas CA-PLEX",
+    "organo_contratacion": "Ayuntamiento de Vitoria-Gasteiz-Concejala Delegada del Departamento de Modernización de la Administración",
+    "region": "País Vasco",
+    "source": "placsp_1044",
+    "status_code": "PUB",
+    "lot_id": null,
+    "lot_title": null,
+    "pbl_sin_iva": 44628.09,
+    "pbl_con_iva": null,
+    "vec": 44628.09,
+    "parent_pbl_sin_iva": null,
+    "cpv_codes": [
+      "48218000"
+    ],
+    "link": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso766529/es_doc/index.html",
+    "url_json_licitacio": null,
+    "documents": [
+      {
+        "doc_type": "PCAP",
+        "doc_id": "5994610_CO_SSUM_Pliego_Clausulas_Administrativas_Particulare.pdf",
+        "title": null,
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=13999434&R01HNoPortal=true"
+      },
+      {
+        "doc_type": "PPT",
+        "doc_id": "5994839_CO_Pliego_Prescripciones_Tecnicas_Particulares.pdf",
+        "title": null,
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=13999435&R01HNoPortal=true"
+      }
+    ],
+    "is_cancelled_or_withdrawn": false,
+    "flags": [],
+    "tech_prefilter_match": true,
+    "tech_match_reasons": [
+      "CPV:48218000"
+    ],
+    "budget_band": "within_budget",
+    "decision": "discarded",
+    "discard_reason": "Exclusión temática: compra o renovación pura de licencias comerciales estándar",
+    "first_cn_date": "2026-11-24",
+    "deadline_date": "2026-12-16",
+    "deadline_time": "14:00:00"
+  },
+  {
+    "candidate_id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997641",
+    "atom_id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997641",
+    "expediente": "8004330008-2026-0011604",
+    "title": "L’objecte d’aquest contracte és el subministrament de la plataforma GLPI en modalitat SaaS (Software as a Service), model de distribució on les aplicacions informàtiques s’allotgen al núvol i s’utilitzen a través d’internet, amb la subscripció de les llicències dels productes GLPI i de manteniment i suport per la Diputació de Tarragona i els Consells Comarcals del Camp de Tarragona, Terres de l’Ebre i Baix Penedès.",
+    "organo_contratacion": "Diputació de Tarragona",
+    "region": "Cataluña",
+    "source": "placsp_1044",
+    "status_code": "PUB",
+    "lot_id": null,
+    "lot_title": null,
+    "pbl_sin_iva": 57600.0,
+    "pbl_con_iva": 69696.0,
+    "vec": 59904.0,
+    "parent_pbl_sin_iva": null,
+    "cpv_codes": [
+      "48331000",
+      "48331000-7"
+    ],
+    "link": "https://contractaciopublica.cat/ca/detall-publicacio/eed8f7af-3fd6-4bdd-b7a7-de98a64f5c05/300948818",
+    "url_json_licitacio": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300948818/XFQCYGrpCVJOhNfF41g99otmop3dobgMp0WuKU8sD3nsXfZ_JscMQbAlouU3x5343YBTAi4ranikARRA2KcjVQJL5A7T8DDN0sJ-f1EniKIOJ44HC_8pVlOjEj02_BbLwIBUNGF8j20-sdzRmy3b74vNBrf45YFQ7iRnIT4z2ttM8o-U1kVuP1ROgThGzmrSx0Rn1Rl5Ve2wCn_BYn0aekye9XEDUG2gtPb-PoPAVs-TeOy7q-i7mznTtnKnLa38xgEhiVJpw0basM2n2pmNcdNRX6huAb0eIgD6oA_jjcmn5Tx8z7Rz7T4QQLf5LSEgiWiS9jqqsSHMKS_842wBWw==",
+    "documents": [
+      {
+        "doc_type": "PCAP",
+        "doc_id": "PCA_8004330008_2026_0011604.pdf",
+        "title": null,
+        "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302833707/406E60BB62A68B7FB33DFBB90FC218CB"
+      },
+      {
+        "doc_type": "PPT",
+        "doc_id": "PPT_8004330008_2026_0011604.pdf",
+        "title": null,
+        "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302833708/F0D0A561A41B7722591273E3D01DBEE3"
+      }
+    ],
+    "is_cancelled_or_withdrawn": false,
+    "flags": [],
+    "tech_prefilter_match": true,
+    "tech_match_reasons": [
+      "CPV:48331000,48331000-7",
+      "kw:software",
+      "kw:apps"
+    ],
+    "budget_band": "within_budget",
+    "decision": "discarded",
+    "discard_reason": "Exclusión temática: compra o renovación pura de licencias comerciales estándar",
+    "first_cn_date": "2026-11-24",
+    "deadline_date": "2026-12-02",
+    "deadline_time": "14:00:00"
+  },
+  {
+    "candidate_id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009677",
+    "atom_id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009677",
+    "expediente": "PAS 05 - 2026",
+    "title": "Prestación del servicio de asistencia técnica y asesoramiento en la implantación de medidas en el ámbito de la sostenibilidad urbana en la Diputación de Lugo y municipios de Felgueiras, Gondomar, Macedo de Cavaleiros, Valongo y Vila Real, en el marco del proyecto SIRBEC, cofinanciado por el programa Interreg España-Portugal (POCTEP) 2021-2027.",
+    "organo_contratacion": "Secretaría General Eixo Atlántico do Noroeste Peninsular",
+    "region": "PLACSP (Estatal/Adheridas)",
+    "source": "placsp_643",
+    "status_code": "PUB",
+    "lot_id": null,
+    "lot_title": null,
+    "pbl_sin_iva": 60000.0,
+    "pbl_con_iva": 72600.0,
+    "vec": 72600.0,
+    "parent_pbl_sin_iva": null,
+    "cpv_codes": [
+      "73200000",
+      "79311000"
+    ],
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=vp87d%2B1PPE0wYTJJ03sHog%3D%3D",
+    "url_json_licitacio": null,
+    "documents": [
+      {
+        "doc_type": "PCAP",
+        "doc_id": "Pliego clausula Administrativas.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=4ecflE0m8HLINiRIp%2BV4cNhIrfXVii0UULYQl8lg5aAjte3vDmNn/qne934KScpRM2atSkhq%2BH6puSrqqDGD%2BGhW/yReTshZ0HGmg1/8dWr6CYyL7SIrUOBFfNf52ZqA"
+      },
+      {
+        "doc_type": "PPT",
+        "doc_id": "Pliego de Prescripciones Tecnicas.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=OrIsFxHojO%2Bzn299vYIbEz3wCJzL7Z1wpZ1G9tjsR6odf%2B0C6g8rQYSjtv1g%2B/Klw9JFMia9RTFWzJVJZhhNnU3rxZa9fbyoCUXVVDd%2Ba4oZyAJWGsSt0OzTSTyw9JAs"
+      }
+    ],
+    "is_cancelled_or_withdrawn": false,
+    "flags": [
+      "⚠️ >70k con IVA"
+    ],
+    "tech_prefilter_match": true,
+    "tech_match_reasons": [
+      "CPV:73200000"
+    ],
+    "budget_band": "within_budget",
+    "decision": "discarded",
+    "discard_reason": "Exclusión temática: I+D (CPV 73*) ajeno a software, datos o IA",
+    "first_cn_date": "2026-11-24",
+    "deadline_date": "2026-12-09",
+    "deadline_time": "23:59:00"
+  },
+  {
+    "candidate_id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009401",
+    "atom_id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009401",
+    "expediente": "2026-065",
+    "title": "Contrato mixto de suministro en modalidad SAAS de la aplicación de gestión de recursos humanos y nóminas A3NNUVA y servicio de mantenimiento",
+    "organo_contratacion": "Gerencia Calviá 2000",
+    "region": "PLACSP (Estatal/Adheridas)",
+    "source": "placsp_643",
+    "status_code": "PUB",
+    "lot_id": null,
+    "lot_title": null,
+    "pbl_sin_iva": 60450.0,
+    "pbl_con_iva": 73144.5,
+    "vec": 60450.0,
+    "parent_pbl_sin_iva": null,
+    "cpv_codes": [
+      "48450000",
+      "48900000",
+      "48000000"
+    ],
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=OBl0NRQx0YEmMOlAXxDEjw%3D%3D",
+    "url_json_licitacio": null,
+    "documents": [
+      {
+        "doc_type": "PCAP",
+        "doc_id": "2026-065-PCAP.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=nWdW7Kt%2BHT689y5Sv19ngQd4cJSVgTFM%2BUQDlIKd2pv4i44G8ND1niUhLR74AzGxHcaDFyqhRPosHytfqAYm8pmAnMW5iY%2B%2B0yxb%2Bfp6fFrVTD3T98KC0nSgQFM0q%2B5s"
+      },
+      {
+        "doc_type": "PPT",
+        "doc_id": "2026-065---PPT.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=NHKfhEI5KjlupDxKl4Fq2v7sqU2D%2BVaRBity6c3eNeb2FtGrLAtEJ9RtzbLK2bNH/6iYkFMKfkmfsDI%2BH8SJz1FDAPiH11DPqMvnKpvYE6Bt/o8fNevwsujgRzaBbugn"
+      },
+      {
+        "doc_type": "ANEXO",
+        "doc_id": "20260331_DECLARACION RESPONSABLE.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=s%2BaI/xjvXTSHzlxLJgVnk/Tyvcs8DgIisDf1BN7QHar4Nzi5VQf8PAqXrp524kNqpXAOX8gDRD0T0lbELy%2BedBwYnr7qLCtPuWpgfAj/IN61aXEvq3KHa/AEHgtDrQw0"
+      },
+      {
+        "doc_type": "ANEXO",
+        "doc_id": "MODELO OFERTA.xlsx",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=RhcrdWB5rBNPafZUJSxsN3mWqTbiu3xgXXhUQXivCVzSNKhYZdasqqhFa7qVYvHs%2BcNIyuuZFQxwwRc24C2bFl2wufxQlF9ugrShMC180b145ClyWkoJ44mKM70IFcOu"
+      }
+    ],
+    "is_cancelled_or_withdrawn": false,
+    "flags": [
+      "⚠️ >70k con IVA"
+    ],
+    "tech_prefilter_match": true,
+    "tech_match_reasons": [
+      "CPV:48450000,48900000,48000000"
+    ],
+    "budget_band": "within_budget",
+    "decision": "discarded",
+    "discard_reason": "Exclusión temática: compra o renovación pura de licencias comerciales estándar",
+    "first_cn_date": "2026-11-24",
+    "deadline_date": "2026-12-09",
+    "deadline_time": "23:59:00"
+  },
+  {
+    "candidate_id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008227",
+    "atom_id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008227",
+    "expediente": "2026_052",
+    "title": "Servicio de actualización del sistema de control  BMS existente en las instalaciones del edificio Marie Curie en el campus de Sant Joan d'Alacant de la Universidad Miguel Hernández de Elche",
+    "organo_contratacion": "Rectorado de la Universidad Miguel Hernández de Elche",
+    "region": "PLACSP (Estatal/Adheridas)",
+    "source": "placsp_643",
+    "status_code": "PUB",
+    "lot_id": null,
+    "lot_title": null,
+    "pbl_sin_iva": 78387.0,
+    "pbl_con_iva": 94848.27,
+    "vec": 94064.4,
+    "parent_pbl_sin_iva": null,
+    "cpv_codes": [
+      "72000000"
+    ],
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=wstPCtoK2nmGCFcHcNGIlQ%3D%3D",
+    "url_json_licitacio": null,
+    "documents": [
+      {
+        "doc_type": "PCAP",
+        "doc_id": "PCAP VISADO 2026_052.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=wqa/Exao78XC5J325RKvzaNjATVENcZBt7PuowJ8YwEvicrBjij1y6qbkmt0LHLMBxgPuqfF7HnMBIrByISERKe7NBO7dLyTH7H/CebZMvTVTD3T98KC0nSgQFM0q%2B5s"
+      },
+      {
+        "doc_type": "PPT",
+        "doc_id": "PPT 2026_052.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=nBviIlptSR48wAUavn4lj6KAOHmpZFdedbYWNnsr6niVVItyx3RA6DTcju89HHrlxqgblLW6k%2BzizXfWXPbFnzeX6eOZQOVHFLQ1yKMbHaS1aXEvq3KHa/AEHgtDrQw0"
+      },
+      {
+        "doc_type": "ANEXO",
+        "doc_id": "DEUC.xml",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=onzoy8RPPNgSxe%2BFUjdkt%2BKR1yQ3SFeB1SmrfWpz8nspYFz/H5KPJ451qYBSG4kmXTVjCivYxYVoXVhiKxIhewKwG1mMy1vv2DCk/NgJeXE//q7NB2iMZvNyf0xrJmjt"
+      },
+      {
+        "doc_type": "ANEXO",
+        "doc_id": "Declaracion responsable y anexos.docx",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=BrHP1pT7CNVIOlg2zeTG7uYS9eGrVjngNn3GQ89Cqd4gXfUYgu/Yt5VSfcj4KM3pyLpzcohC1RKj3HZ6icNtLnINPhphECDChpV49NEQrFCB0nvVKRzfe4rpHcnlPhSZ"
+      },
+      {
+        "doc_type": "ANEXO",
+        "doc_id": "DEUC.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=FSzQbq1ULXaBDi4CjkvyfgXWCXsSkEH7QWvSscfG50ccupv6DT0YSA9ixN2Fmzx233juEpvTjmY1Tq4SHrKGr30vH68BOWU2JHj/Xr6KXu3VTD3T98KC0nSgQFM0q%2B5s"
+      },
+      {
+        "doc_type": "ANEXO",
+        "doc_id": "Modelo de oferta 2026_052.docx",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=XlpjRft/cal0r2Z7Kwx5vPssqDWXwXS8UlY0QW0Bw%2BpgIsW0zQ7KGak%2Bgh7nbf1QR5Fu1xYkQFsIWL0gwXEfQIeyio/iFIyNvO9ZW5mV6MZJOVDbGCDM%2BMigrvuVS7Rv"
+      },
+      {
+        "doc_type": "ANEXO",
+        "doc_id": "DACI 2026_052.docx",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=mfmUjNElvVzDdCj1iPgmkQNm/EKMH4Zesl%2BKoam02OOZum/SoQ15D31nGORJuexPxKtfa2O26PdlKvfTQFO7DB7IvDP18SYnYiBsrfVa1dTDdQD9RyhUmzT4jZ2In4zL"
+      }
+    ],
+    "is_cancelled_or_withdrawn": false,
+    "flags": [],
+    "tech_prefilter_match": true,
+    "tech_match_reasons": [
+      "CPV:72000000"
+    ],
+    "budget_band": "borderline_budget",
+    "decision": "discarded",
+    "discard_reason": "Presupuesto en banda de margen (78.387,00 € sin IVA; límite estricto < 70.000,00 €)",
+    "first_cn_date": "2026-11-24",
+    "deadline_date": "2026-12-10",
+    "deadline_time": "13:00:00"
+  },
+  {
+    "candidate_id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997611#lot-666837",
+    "atom_id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997611",
+    "expediente": "962/2026",
+    "title": "Servicios de mantenimiento de equipos y aplicaciones informáticas",
+    "organo_contratacion": "Parlamento Vasco-Mesa del Parlamento Vasco",
+    "region": "País Vasco",
+    "source": "placsp_1044",
+    "status_code": "PUB",
+    "lot_id": "666837",
+    "lot_title": "Lote 1: huawei",
+    "pbl_sin_iva": null,
+    "pbl_con_iva": null,
+    "vec": null,
+    "parent_pbl_sin_iva": 45700.0,
+    "cpv_codes": [
+      "50323000"
+    ],
+    "link": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso766292/es_doc/index.html",
+    "url_json_licitacio": null,
+    "documents": [
+      {
+        "doc_type": "PCAP",
+        "doc_id": "PCAP.pdf",
+        "title": null,
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=13999560&R01HNoPortal=true"
+      },
+      {
+        "doc_type": "PPT",
+        "doc_id": "Agiri teknikoa.pdf",
+        "title": null,
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=13999561&R01HNoPortal=true"
+      }
+    ],
+    "is_cancelled_or_withdrawn": false,
+    "flags": [
+      "Lote 666837"
+    ],
+    "tech_prefilter_match": true,
+    "tech_match_reasons": [
+      "kw:apps"
+    ],
+    "budget_band": "no_budget",
+    "decision": "discarded",
+    "discard_reason": "Exclusión temática: hardware puro o soporte microinformático físico",
+    "first_cn_date": "2026-11-24",
+    "deadline_date": "2026-12-10",
+    "deadline_time": "14:00:00"
+  },
+  {
+    "candidate_id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997611#lot-666838",
+    "atom_id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997611",
+    "expediente": "962/2026",
+    "title": "Servicios de mantenimiento de equipos y aplicaciones informáticas",
+    "organo_contratacion": "Parlamento Vasco-Mesa del Parlamento Vasco",
+    "region": "País Vasco",
+    "source": "placsp_1044",
+    "status_code": "PUB",
+    "lot_id": "666838",
+    "lot_title": "LOTE 3: Mitel",
+    "pbl_sin_iva": null,
+    "pbl_con_iva": null,
+    "vec": null,
+    "parent_pbl_sin_iva": 45700.0,
+    "cpv_codes": [
+      "50323000"
+    ],
+    "link": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso766292/es_doc/index.html",
+    "url_json_licitacio": null,
+    "documents": [
+      {
+        "doc_type": "PCAP",
+        "doc_id": "PCAP.pdf",
+        "title": null,
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=13999560&R01HNoPortal=true"
+      },
+      {
+        "doc_type": "PPT",
+        "doc_id": "Agiri teknikoa.pdf",
+        "title": null,
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=13999561&R01HNoPortal=true"
+      }
+    ],
+    "is_cancelled_or_withdrawn": false,
+    "flags": [
+      "Lote 666838"
+    ],
+    "tech_prefilter_match": true,
+    "tech_match_reasons": [
+      "kw:apps"
+    ],
+    "budget_band": "no_budget",
+    "decision": "discarded",
+    "discard_reason": "Exclusión temática: hardware puro o soporte microinformático físico",
+    "first_cn_date": "2026-11-24",
+    "deadline_date": "2026-12-10",
+    "deadline_time": "14:00:00"
+  },
+  {
+    "candidate_id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997611#lot-666839",
+    "atom_id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997611",
+    "expediente": "962/2026",
+    "title": "Servicios de mantenimiento de equipos y aplicaciones informáticas",
+    "organo_contratacion": "Parlamento Vasco-Mesa del Parlamento Vasco",
+    "region": "País Vasco",
+    "source": "placsp_1044",
+    "status_code": "PUB",
+    "lot_id": "666839",
+    "lot_title": "LOTE 4: HPE Simplivity",
+    "pbl_sin_iva": null,
+    "pbl_con_iva": null,
+    "vec": null,
+    "parent_pbl_sin_iva": 45700.0,
+    "cpv_codes": [
+      "50323000"
+    ],
+    "link": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso766292/es_doc/index.html",
+    "url_json_licitacio": null,
+    "documents": [
+      {
+        "doc_type": "PCAP",
+        "doc_id": "PCAP.pdf",
+        "title": null,
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=13999560&R01HNoPortal=true"
+      },
+      {
+        "doc_type": "PPT",
+        "doc_id": "Agiri teknikoa.pdf",
+        "title": null,
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=13999561&R01HNoPortal=true"
+      }
+    ],
+    "is_cancelled_or_withdrawn": false,
+    "flags": [
+      "Lote 666839"
+    ],
+    "tech_prefilter_match": true,
+    "tech_match_reasons": [
+      "kw:apps"
+    ],
+    "budget_band": "no_budget",
+    "decision": "discarded",
+    "discard_reason": "Exclusión temática: hardware puro o soporte microinformático físico",
+    "first_cn_date": "2026-11-24",
+    "deadline_date": "2026-12-10",
+    "deadline_time": "14:00:00"
+  },
+  {
+    "candidate_id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997611#lot-666840",
+    "atom_id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997611",
+    "expediente": "962/2026",
+    "title": "Servicios de mantenimiento de equipos y aplicaciones informáticas",
+    "organo_contratacion": "Parlamento Vasco-Mesa del Parlamento Vasco",
+    "region": "País Vasco",
+    "source": "placsp_1044",
+    "status_code": "PUB",
+    "lot_id": "666840",
+    "lot_title": "LOTE 2: Librerías de cintas",
+    "pbl_sin_iva": null,
+    "pbl_con_iva": null,
+    "vec": null,
+    "parent_pbl_sin_iva": 45700.0,
+    "cpv_codes": [
+      "50323000"
+    ],
+    "link": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso766292/es_doc/index.html",
+    "url_json_licitacio": null,
+    "documents": [
+      {
+        "doc_type": "PCAP",
+        "doc_id": "PCAP.pdf",
+        "title": null,
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=13999560&R01HNoPortal=true"
+      },
+      {
+        "doc_type": "PPT",
+        "doc_id": "Agiri teknikoa.pdf",
+        "title": null,
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=13999561&R01HNoPortal=true"
+      }
+    ],
+    "is_cancelled_or_withdrawn": false,
+    "flags": [
+      "Lote 666840"
+    ],
+    "tech_prefilter_match": true,
+    "tech_match_reasons": [
+      "kw:apps"
+    ],
+    "budget_band": "no_budget",
+    "decision": "discarded",
+    "discard_reason": "Exclusión temática: hardware puro o soporte microinformático físico",
+    "first_cn_date": "2026-11-24",
+    "deadline_date": "2026-12-10",
+    "deadline_time": "14:00:00"
+  },
+  {
+    "candidate_id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20807020",
+    "atom_id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20807020",
+    "expediente": "172/2026/148",
+    "title": "Renovación del sistema de seguridad perimetral (firewall)",
+    "organo_contratacion": "Junta de Gobierno del Ayuntamiento de Paterna",
+    "region": "PLACSP (Estatal/Adheridas)",
+    "source": "placsp_643",
+    "status_code": "PUB",
+    "lot_id": null,
+    "lot_title": null,
+    "pbl_sin_iva": 87920.64,
+    "pbl_con_iva": 106383.97,
+    "vec": 87920.64,
+    "parent_pbl_sin_iva": null,
+    "cpv_codes": [
+      "48730000",
+      "32420000"
+    ],
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=0YzRPVpj9%2FEIYE3ZiZ%2BxmQ%3D%3D",
+    "url_json_licitacio": null,
+    "documents": [
+      {
+        "doc_type": "PCAP",
+        "doc_id": "PCA_172_2026_148.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=jl1vuu1X/tQ0oNdMH6JwzOJg%2B/KeqnV2BvoxoysuT0nXf8xRNOgSvi0MQsZQKp7cE6ouLxoFjo46CRRqjUV0oQJDzSzpV3Gg12Ap1SjMP8QZyAJWGsSt0OzTSTyw9JAs"
+      },
+      {
+        "doc_type": "PPT",
+        "doc_id": "PPT_172_2026_148.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=mMBcN6SxjIIvIf0x8kqUZirETFyMsd16/F2gK1GJFa3eo2ayGbGzSXSVpI8GX8AKOtCuLq3VyhHn6/JA%2BVh1vTSGYFcv7dFtfCPpqhsqzgLVTD3T98KC0nSgQFM0q%2B5s"
+      },
+      {
+        "doc_type": "ANEXO",
+        "doc_id": "AnexoII_172_2026_148.odt",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Gzk4fhq5AAlKELJxM52blKbM7OUivYoHxhPAYL9a7xF4XzaBcHwI7qN0B8wvDTlC/aWg%2B64xtdC8ZaXUzvOP/5B42V2AmqqLk/ZlRc8jkdgC1/zDIE0Kw/PWNnLS0Z0z"
+      },
+      {
+        "doc_type": "ANEXO",
+        "doc_id": "AnexoIII_172_2026_148.odt",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=JkeemUdYNMz3yHgVxcrjpnn6cH4MKfPX7POKQs1cJEaQ3WaIJJXDGfShNf2C93YyrXH4mw7JI1xwzSMPz8junNt3tAWiPEIHjd8yKo9GGN0ZyAJWGsSt0OzTSTyw9JAs"
+      }
+    ],
+    "is_cancelled_or_withdrawn": false,
+    "flags": [],
+    "tech_prefilter_match": true,
+    "tech_match_reasons": [
+      "CPV:48730000"
+    ],
+    "budget_band": "over_budget",
+    "decision": "discarded",
+    "discard_reason": "Presupuesto superior al límite (87.920,64 € sin IVA >= 70.000,00 €)",
+    "first_cn_date": "2026-11-24",
+    "deadline_date": "2026-12-09",
+    "deadline_time": "14:00:00"
+  },
+  {
+    "candidate_id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009612#lot-5",
+    "atom_id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009612",
+    "expediente": "P4103400J-2026/000463-PCA",
+    "title": "Suministro, instalación, integración y puesta en servicio de las soluciones de territorio inteligente, proactivo y saludable (TIPS)- PLAN TIPS \"CORIA DEL RIO AVANZA\" PAI EDIL, en cinco lotes, a adjudicar por procedimiento abierto sujeto a regulación armonizada.",
+    "organo_contratacion": "Alcaldía del Ayuntamiento de Coria del Río",
+    "region": "PLACSP (Estatal/Adheridas)",
+    "source": "placsp_643",
+    "status_code": "PUB",
+    "lot_id": "5",
+    "lot_title": "Plataforma Municipal de Gestión Urbana",
+    "pbl_sin_iva": 96038.57,
+    "pbl_con_iva": 116206.67,
+    "vec": null,
+    "parent_pbl_sin_iva": null,
+    "cpv_codes": [
+      "48000000",
+      "72263000"
+    ],
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=emg7X5g3yjydkQsA7ROvsg%3D%3D",
+    "url_json_licitacio": null,
+    "documents": [
+      {
+        "doc_type": "PCAP",
+        "doc_id": "1795420455032_Pliego_de_Cl_usulas_Administrati.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=LUvJWU5zzjTDaQtTGt7B/XVyIPr2O5mUB0GQLXIbQcrT1RmBOyS9IalGZcTI66K%2B9CXVy1KLG9S84IAzCkqa7HEQ4mIYvWGbQmV2kQm%2B1lC1aXEvq3KHa/AEHgtDrQw0"
+      },
+      {
+        "doc_type": "PPT",
+        "doc_id": "1795420467222_Pliego_de_Prescripciones_T_cnica.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=ifvZusxlXbq5gMTfJH7oG6TMJE0Mqh0%2Bshv8K%2B/kEs/cnrTrujJH%2B%2B0aGHoGO0YmN/Dk4GsB2PeQ2R1t0CZwz9RMpDc2IsKeQwEG1qqA4bAZyAJWGsSt0OzTSTyw9JAs"
+      }
+    ],
+    "is_cancelled_or_withdrawn": false,
+    "flags": [
+      "Lote 5"
+    ],
+    "tech_prefilter_match": true,
+    "tech_match_reasons": [
+      "CPV:48000000,72263000"
+    ],
+    "budget_band": "over_budget",
+    "decision": "discarded",
+    "discard_reason": "Presupuesto superior al límite (96.038,57 € sin IVA >= 70.000,00 €)",
+    "first_cn_date": "2026-11-24",
+    "deadline_date": "2026-12-28",
+    "deadline_time": "23:59:00"
+  },
+  {
+    "candidate_id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009495",
+    "atom_id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009495",
+    "expediente": "26/ANT/61612",
+    "title": "Suministro de Licencia de Usuario Final Campus con cobertura de servicios de mantenimiento y\r\nsoporte del Software Científico MathWorks Campus-Wide Full Suite y MATLAB Academic Online Training Suite.",
+    "organo_contratacion": "Rectorado de la Universidad de Sevilla",
+    "region": "PLACSP (Estatal/Adheridas)",
+    "source": "placsp_643",
+    "status_code": "PUB",
+    "lot_id": null,
+    "lot_title": null,
+    "pbl_sin_iva": 116582.0,
+    "pbl_con_iva": 141064.22,
+    "vec": 116582.0,
+    "parent_pbl_sin_iva": null,
+    "cpv_codes": [
+      "48000000"
+    ],
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=AvKvqNZf4rbmnwcj%2BxbdTg%3D%3D",
+    "url_json_licitacio": null,
+    "documents": [
+      {
+        "doc_type": "PCAP",
+        "doc_id": "3 Pcapsumabierto.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=694tTG26yBHVW/EBnqwTJpxLmUUHTVjdakrB9z97snOyNnP%2BRu5M9tZtX3vfowAwRWWJBLzspBXsPQ/%2Bn2D9OsyhcSvyjv9/AKVlkmMDRtKCx2e6p7hqtlp2aFupgHMr"
+      },
+      {
+        "doc_type": "PPT",
+        "doc_id": "6 PPT.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=3ty0VyVoh8fSNW6w/0qf%2BRCSWmEHl88iMoLRpznrhvhgUAgbPVN0lkz8AqMyeriCq%2B%2BauD59wjEVYPpP18dNLWp46DvKXd6vnuEx0QEv/%2B/6CYyL7SIrUOBFfNf52ZqA"
+      },
+      {
+        "doc_type": "ANEXO",
+        "doc_id": "0 Autorizacion Empresa Reajuste Anualidades2026.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=HZ6KcV1Hp1olRrk3jczQ478FynGaLkhkcfIaZgvnkG3mG3Vv8dULhXBwFstBkTi1d9qkn6sFpk%2BmtOXjrQ15FXZn3K7Q3qLalL7LSJhzMzF7QB3HKyQaFUExmUVQCerk"
+      },
+      {
+        "doc_type": "ANEXO",
+        "doc_id": "5 Modelos PCAP.docx",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=FRhxvk4sK2/cqqpLVe9hdnDZ5aKGeXVosl4tToWL542LKg/pi%2BQDin60dE4uJd%2BuhD/dmGyd52cMXmP8UAWzkf7kEaxasq4Tv0ggNDRClGd7QB3HKyQaFUExmUVQCerk"
+      },
+      {
+        "doc_type": "ANEXO",
+        "doc_id": "4 ANEXO PCAP.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=hXH1%2BgiWA6m3dW1PH/C7n964MaXKhng1O%2B3t2CYbbLHj%2BJopKUZE1SIzGkXqW02qq%2Bl0MtY3V3bE%2BXz7/bHqXi0WnHOXGjQt1lWMtms5g%2B8ZyAJWGsSt0OzTSTyw9JAs"
+      }
+    ],
+    "is_cancelled_or_withdrawn": false,
+    "flags": [],
+    "tech_prefilter_match": true,
+    "tech_match_reasons": [
+      "CPV:48000000",
+      "kw:software"
+    ],
+    "budget_band": "over_budget",
+    "decision": "discarded",
+    "discard_reason": "Exclusión temática: compra o renovación pura de licencias comerciales estándar",
+    "first_cn_date": "2026-11-24",
+    "deadline_date": "2026-12-09",
+    "deadline_time": "18:00:00"
+  },
+  {
+    "candidate_id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009671",
+    "atom_id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009671",
+    "expediente": "PSS/2026/0000104435",
+    "title": "Servicio de inteligencia comercial para la búsqueda activa de inversores y captación de proyectos de inversión chinos, a través del establecimiento de una antena de representación en destino, así como la organización de misiones directas e inversas hacia y desde el país.",
+    "organo_contratacion": "Consejería de Economía, Empleo y Transformación Digital",
+    "region": "PLACSP (Estatal/Adheridas)",
+    "source": "placsp_643",
+    "status_code": "PUB",
+    "lot_id": null,
+    "lot_title": null,
+    "pbl_sin_iva": 117237.45,
+    "pbl_con_iva": 141857.31,
+    "vec": 468949.8,
+    "parent_pbl_sin_iva": null,
+    "cpv_codes": [
+      "72221000",
+      "79400000"
+    ],
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=F0h0vGDr7A0tm4eBPtV6eQ%3D%3D",
+    "url_json_licitacio": null,
+    "documents": [
+      {
+        "doc_type": "PCAP",
+        "doc_id": "PCAP subsanado 10 11 26.PDF",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=7As%2BqubQlxkOiNs52dHjqR3IleGTbzkGih2wRTzPiVDWk2C9Df3E6a600RmcNti78MIMz5MuYBUFSr9ut6VpojF3E%2BOEPvy4PYk2ig7kKoIZyAJWGsSt0OzTSTyw9JAs"
+      },
+      {
+        "doc_type": "PPT",
+        "doc_id": "PPT subsanado 10 11 2026.PDF",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=8Sw2qnRfe1xj2LU0oI0T/vtx1d23eeigJ8bXlxB/bN73nlrxTAk1fWf3VMAGd/vsWr0lm3jxv4xufok960NBw7dZPA5ryVNK4pEDdd/dZH33GVhXrFFqN7yFncy7YfRK"
+      },
+      {
+        "doc_type": "ANEXO",
+        "doc_id": "ANEXO II Bis.docx",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=eNN0PhsPAwjzdgEptGPkB4lmgV/NxzGbes151Y%2BPwEGqX5Kz19rhVYkCOuuhkWLhfy4ZtAWt3/C379ojgblcgrbUDBB7WpIebmRg%2Bzwwc557QB3HKyQaFUExmUVQCerk"
+      },
+      {
+        "doc_type": "ANEXO",
+        "doc_id": "ANEXO III.docx",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=tIpzzNDql23rPOFPTI%2Bf8sKWUNvbX8YLY95n0Y9ff1%2BPDRsUi46a4avfOWKJaloXdpzPmQC6RyXqYL34zp98UcZW8g5G0UvinNQPgsyRhon3GVhXrFFqN7yFncy7YfRK"
+      },
+      {
+        "doc_type": "ANEXO",
+        "doc_id": "ANEXO II.docx",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=kKjknW%2BmbNzX98%2BTOy%2Bk6RvxA4V3%2B1Pd/had2buo4Xc7k8U9Hxe4A4ig4Amsz0BnQQfsoFxPSe9EFBKiwfG7YuqSQhIWH4khLGXE8P81vTKHAj0WEJrB5sP7amrh2jBD"
+      },
+      {
+        "doc_type": "ANEXO",
+        "doc_id": "ANEXOS IV a IX.docx",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=BUEgvSXODi3O2o9GuxfgQDjzoyTgqIGngTu7oxjw/%2BOkfkE28U902iLYjly6PtZJdLUm0lqDpnajXbrwIKKusPgbMEw3G3Qu3BsHx37zx3945ClyWkoJ44mKM70IFcOu"
+      }
+    ],
+    "is_cancelled_or_withdrawn": false,
+    "flags": [],
+    "tech_prefilter_match": true,
+    "tech_match_reasons": [
+      "CPV:72221000"
+    ],
+    "budget_band": "over_budget",
+    "decision": "discarded",
+    "discard_reason": "Presupuesto superior al límite (117.237,45 € sin IVA >= 70.000,00 €)",
+    "first_cn_date": "2026-11-24",
+    "deadline_date": "2026-12-23",
+    "deadline_time": "23:59:00"
+  },
+  {
+    "candidate_id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997806",
+    "atom_id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997806",
+    "expediente": "ARC-2027-48",
+    "title": "Contratación de los servicios de dinamización, mantenimiento informático y servicio de helpdesk de la Plataforma de Simbiosis Industrial de Cataluña.",
+    "organo_contratacion": "Agència de Residus de Catalunya",
+    "region": "Cataluña",
+    "source": "placsp_1044",
+    "status_code": "PUB",
+    "lot_id": null,
+    "lot_title": null,
+    "pbl_sin_iva": 125000.0,
+    "pbl_con_iva": 151250.0,
+    "vec": 500000.0,
+    "parent_pbl_sin_iva": null,
+    "cpv_codes": [
+      "72267000",
+      "90713000",
+      "90713000-8",
+      "72267000-4"
+    ],
+    "link": "https://contractaciopublica.cat/ca/detall-publicacio/ee9458f7-78e0-491f-ac53-42ec37f08a92/300946741",
+    "url_json_licitacio": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300946741/TCqjlbB8kxsT39Z_RatIJS09S-R7YLMPlCd3CY0oTrUQ1-n6YfVeLrn2hNZ1hF95m8B8WrOLZ32p9lFbFGEpTzh9LJklvbkhzqecIhhsQHC7Yp4IqwJSm8ENjsPIBx_IRapGX5lO71Zq6WMtJeaLeO-cgurzc1IBevfX9ExBmi6ZiMGhmpYVRRvmmYeu7N3VGzzi3orJZ4pT5jf0ytw3ViFFJLKS-WHQXwGaNl_dajFKnttxw-p52Z5kFyLsNgAkZ6QtlG9N_ohSBCihuG2qNhiCgDdqXAnBUlQjm0g035MDOIP7UaOaSE7xFH-mOexy5o5IRaHNZcPLLjEboFx1dQ==",
+    "documents": [
+      {
+        "doc_type": "PCAP",
+        "doc_id": "7_ARC-2027-48 Plec Administraitu_castellà_signat.pdf",
+        "title": null,
+        "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302825666/E8BDA6F6D8831341FC65DADB3D121385"
+      },
+      {
+        "doc_type": "PPT",
+        "doc_id": "5_ARC-2027-48 Plec Tècnic_cast_signed.pdf",
+        "title": null,
+        "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302825678/831667C9F574F732823D25D7495A6FF1"
+      }
+    ],
+    "is_cancelled_or_withdrawn": false,
+    "flags": [],
+    "tech_prefilter_match": true,
+    "tech_match_reasons": [
+      "CPV:72267000,72267000-4"
+    ],
+    "budget_band": "over_budget",
+    "decision": "discarded",
+    "discard_reason": "Presupuesto superior al límite (125.000,00 € sin IVA >= 70.000,00 €)",
+    "first_cn_date": "2026-11-24",
+    "deadline_date": "2026-12-23",
+    "deadline_time": "14:00:00"
+  },
+  {
+    "candidate_id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997610",
+    "atom_id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997610",
+    "expediente": "EJIE-2026-154",
+    "title": "Suministro suscripciones para Productos Microsoft 2027.",
+    "organo_contratacion": "EJIE, S.A. - Sociedad Informática del Gobierno Vasco-Director General, Presidente, Vicepresidente del Consejo de Administración o Consejo de Administraci",
+    "region": "País Vasco",
+    "source": "placsp_1044",
+    "status_code": "PUB",
+    "lot_id": null,
+    "lot_title": null,
+    "pbl_sin_iva": 133391.4,
+    "pbl_con_iva": null,
+    "vec": 133391.4,
+    "parent_pbl_sin_iva": null,
+    "cpv_codes": [
+      "48920000"
+    ],
+    "link": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso766539/es_doc/index.html",
+    "url_json_licitacio": null,
+    "documents": [
+      {
+        "doc_type": "PCAP",
+        "doc_id": "3- PCP Suministro Suscripción licencias Microsoft_2027.pdf",
+        "title": null,
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14028561&R01HNoPortal=true"
+      },
+      {
+        "doc_type": "PPT",
+        "doc_id": "2- PCT Suministro Suscripción licencias Microsoft_2027.pdf",
+        "title": null,
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14028562&R01HNoPortal=true"
+      }
+    ],
+    "is_cancelled_or_withdrawn": false,
+    "flags": [],
+    "tech_prefilter_match": true,
+    "tech_match_reasons": [
+      "CPV:48920000"
+    ],
+    "budget_band": "over_budget",
+    "decision": "discarded",
+    "discard_reason": "Presupuesto superior al límite (133.391,40 € sin IVA >= 70.000,00 €)",
+    "first_cn_date": "2026-11-24",
+    "deadline_date": "2026-12-09",
+    "deadline_time": "10:00:00"
+  },
+  {
+    "candidate_id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009579",
+    "atom_id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009579",
+    "expediente": "TEC0007314",
+    "title": "Contratación del suministro, instalación, integración, configuración, y puesta en marcha, para pruebas y demostración de funcionamiento, de un sistema de seguimiento y monitorización marítima destinado a la reserva marina y de interés pesquero de las Islas Columbretes (Castellón), financiado con el Fondo Europeo Marítimo, de Pesca y de Acuicultura (FEMPA),",
+    "organo_contratacion": "Tecnologías y Servicios Agrarios S.A.,S.M.E., M.P., (TRAGSATEC)",
+    "region": "PLACSP (Estatal/Adheridas)",
+    "source": "placsp_643",
+    "status_code": "PUB",
+    "lot_id": null,
+    "lot_title": null,
+    "pbl_sin_iva": 147105.0,
+    "pbl_con_iva": 177997.05,
+    "vec": 147105.0,
+    "parent_pbl_sin_iva": null,
+    "cpv_codes": [
+      "48810000"
+    ],
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=9Y4gIrm87%2BDmnwcj%2BxbdTg%3D%3D",
+    "url_json_licitacio": null,
+    "documents": [
+      {
+        "doc_type": "PCAP",
+        "doc_id": "TEC0007314_PCAP .pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=RcBxEN0CYMnR2ACu8yIGrhY9wNg3SD5ndiRZ%2B7xIC7MPG2LMu/WHWM5HxiKReNWnfi0EQpRyK949Wz2oRCjYjqdAhZ/EtmIyFcGYeuWe7Qm1aXEvq3KHa/AEHgtDrQw0"
+      },
+      {
+        "doc_type": "PPT",
+        "doc_id": "TEC0007314 _PPT.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=kebtHPrDWTMpwS%2BsoV9k6Myue0oDTILqu%2B5Kx6efsNyFQhN7EFBxtEGuyI62bIZY2drKkEVuexVKl2lJzOlbhP9SeIioVHR1XMKXsGDQnT61aXEvq3KHa/AEHgtDrQw0"
+      }
+    ],
+    "is_cancelled_or_withdrawn": false,
+    "flags": [],
+    "tech_prefilter_match": true,
+    "tech_match_reasons": [
+      "CPV:48810000"
+    ],
+    "budget_band": "over_budget",
+    "decision": "discarded",
+    "discard_reason": "Presupuesto superior al límite (147.105,00 € sin IVA >= 70.000,00 €)",
+    "first_cn_date": "2026-11-24",
+    "deadline_date": "2026-12-09",
+    "deadline_time": "09:00:00"
+  },
+  {
+    "candidate_id": "catalunya:PARLC 2027-3#lot-2",
+    "atom_id": "catalunya:PARLC 2027-3",
+    "expediente": "PARLC 2027-3",
+    "title": "Subministrament d’equips informàtics per a la transformació digital dels llocs de treball i serveis de suport tècnic especialitzat per al desplegament de noves eines i la capacitació dels usuaris",
+    "organo_contratacion": "Parlament de Catalunya",
+    "region": "Cataluña",
+    "source": "catalunya_socrata",
+    "status_code": "EXPEDIENT EN AVALUACIÓ",
+    "lot_id": "2",
+    "lot_title": "Serveis de suport tècnic especialitzat per a la migració de serveis al núvol, el desplegament de noves eines ofimàtiques, la capacitació dels usuaris i la governança de la informació",
+    "pbl_sin_iva": 159305.0,
+    "pbl_con_iva": 192759.05,
+    "vec": 191166.0,
+    "parent_pbl_sin_iva": null,
+    "cpv_codes": [
+      "72590000-7",
+      "80533100-0"
+    ],
+    "link": "https://contractaciopublica.cat/ca/detall-publicacio/97c8a0e8-85ab-4b7a-88fe-902df2b3a0b9/300923447",
+    "url_json_licitacio": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300948534/tEZkRNmsMqRKIFA5-NfKgd5e6jHIZyQ3y7QsHMjidGWrpRt3rWHq-bd7-oPw0xctBiXiHzO-veen-ZwVH_jQesUysPazo8IBDmcEGqr-vs40VNv_wFhpmiHSZx0haYbGv7MMQ7WJrsQ72aJ405kJGbwmSkO_6ODKaN6qr21v8useAvG9x-4kbPTkjNrrjTYfXOjCXal2E_HPvnOZPQPC9S23ACPSaBDQOPsI925_Q6C1LdZuAakc0Gg_nEFzzAYV8VLN7PGlKAdIHbPAG5HV5cRRqTGNgmhAETEZqXdPPym52zqtN4NAtl-FW9-J3j8cD4IFgeAOKWLpuPnPhwdqFA==",
+    "documents": [],
+    "is_cancelled_or_withdrawn": false,
+    "flags": [
+      "Lote 2"
+    ],
+    "tech_prefilter_match": true,
+    "tech_match_reasons": [
+      "CPV:72590000-7"
+    ],
+    "budget_band": "over_budget",
+    "decision": "discarded",
+    "discard_reason": "Presupuesto superior al límite (159.305,00 € sin IVA >= 70.000,00 €)",
+    "first_cn_date": "2026-11-24",
+    "deadline_date": "2026-10-23",
+    "deadline_time": "12:00:00"
+  },
+  {
+    "candidate_id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997551",
+    "atom_id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997551",
+    "expediente": "EJIE-2026-149",
+    "title": "Servicios de Mantenimiento Evolutivo del Sistema Registro General de Aguas de la Agencia Vasca del Agua para el periodo 2026-2028",
+    "organo_contratacion": "EJIE, S.A. - Sociedad Informática del Gobierno Vasco-Director General, Presidente, Vicepresidente del Consejo de Administración o Consejo de Administraci",
+    "region": "País Vasco",
+    "source": "placsp_1044",
+    "status_code": "PUB",
+    "lot_id": null,
+    "lot_title": null,
+    "pbl_sin_iva": 205811.14,
+    "pbl_con_iva": null,
+    "vec": 205811.14,
+    "parent_pbl_sin_iva": null,
+    "cpv_codes": [
+      "72212481"
+    ],
+    "link": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso766541/es_doc/index.html",
+    "url_json_licitacio": null,
+    "documents": [
+      {
+        "doc_type": "PCAP",
+        "doc_id": "3- PCP URA RGA_2027 (1).pdf",
+        "title": null,
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14001215&R01HNoPortal=true"
+      },
+      {
+        "doc_type": "PPT",
+        "doc_id": "2- PCT URA RGA_2027.pdf",
+        "title": null,
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14001216&R01HNoPortal=true"
+      }
+    ],
+    "is_cancelled_or_withdrawn": false,
+    "flags": [],
+    "tech_prefilter_match": true,
+    "tech_match_reasons": [
+      "CPV:72212481",
+      "kw:mantenimiento_sw"
+    ],
+    "budget_band": "over_budget",
+    "decision": "discarded",
+    "discard_reason": "Presupuesto superior al límite (205.811,14 € sin IVA >= 70.000,00 €)",
+    "first_cn_date": "2026-11-24",
+    "deadline_date": "2026-12-10",
+    "deadline_time": "10:00:00"
+  },
+  {
+    "candidate_id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009580",
+    "atom_id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009580",
+    "expediente": "Serv.-2026/006",
+    "title": "Contrato de servicio de desarrollo y ejecución del programa de gestión de las herramientas de comunicación y difusión para el centro de Innovación Social, La Noria, que abarca las unidades organizativas de Innovación Social: Atención al Despoblamiento, la Oficina de Atención Social y el propio Centro de Innovación Social -La Noria-.",
+    "organo_contratacion": "Presidencia de la Diputación Provincial de Málaga",
+    "region": "PLACSP (Estatal/Adheridas)",
+    "source": "placsp_643",
+    "status_code": "PUB",
+    "lot_id": null,
+    "lot_title": null,
+    "pbl_sin_iva": 215356.85,
+    "pbl_con_iva": 260581.8,
+    "vec": 215356.85,
+    "parent_pbl_sin_iva": null,
+    "cpv_codes": [
+      "79340000",
+      "92400000",
+      "79341200",
+      "79341100",
+      "72413000"
+    ],
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=8sHMt4rH9BBeKgd8LfVV9g%3D%3D",
+    "url_json_licitacio": null,
+    "documents": [
+      {
+        "doc_type": "PCAP",
+        "doc_id": "PCAP_SERV_2026_006.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=thHi8W9xAxRJBNVZtBXLf8fOqQnpx/lvkDs2HmkvLSCYRjo5hlUFhASbgtWh%2B8q/yLkZF9gRUyByCJJOrtsiSwbRBDBRNhcJwfhRQ5R4LfyB0nvVKRzfe4rpHcnlPhSZ"
+      },
+      {
+        "doc_type": "PPT",
+        "doc_id": "PPT Serv_2026_006.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=qp8L%2BG4RXR0uebn9vNhziCM/3OmaX5ZhekQi8o5iDc5mkq/3Mr7QxIDu%2BpTxcOc3XrwEs3tEKTAc0msGhZ/1gvYsDraXuqcAdyguYeR9m5N7QB3HKyQaFUExmUVQCerk"
+      },
+      {
+        "doc_type": "ANEXO",
+        "doc_id": "Anexos Serv_2026_006.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=d6LaKdS%2BHsQo/i/U01g6T6duiOx3OmOvVxbcEucbvD1rPac2QP9oV%2Be1WLc2JokumQjVg7TPyJaTzj8FhcDafwXtDHPLW1PV0K2au0FxWkjfdyQgZAdTm3EfcUAC7CJ6"
+      }
+    ],
+    "is_cancelled_or_withdrawn": false,
+    "flags": [],
+    "tech_prefilter_match": true,
+    "tech_match_reasons": [
+      "CPV:72413000"
+    ],
+    "budget_band": "over_budget",
+    "decision": "discarded",
+    "discard_reason": "Presupuesto superior al límite (215.356,85 € sin IVA >= 70.000,00 €)",
+    "first_cn_date": "2026-11-24",
+    "deadline_date": "2026-12-09",
+    "deadline_time": "23:59:00"
+  },
+  {
+    "candidate_id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009357",
+    "atom_id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009357",
+    "expediente": "2026-04650",
+    "title": "Servicio prueba de concepto de la plataforma virtualizacion tarjetas sin contacto (tsc)",
+    "organo_contratacion": "Dirección General Económico-Financiera de la Entidad Pública Empresarial RENFE-Operadora",
+    "region": "PLACSP (Estatal/Adheridas)",
+    "source": "placsp_643",
+    "status_code": "PUB",
+    "lot_id": null,
+    "lot_title": null,
+    "pbl_sin_iva": 235000.0,
+    "pbl_con_iva": 284350.0,
+    "vec": 235000.0,
+    "parent_pbl_sin_iva": null,
+    "cpv_codes": [
+      "72611000"
+    ],
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=K%2Bfl0wSQZ0G7JOCXkOhcDg%3D%3D",
+    "url_json_licitacio": null,
+    "documents": [
+      {
+        "doc_type": "PCAP",
+        "doc_id": "PCP 2026 046520.PDF",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=79vMjxttSp4kGZRrm8rw3IMxJ4fPWA%2BEbkDSI1NVaEwmM9unpscHAgOt7%2B0KvWbDme6xVmpmfFKZm7MzoLvel8prAPHHoW1q5Mb8Cy1YnuVJOVDbGCDM%2BMigrvuVS7Rv"
+      },
+      {
+        "doc_type": "PPT",
+        "doc_id": "ANEXO I 2026 04650.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=OEl6zsLCuD5G74kwCICs/jq1lnkhoAjFVvohyv4EsgjUaTD6g0PzwwmBGJABR84ujXiR3O7w6UncpoiRNghk19GrilscU6tAj1LH9atTg/4//q7NB2iMZvNyf0xrJmjt"
+      },
+      {
+        "doc_type": "ANEXO",
+        "doc_id": "ANEXO III 2026 04650.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=yniJP/%2BTlkwLSuAj3vWySKhvMolE%2BE0BkCTPPMhYcRo50uEXIe%2BUc/408BQXSeL4Q7Eyva02e0sVpJNqKfXYHcqeeLLtZ7zHsq7hLnCjEmyB0nvVKRzfe4rpHcnlPhSZ"
+      },
+      {
+        "doc_type": "ANEXO",
+        "doc_id": "ANEXO IV 2026 04650.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=WgZ7Fa0wWg7vYAhlMA%2BtuK%2BGPDv0CloB%2BpgltY7ZylozbIlIfx7rExyDjxd4UNKRxBr5RMn3/57MHQrp5Nd6zwICCsPN9aGtG/RDDX3qPj%2B1aXEvq3KHa/AEHgtDrQw0"
+      },
+      {
+        "doc_type": "ANEXO",
+        "doc_id": "ANEXO II 2026 04650.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=CwKsXjGWVyx4sjWUiRb8Hz9AfBilY5Qp1XMq%2BPkNRmWF/ukrwKRQBgMIl2Frigid50Jhm79XmjxofoqNCP48s0AA6yGOyrRNUPPONc8P6V945ClyWkoJ44mKM70IFcOu"
+      }
+    ],
+    "is_cancelled_or_withdrawn": false,
+    "flags": [],
+    "tech_prefilter_match": true,
+    "tech_match_reasons": [
+      "CPV:72611000"
+    ],
+    "budget_band": "over_budget",
+    "decision": "discarded",
+    "discard_reason": "Presupuesto superior al límite (235.000,00 € sin IVA >= 70.000,00 €)",
+    "first_cn_date": "2026-11-24",
+    "deadline_date": "2026-12-09",
+    "deadline_time": "12:00:00"
+  },
+  {
+    "candidate_id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009769",
+    "atom_id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009769",
+    "expediente": "43763/2026",
+    "title": "SRA - Contratación de un Sistema EDR y trazabilidad del dato para el Ayto. de Algeciras",
+    "organo_contratacion": "Alcaldía del Ayuntamiento de Algeciras",
+    "region": "PLACSP (Estatal/Adheridas)",
+    "source": "placsp_643",
+    "status_code": "PUB",
+    "lot_id": null,
+    "lot_title": null,
+    "pbl_sin_iva": 256724.0,
+    "pbl_con_iva": 310636.04,
+    "vec": 256724.0,
+    "parent_pbl_sin_iva": null,
+    "cpv_codes": [
+      "72263000",
+      "72611000",
+      "72265000",
+      "72267000"
+    ],
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=vuadtOGxCpNrhBlEHQFSKA%3D%3D",
+    "url_json_licitacio": null,
+    "documents": [
+      {
+        "doc_type": "PCAP",
+        "doc_id": "PCAP.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=bZ9QB6d0nTuOk38PRT7fjK3UHuv9OwWkhqnxHXg2WI/qIZdGXEe5e7PiV05JO7qRda4jpMOCMr%2B/2bUIXwZnTjTILm6VfGjkQxyxVwvdOM/3GVhXrFFqN7yFncy7YfRK"
+      },
+      {
+        "doc_type": "PPT",
+        "doc_id": "PPT.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=DErvDpxzG0b4qgVKle1D/P7V6x//onoIu2hZ0TR04QmNpk2CfG1mnmbhtgf0HrcQsg/8VgskKX3fvigcSJYsLNghNlCOf9bGzZRupgd6UBY//q7NB2iMZvNyf0xrJmjt"
+      }
+    ],
+    "is_cancelled_or_withdrawn": false,
+    "flags": [],
+    "tech_prefilter_match": true,
+    "tech_match_reasons": [
+      "CPV:72263000,72611000,72265000,72267000"
+    ],
+    "budget_band": "over_budget",
+    "decision": "discarded",
+    "discard_reason": "Presupuesto superior al límite (256.724,00 € sin IVA >= 70.000,00 €)",
+    "first_cn_date": "2026-11-24",
+    "deadline_date": "2026-12-22",
+    "deadline_time": "23:59:00"
+  },
+  {
+    "candidate_id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009543#lot-1",
+    "atom_id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009543",
+    "expediente": "2026/22706/034",
+    "title": "Servicio informático para la gestión del espacio de datos BIFAP (Base de Datos para la Investigación Farmacoepidemiológica en el Ámbito Público) para la Agencia Española de Medicamentos y Productos Sanitarios.",
+    "organo_contratacion": "Dirección de la Agencia Española de Medicamentos y Productos Sanitarios",
+    "region": "PLACSP (Estatal/Adheridas)",
+    "source": "placsp_643",
+    "status_code": "PUB",
+    "lot_id": "1",
+    "lot_title": "Lote 1: Explotación de la base de datos y soporte informático a la gestión administrativa de BIFAP",
+    "pbl_sin_iva": 280225.0,
+    "pbl_con_iva": 339071.04,
+    "vec": null,
+    "parent_pbl_sin_iva": null,
+    "cpv_codes": [
+      "72320000"
+    ],
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=creUq%2FL8ylPmnwcj%2BxbdTg%3D%3D",
+    "url_json_licitacio": null,
+    "documents": [
+      {
+        "doc_type": "PCAP",
+        "doc_id": "PCAP MODELO 2022 ABIERTO SERVICIOS VF fdo.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=tDkI/YCyv1emfq6YE1WZ59J0fOtL7YwG3%2BToR%2Boq5ccL%2Bqsxlhp5cDaLrD1QahaQsg0i/BU2sssPUQ6dSiwA5WBSrqI8RBprksrl8WGt3G945ClyWkoJ44mKM70IFcOu"
+      },
+      {
+        "doc_type": "PPT",
+        "doc_id": "PPT BIFAP 2027-2031 V6 fdo AMBOS.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=9hc2kSvmY4TfBMjW3fqnc9SiYDCYhJ9gVTs%2B3sQxd2zlCwwhKS2MW4RxYixuyGfKipJKM39pzb87yaN%2BPSAadJAqoiPcc3Ygeh47caYtPabVTD3T98KC0nSgQFM0q%2B5s"
+      },
+      {
+        "doc_type": "ANEXO",
+        "doc_id": "HR  ABIERTO SERV INFORMATICO BIFAP V2 fda.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=IrYBlC1i3GIznHQ8eJ3OFBVWdAYa%2BXqaO6EW%2BcDt7BInvurfpUbXkrg/QiVxBJkKDTPnsEzv9/k5Z9p7lWXiV0XZBBCI22R0yaqeM8NUXx3VTD3T98KC0nSgQFM0q%2B5s"
+      }
+    ],
+    "is_cancelled_or_withdrawn": false,
+    "flags": [
+      "Lote 1"
+    ],
+    "tech_prefilter_match": true,
+    "tech_match_reasons": [
+      "CPV:72320000",
+      "kw:datos_analitica"
+    ],
+    "budget_band": "over_budget",
+    "decision": "discarded",
+    "discard_reason": "Presupuesto superior al límite (280.225,00 € sin IVA >= 70.000,00 €)",
+    "first_cn_date": "2026-11-24",
+    "deadline_date": "2026-12-23",
+    "deadline_time": "23:59:00"
+  },
+  {
+    "candidate_id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009366",
+    "atom_id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009366",
+    "expediente": "5100077608 MAD-26-10-29 Serv Soport evalua proveed",
+    "title": "Servicios de Soporte para evaluación de proveedores",
+    "organo_contratacion": "Comité Central de Compras de Navantia S.A., S.M.E.",
+    "region": "PLACSP (Estatal/Adheridas)",
+    "source": "placsp_643",
+    "status_code": "PUB",
+    "lot_id": null,
+    "lot_title": null,
+    "pbl_sin_iva": 336000.0,
+    "pbl_con_iva": 423500.0,
+    "vec": 700000.0,
+    "parent_pbl_sin_iva": null,
+    "cpv_codes": [
+      "72600000"
+    ],
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=9odLu%2B4noXLyoM4us5k4vw%3D%3D",
+    "url_json_licitacio": null,
+    "documents": [
+      {
+        "doc_type": "PCAP",
+        "doc_id": "DOC 1 PCP  Evaluacion de  Proveedores 5100077608.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=cZpeor4HLvhZ14vPEgqxlDbIDr8FamP4QaJqM1SXYaGULKLjm9V/QdaO7jowVT0dBKX46GYpBTbBHV7EU20KEyzJ3BDPq04RD73ueylrqTRt/o8fNevwsujgRzaBbugn"
+      },
+      {
+        "doc_type": "PPT",
+        "doc_id": "DOC 2 PPT Evaluacion de proveedores 5100077608.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=C9eRjR1jJvcvfiWV1Axy7nTzSBYG1WH5ytAEiqkMov154%2BD6ADr1sZDzJqlaK2iWtBIcm0uVuP3s39VNRhbGB7aEzw0BbJoWDOIW8q4BIyx45ClyWkoJ44mKM70IFcOu"
+      },
+      {
+        "doc_type": "ANEXO",
+        "doc_id": "Modelo Contrato.docx",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Qet7PKFosgEfSxW4C6rqMU2nYJhHf9Zdn2ib9OO9wTMNxMciCLNttbUQv%2BxiCJezmrBK0VlxIpa1wEn2UQoP6Rqnx/sfD3Uo4xD030O6%2BbQ//q7NB2iMZvNyf0xrJmjt"
+      },
+      {
+        "doc_type": "ANEXO",
+        "doc_id": "ACUERDO CONFIDENCIALIDAD.docx",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=SO5BQzmWAVnQzUMgjzAB25mHoPT3Bps7REJ0qHWKzcR4fiNLgJR9PT89PHZFtRZYzGbym0PExqNUj6Ij6QzKO6Mru9MQM8A4Fy7UnYJs2JCHAj0WEJrB5sP7amrh2jBD"
+      }
+    ],
+    "is_cancelled_or_withdrawn": false,
+    "flags": [],
+    "tech_prefilter_match": true,
+    "tech_match_reasons": [
+      "CPV:72600000"
+    ],
+    "budget_band": "over_budget",
+    "decision": "discarded",
+    "discard_reason": "Presupuesto superior al límite (336.000,00 € sin IVA >= 70.000,00 €)",
+    "first_cn_date": "2026-11-24",
+    "deadline_date": "2026-12-16",
+    "deadline_time": "23:59:00"
+  },
+  {
+    "candidate_id": "catalunya:CO2026042SI",
+    "atom_id": "catalunya:CO2026042SI",
+    "expediente": "CO2026042SI",
+    "title": "Subministraments i serveis per al funcionament i manteniment d’un sistema integral de comptabilitat pública, de gestió de processos electorals i de gestió del patrimoni de l’Ajuntament de Sant Joan Despí",
+    "organo_contratacion": "Ajuntament de Sant Joan Despí",
+    "region": "Cataluña",
+    "source": "catalunya_socrata",
+    "status_code": "FORMALITZACIÓ",
+    "lot_id": null,
+    "lot_title": null,
+    "pbl_sin_iva": 349526.71,
+    "pbl_con_iva": 422927.32,
+    "vec": 419432.05,
+    "parent_pbl_sin_iva": null,
+    "cpv_codes": [
+      "72267000-4",
+      "48000000-8",
+      "72611000-6"
+    ],
+    "link": "https://contractaciopublica.cat/ca/detall-publicacio/b11dfcd5-c383-45a1-9799-070c109a9364/300948981",
+    "url_json_licitacio": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300948901/Dfpe92awMM6MjiI8RJNlfnUZ6zoZtsTFIYbsv8C6wnSmr8L9IOZZvFadY4b_G5CRC23MoNMGxLBvpJirw7UbjQrhcCaH4YaPs9fOYlGRJIvl1k9FNjxAIsZ82Tt4nO3cP2zvTU5ExifHcLiadaada1nmu6m1DpukIzX7no-P3vtUvXfd9XtKQKJEIY-vuJlg_d0aT4D3dkyxe3ixlCswM0MCcAPBbs-rPtw_V_qTPrsHIAlmr-0Q7CoftiXt60gf8H1AalKjz_N4CjcZvhOohwsKMwsHwBVbI8jMgcstUFle9N23OkteA4VuugbUlyL6KLpjGSKkqVNiFLn4xdXPeA==",
+    "documents": [],
+    "is_cancelled_or_withdrawn": false,
+    "flags": [],
+    "tech_prefilter_match": true,
+    "tech_match_reasons": [
+      "CPV:72267000-4,48000000-8,72611000-6"
+    ],
+    "budget_band": "over_budget",
+    "decision": "discarded",
+    "discard_reason": "Presupuesto superior al límite (349.526,71 € sin IVA >= 70.000,00 €)",
+    "first_cn_date": "2026-11-24",
+    "deadline_date": "2026-08-25",
+    "deadline_time": "23:59:00"
+  },
+  {
+    "candidate_id": "catalunya:EC25/000063-003",
+    "atom_id": "catalunya:EC25/000063-003",
+    "expediente": "EC25/000063-003",
+    "title": "Es requereix adquirir per a l’ampliació de l’actual infraestructura de virtualització d‘ATL 4 unitats del servidor model DELL VSAN Ready Node R670",
+    "organo_contratacion": "Ens d'Abastament d'Aigua Ter-Llobregat (ATL)",
+    "region": "Cataluña",
+    "source": "catalunya_socrata",
+    "status_code": "ADJUDICACIÓ",
+    "lot_id": null,
+    "lot_title": null,
+    "pbl_sin_iva": 436000.0,
+    "pbl_con_iva": 527560.0,
+    "vec": 436000.0,
+    "parent_pbl_sin_iva": null,
+    "cpv_codes": [
+      "48820000-2"
+    ],
+    "link": "https://contractaciopublica.cat/ca/detall-publicacio/8599960c-17e4-4fc1-a620-c143a0af85c3/300948380",
+    "url_json_licitacio": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300948248/D93tYbH-fiSDmL18jS1p8uXUUIeOcuHP2vyedMejiuyKHCwz26cJc-HiTXbGLe1cF0d85tltXKJRNNPfSwU-qpTPp254J7BUmRIK44FO3Vt6AmlfdB7glsuyBsW1-6mTADzqHN7YZ33IpfGke-Kna1VLEyxzaGvisSRz8L-_97BaC9j5iAAVwyuw74uKMC7OI_eHzVp0Wz-0jTY77Nt6Gl9d3ghjPSw-_OhJlWI82Uumu2LRaTtciytKdY8M08qdzKcQFP71XdDCwFqMeWAKqAjpaf--szeMUENFXYKYbGXHrJfHauiMZOq73OwUP9Qxz3jDl9iuIiq58ssYV9Mmkw==",
+    "documents": [],
+    "is_cancelled_or_withdrawn": false,
+    "flags": [],
+    "tech_prefilter_match": true,
+    "tech_match_reasons": [
+      "CPV:48820000-2"
+    ],
+    "budget_band": "over_budget",
+    "decision": "discarded",
+    "discard_reason": "Presupuesto superior al límite (436.000,00 € sin IVA >= 70.000,00 €)",
+    "first_cn_date": "2026-11-24",
+    "deadline_date": "2026-11-10",
+    "deadline_time": "13:00:00"
+  },
+  {
+    "candidate_id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009589",
+    "atom_id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009589",
+    "expediente": "2025/26",
+    "title": "Subministrament d'una aplicació informàtica per a la gestió tributària, recaptació voluntària i inspecció de l'Impost sobre l'Increment de Valor dels Terrenys de Naturalesa Urbana, l'Impost sobre Construccions, Instal·lacions i Obres, sancions de trànsit i taxes i preus públics.",
+    "organo_contratacion": "Alcaldía del Ayuntamiento de Manacor",
+    "region": "PLACSP (Estatal/Adheridas)",
+    "source": "placsp_643",
+    "status_code": "PUB",
+    "lot_id": null,
+    "lot_title": null,
+    "pbl_sin_iva": 447091.0,
+    "pbl_con_iva": 540980.11,
+    "vec": 447091.0,
+    "parent_pbl_sin_iva": null,
+    "cpv_codes": [
+      "48000000",
+      "72000000"
+    ],
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=MKyn16%2BKx3SGCFcHcNGIlQ%3D%3D",
+    "url_json_licitacio": null,
+    "documents": [
+      {
+        "doc_type": "PCAP",
+        "doc_id": "PCA.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=jJCyfqZ12cC0P5BynYJYOIYnFcOgBO2DfRkUROLPIrGuQkjo1T9rU89PuCY2NERkujTR7I47eeOl6XFUlh4Bu4ypb2uHI1rdvVbw7uGPcufDdQD9RyhUmzT4jZ2In4zL"
+      },
+      {
+        "doc_type": "PPT",
+        "doc_id": "PPT.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=wzceR%2BpxeMY9nP8B/IsI1ZuDcGFUqn2xnoiMeucIlnPQtmpgEgBF8c1A/IfbfhKM4xFmj5VHh08A1PB/5rFB6PswuUm3SRTiDDLmTafyypp7QB3HKyQaFUExmUVQCerk"
+      },
+      {
+        "doc_type": "ANEXO",
+        "doc_id": "estudi economic.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=x7lNejRAgkXr5GBN0zqooBDWul5Okqu3tCBWAFWNNtOvLDFXaPfW/sO9zKgaNigaqkpAGamaXfVSKvVy7XxBR2d9I7zWduxSUSoFPJYn1F73GVhXrFFqN7yFncy7YfRK"
+      }
+    ],
+    "is_cancelled_or_withdrawn": false,
+    "flags": [],
+    "tech_prefilter_match": true,
+    "tech_match_reasons": [
+      "CPV:48000000,72000000"
+    ],
+    "budget_band": "over_budget",
+    "decision": "discarded",
+    "discard_reason": "Presupuesto superior al límite (447.091,00 € sin IVA >= 70.000,00 €)",
+    "first_cn_date": "2026-11-24",
+    "deadline_date": "2026-12-24",
+    "deadline_time": "11:00:00"
+  },
+  {
+    "candidate_id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20858411",
+    "atom_id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20858411",
+    "expediente": "EXPT26-00040",
+    "title": "implantación del erp microsoft dynamics 365 business central",
+    "organo_contratacion": "Sociedad Andaluza para el Desarrollo de las Telecomunicaciones, S.A. (SANDETEL)",
+    "region": "Andalucía",
+    "source": "placsp_1044",
+    "status_code": "PUB",
+    "lot_id": null,
+    "lot_title": null,
+    "pbl_sin_iva": 739656.0,
+    "pbl_con_iva": null,
+    "vec": 739656.0,
+    "parent_pbl_sin_iva": null,
+    "cpv_codes": [
+      "72212451"
+    ],
+    "link": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1036313",
+    "url_json_licitacio": null,
+    "documents": [],
+    "is_cancelled_or_withdrawn": false,
+    "flags": [],
+    "tech_prefilter_match": true,
+    "tech_match_reasons": [
+      "CPV:72212451",
+      "kw:sistemas_cms_erp"
+    ],
+    "budget_band": "over_budget",
+    "decision": "discarded",
+    "discard_reason": "Presupuesto superior al límite (739.656,00 € sin IVA >= 70.000,00 €)",
+    "first_cn_date": "2026-11-24",
+    "deadline_date": "2026-12-14",
+    "deadline_time": "12:00:00"
+  },
+  {
+    "candidate_id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20734005",
+    "atom_id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20734005",
+    "expediente": "CONTR 2026 0000185738",
+    "title": "sistema integral longitudinal de base empresarial (silbe)",
+    "organo_contratacion": "Instituto de Estadística y Cartografía de Andalucía",
+    "region": "Andalucía",
+    "source": "placsp_1044",
+    "status_code": "PUB",
+    "lot_id": null,
+    "lot_title": null,
+    "pbl_sin_iva": 809011.33,
+    "pbl_con_iva": null,
+    "vec": 809011.33,
+    "parent_pbl_sin_iva": null,
+    "cpv_codes": [
+      "72000000"
+    ],
+    "link": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1022143",
+    "url_json_licitacio": null,
+    "documents": [],
+    "is_cancelled_or_withdrawn": false,
+    "flags": [],
+    "tech_prefilter_match": true,
+    "tech_match_reasons": [
+      "CPV:72000000"
+    ],
+    "budget_band": "over_budget",
+    "decision": "discarded",
+    "discard_reason": "Presupuesto superior al límite (809.011,33 € sin IVA >= 70.000,00 €)",
+    "first_cn_date": "2026-11-24",
+    "deadline_date": "2026-12-01",
+    "deadline_time": "14:00:00"
+  },
+  {
+    "candidate_id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009543#lot-2",
+    "atom_id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009543",
+    "expediente": "2026/22706/034",
+    "title": "Servicio informático para la gestión del espacio de datos BIFAP (Base de Datos para la Investigación Farmacoepidemiológica en el Ámbito Público) para la Agencia Española de Medicamentos y Productos Sanitarios.",
+    "organo_contratacion": "Dirección de la Agencia Española de Medicamentos y Productos Sanitarios",
+    "region": "PLACSP (Estatal/Adheridas)",
+    "source": "placsp_643",
+    "status_code": "PUB",
+    "lot_id": "2",
+    "lot_title": "Lote 2: Tareas de ETL y soporte al entorno OMOP",
+    "pbl_sin_iva": 1022112.0,
+    "pbl_con_iva": 1236755.52,
+    "vec": null,
+    "parent_pbl_sin_iva": null,
+    "cpv_codes": [
+      "72320000"
+    ],
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=creUq%2FL8ylPmnwcj%2BxbdTg%3D%3D",
+    "url_json_licitacio": null,
+    "documents": [
+      {
+        "doc_type": "PCAP",
+        "doc_id": "PCAP MODELO 2022 ABIERTO SERVICIOS VF fdo.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=tDkI/YCyv1emfq6YE1WZ59J0fOtL7YwG3%2BToR%2Boq5ccL%2Bqsxlhp5cDaLrD1QahaQsg0i/BU2sssPUQ6dSiwA5WBSrqI8RBprksrl8WGt3G945ClyWkoJ44mKM70IFcOu"
+      },
+      {
+        "doc_type": "PPT",
+        "doc_id": "PPT BIFAP 2027-2031 V6 fdo AMBOS.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=9hc2kSvmY4TfBMjW3fqnc9SiYDCYhJ9gVTs%2B3sQxd2zlCwwhKS2MW4RxYixuyGfKipJKM39pzb87yaN%2BPSAadJAqoiPcc3Ygeh47caYtPabVTD3T98KC0nSgQFM0q%2B5s"
+      },
+      {
+        "doc_type": "ANEXO",
+        "doc_id": "HR  ABIERTO SERV INFORMATICO BIFAP V2 fda.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=IrYBlC1i3GIznHQ8eJ3OFBVWdAYa%2BXqaO6EW%2BcDt7BInvurfpUbXkrg/QiVxBJkKDTPnsEzv9/k5Z9p7lWXiV0XZBBCI22R0yaqeM8NUXx3VTD3T98KC0nSgQFM0q%2B5s"
+      }
+    ],
+    "is_cancelled_or_withdrawn": false,
+    "flags": [
+      "Lote 2"
+    ],
+    "tech_prefilter_match": true,
+    "tech_match_reasons": [
+      "CPV:72320000",
+      "kw:datos_analitica"
+    ],
+    "budget_band": "over_budget",
+    "decision": "discarded",
+    "discard_reason": "Presupuesto superior al límite (1.022.112,00 € sin IVA >= 70.000,00 €)",
+    "first_cn_date": "2026-11-24",
+    "deadline_date": "2026-12-23",
+    "deadline_time": "23:59:00"
+  },
+  {
+    "candidate_id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008597",
+    "atom_id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008597",
+    "expediente": "202600000099",
+    "title": "Servicio de gestión y ordenación documental",
+    "organo_contratacion": "Comisionado para el Mercado de Tabacos",
+    "region": "PLACSP (Estatal/Adheridas)",
+    "source": "placsp_643",
+    "status_code": "PUB",
+    "lot_id": null,
+    "lot_title": null,
+    "pbl_sin_iva": 1937180.53,
+    "pbl_con_iva": 2343988.44,
+    "vec": 4842951.33,
+    "parent_pbl_sin_iva": null,
+    "cpv_codes": [
+      "79500000",
+      "72512000",
+      "79995100",
+      "72310000",
+      "72317000"
+    ],
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=pPE8r72vAf%2FgL1BHd3qjQA%3D%3D",
+    "url_json_licitacio": null,
+    "documents": [
+      {
+        "doc_type": "PCAP",
+        "doc_id": "PCAP PLACE.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=9sw2AvTpwRhYsJ7DZuSSTuSBqER9IvkqsnFBDmMZWHiwA/T3eEEuGrU2RzjbqvriBBhZ/oaf4H3hjVH7DiXFrVy2sUCbGIVYrg7XjuDeLNQC1/zDIE0Kw/PWNnLS0Z0z"
+      },
+      {
+        "doc_type": "PPT",
+        "doc_id": "PPT PLACE.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=SNw1kqzAd919xnNk12%2BJRO6JxykTAIZW1rWBj8P2SHAAyvaYtJ2AzyCp9FLcFi0RPMq1eJ%2BULK3f5Edu8%2BzKriiG/H0cUwq/5hKAql%2B5e7uB0nvVKRzfe4rpHcnlPhSZ"
+      }
+    ],
+    "is_cancelled_or_withdrawn": false,
+    "flags": [],
+    "tech_prefilter_match": true,
+    "tech_match_reasons": [
+      "CPV:72512000,72310000,72317000"
+    ],
+    "budget_band": "over_budget",
+    "decision": "discarded",
+    "discard_reason": "Presupuesto superior al límite (1.937.180,53 € sin IVA >= 70.000,00 €)",
+    "first_cn_date": "2026-11-24",
+    "deadline_date": "2026-12-28",
+    "deadline_time": "23:59:00"
+  },
+  {
+    "candidate_id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997715",
+    "atom_id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997715",
+    "expediente": "002_26000121",
+    "title": "Evolució i renovació i manteniment i explotació de l’actual plataforma multicanal d’atenció ciutadana (PMAC) de l’Ajuntament de Barcelona, amb mesures de contractació pública sostenible",
+    "organo_contratacion": "Institut Municipal Barcelona Innovació i Tecnologia",
+    "region": "Cataluña",
+    "source": "placsp_1044",
+    "status_code": "PUB",
+    "lot_id": null,
+    "lot_title": null,
+    "pbl_sin_iva": 4212936.81,
+    "pbl_con_iva": 5097653.54,
+    "vec": 5808242.36,
+    "parent_pbl_sin_iva": null,
+    "cpv_codes": [
+      "72267100",
+      "72267100-0"
+    ],
+    "link": "https://contractaciopublica.cat/ca/detall-publicacio/0a72d56f-60e7-4606-856f-c285496f1770/300948426",
+    "url_json_licitacio": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300948426/igz3_ZzdsP03jBuzkfYN4l7DLAw-7Qq5vQFCFqhLikn0U_mEtWekKXGe0lf3OT807V9d5zK7MoxEyjQowTOZlVHdpwjABFKJYT1leFORNiRXzOXrUQrHQCGqedZKPEzWqdlZw9zPJV5E4D-nySThwq3rw9wYVz12ZKLKY_NAl2owDJ68BlLbVZZ-A40b6iRygNu7OmyqrCu9orh9vQtaXEk_jolsZOq1-sNAQ679YiT36nZAuyMXd2EbRVhnbEW1QyQG4XG6ZtlteMPiArrzki5rzIYSlwVcbZ1TkkYUKptzxQr2J1SzxvDRpRN5b8pMkOPlFFJRst6tEBBvQYHRXw==",
+    "documents": [
+      {
+        "doc_type": "PCAP",
+        "doc_id": "Plec de clàusules administratives particulars.pdf",
+        "title": null,
+        "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302831636/CF8CC1AD223D4148ED0B1DF4CFCF45E9"
+      },
+      {
+        "doc_type": "PPT",
+        "doc_id": "Plec de prescripcions tècniques.pdf",
+        "title": null,
+        "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302831638/1FF95AC5CCEDD15C078050B92CE6910C"
+      }
+    ],
+    "is_cancelled_or_withdrawn": false,
+    "flags": [],
+    "tech_prefilter_match": true,
+    "tech_match_reasons": [
+      "CPV:72267100,72267100-0"
+    ],
+    "budget_band": "over_budget",
+    "decision": "discarded",
+    "discard_reason": "Presupuesto superior al límite (4.212.936,81 € sin IVA >= 70.000,00 €)",
+    "first_cn_date": "2026-11-24",
+    "deadline_date": "2026-12-21",
+    "deadline_time": "13:00:00"
+  },
+  {
+    "candidate_id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009714",
+    "atom_id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009714",
+    "expediente": "UGR/2026/0114",
+    "title": "Adquisición de un Sistema de Inteligencia Artificial Generativa.",
+    "organo_contratacion": "Rectorado de la Universidad de Granada",
+    "region": "PLACSP (Estatal/Adheridas)",
+    "source": "placsp_643",
+    "status_code": "PUB",
+    "lot_id": null,
+    "lot_title": null,
+    "pbl_sin_iva": 5000000.0,
+    "pbl_con_iva": 6050000.0,
+    "vec": 6050000.0,
+    "parent_pbl_sin_iva": null,
+    "cpv_codes": [
+      "30211100",
+      "30233000",
+      "32413100"
+    ],
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Lkw%2BhGjukMjECtSnloz%2BZQ%3D%3D",
+    "url_json_licitacio": null,
+    "documents": [
+      {
+        "doc_type": "PCAP",
+        "doc_id": "1589704-PliegodeClusulasAdmin-001001PCA_STD_OE.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=jultzgE9mi3Ogi/8i6eHCN38AuFw9Dv4FiIA9K%2BxmSMZ1YwDNArUKIvWrDSGeaFXVpBgKgX8UyvaUVkhm2JwkMoN2WYdOkIxup5skBilblN45ClyWkoJ44mKM70IFcOu"
+      },
+      {
+        "doc_type": "PPT",
+        "doc_id": "1589417-PliegodePrescripcione-001001PPT_STD_CA.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=AWPETSsEiGBzLg5dG8sYuhkRijlNTN7q4nQf59PlVe8oFGv2PeIU/lkSKYFpkXLgvhOuZ32Q720RdkpF1Uk0sAyPkbj%2BTkN9tc6fCWGo5uPVTD3T98KC0nSgQFM0q%2B5s"
+      }
+    ],
+    "is_cancelled_or_withdrawn": false,
+    "flags": [],
+    "tech_prefilter_match": true,
+    "tech_match_reasons": [
+      "CPV302+kw:30211100,30233000",
+      "kw:ia_ml_llm"
+    ],
+    "budget_band": "over_budget",
+    "decision": "discarded",
+    "discard_reason": "Presupuesto superior al límite (5.000.000,00 € sin IVA >= 70.000,00 €)",
+    "first_cn_date": "2026-11-24",
+    "deadline_date": "2026-12-09",
+    "deadline_time": "23:59:00"
+  }
+]

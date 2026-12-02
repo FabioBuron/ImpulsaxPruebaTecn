@@ -1,0 +1,386 @@
+[
+  {
+    "candidate_id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997736",
+    "atom_id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997736",
+    "expediente": "006_26001719",
+    "title": "Les prestacions consisteixen en el servei d’oficina tècnica especialitzada per donar suport a la planificació, coordinació i seguiment dels projectes web impulsats per l’Institut de Cultura de Barcelona (ICUB), així com per aportar capacitat d’anàlisi i suport tècnic en la definició de solucions tecnològiques en l’àmbit digital.",
+    "organo_contratacion": "Institut de Cultura de Barcelona",
+    "region": "Cataluña",
+    "source": "placsp_1044",
+    "status_code": "PUB",
+    "lot_id": null,
+    "lot_title": null,
+    "pbl_sin_iva": 57953.8,
+    "pbl_con_iva": 70124.1,
+    "vec": 278178.24,
+    "parent_pbl_sin_iva": null,
+    "cpv_codes": [
+      "72220000",
+      "72220000-3"
+    ],
+    "link": "https://contractaciopublica.cat/ca/detall-publicacio/11d02b68-ffda-455e-9986-2ff66b62ef0f/300946888",
+    "url_json_licitacio": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300946888/O_2Ixw5phqnbc38qreW_Zbq9poASCcG5ueoW7HcHuyeIg0j6_9xK5JduDhJHhN1GaSaN_VCw8o52Swk8wFQk4bTW8DvP7QnkSneqQxCDb81mnRe-RV9Pc8W4kh5Zs-PpMoHkcdMuE3peGuIGWWYlPrtOBNtpPJoZGjRqnA3k9nNFpS_umIiLBDGZrE9eG-hHufkMz-86tPD8w0dyatTELP4KFuEyuBv0uMuxLspX0Lb5gqzBCGqfUrIaeh07KlJ_LzH2x3wZ7HJ36qxyg5kudulhIGFrFCsCtlG-CC01ZqXrwmQDTBbh69ctNI3sqKVIefWimuitp-OKqCL-GMMR_A==",
+    "documents": [
+      {
+        "doc_type": "PCAP",
+        "doc_id": "006_26001719 PCAP.pdf",
+        "title": null,
+        "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302826009/E8190E4A7D8E7BD2CB13D6FB2B32D99A"
+      },
+      {
+        "doc_type": "PPT",
+        "doc_id": "006_26001719 PPT.pdf",
+        "title": null,
+        "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302826013/5B3033364B2C3E6B5036D7301CFB97A9"
+      }
+    ],
+    "is_cancelled_or_withdrawn": false,
+    "flags": [
+      "⚠️ >70k con IVA"
+    ],
+    "tech_prefilter_match": true,
+    "tech_match_reasons": [
+      "CPV:72220000,72220000-3"
+    ],
+    "budget_band": "within_budget",
+    "decision": "selected",
+    "discard_reason": null,
+    "first_cn_date": "2026-11-24",
+    "deadline_date": "2026-12-28",
+    "deadline_time": "12:00:00"
+  },
+  {
+    "candidate_id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997668",
+    "atom_id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997668",
+    "expediente": "CONMIX-0310/2026",
+    "title": "L’objecte del contracte és el subministrament d’un sistema de digitalització i classificació automàtica de documents de l’arxiu en paper de recursos humans (RRHH) i d’un xatbot per l’espai laboral.\n L’objecte del contracte inclou el següent:\n - Subministrament d’un sistema de digitalització i classificació automatitzat de documents en format paper de l’arxiu de RRHH usant IA i garantir el seu funcionament i suport tècnic al núvol durant 1 any fins que finalitzi el procés de digitalització que farà el personal de RRHH.\n - Subministrament d’un Assistent Virtual web o Xatbot conversacional integrat a l’espai laboral de la intranet municipal per realitzar consultes sobre la normativa, instruccions i conveni laboral, explotant de forma intel·ligent la documentació prèviament carregada usant IA Generativa.",
+    "organo_contratacion": "Ajuntament de Reus",
+    "region": "Cataluña",
+    "source": "placsp_1044",
+    "status_code": "PUB",
+    "lot_id": null,
+    "lot_title": null,
+    "pbl_sin_iva": 28181.76,
+    "pbl_con_iva": 34099.93,
+    "vec": 33818.11,
+    "parent_pbl_sin_iva": null,
+    "cpv_codes": [
+      "72212220",
+      "48983000",
+      "72420000",
+      "72200000",
+      "48983000-2",
+      "72200000-7",
+      "72212220-7",
+      "72420000-0"
+    ],
+    "link": "https://contractaciopublica.cat/ca/detall-publicacio/d1a0b606-81fb-462d-b1c7-4766eb3b33f6/300948441",
+    "url_json_licitacio": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300948441/hBTKC8KTNnUwGug9R7S-GeZYax7QY8pzYoat6u-Ef2ToNtyLvgdwk4mgBkcgQzSk7xmklNudAVYn6_GSOpegnZ2-x_rOSuQRvqN0tq1Uf1gofk_LxHbgI9TKu_FMtsAwfJt0Kxkl1CTj95jjkm3YlPeK-VELLgMDRUiVyFVsLoHaOFpJ-ImIQNjbpUWiREZQ0U8R3SxtzhibH9FVS9kdMsvrccfJx4q74G5mxcT6tNQsPYjBs5P5jpRvnAN3qL1HAukJg-dR3MzSL9dZrDmCsx-3cuFBlLrLLbVmeDJfmxOG2bO0sLI8QQ7YC1Ul6cLFrspqQ4LuN1F7x1qXH-s45g==",
+    "documents": [
+      {
+        "doc_type": "PCAP",
+        "doc_id": "PCAP dilignciat.pdf",
+        "title": null,
+        "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302831738/E999FA2A65356B7BF6DAA741DECA3B64"
+      },
+      {
+        "doc_type": "PPT",
+        "doc_id": "Plec prescripcions tècniques dilig.pdf",
+        "title": null,
+        "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302831740/26E0714757E8ACC66A0232185C227FD5"
+      }
+    ],
+    "is_cancelled_or_withdrawn": false,
+    "flags": [],
+    "tech_prefilter_match": true,
+    "tech_match_reasons": [
+      "CPV:72212220,48983000,72420000,72200000,48983000-2,72200000-7,72212220-7,72420000-0",
+      "kw:IA",
+      "kw:web_dev",
+      "kw:ia_ml_llm"
+    ],
+    "budget_band": "within_budget",
+    "decision": "selected",
+    "discard_reason": null,
+    "first_cn_date": "2026-11-24",
+    "deadline_date": "2026-12-09",
+    "deadline_time": "23:59:00"
+  },
+  {
+    "candidate_id": "catalunya:CONTR/2026/0000000550",
+    "atom_id": "catalunya:CONTR/2026/0000000550",
+    "expediente": "CONTR/2026/0000000550",
+    "title": "Servei d’analítica de rendiment de llocs web, aplicacions i botigues en línia dels negocis turístics d'FGC (ref. POS159/26)",
+    "organo_contratacion": "Ferrocarrils de la Generalitat de Catalunya",
+    "region": "Cataluña",
+    "source": "catalunya_socrata",
+    "status_code": "ANUNCI DE LICITACIÓ",
+    "lot_id": null,
+    "lot_title": null,
+    "pbl_sin_iva": 30000.0,
+    "pbl_con_iva": 36300.0,
+    "vec": 36000.0,
+    "parent_pbl_sin_iva": null,
+    "cpv_codes": [
+      "79342000-3"
+    ],
+    "link": "https://contractaciopublica.cat/ca/detall-publicacio/8a694412-474c-415a-8f12-49c302358fb4/300948025",
+    "url_json_licitacio": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300948025/UKz964lADy_vZOZva-Tc_8i0DMOAFtuBY5zX_28IPxlt-cAJq0ZqLwrFleyiHHzMwBSroQy1d8MzqVqbpC15KdAZfeO8_6SG3FIl8xnOA_W-5XFvJjo_LHCYveCbyHeI39zDWcUcETi_sG1NjMBmmn29tb3xPhgX0J0GNCIUbUGABvcRLxacAj15PbaaK2zfFaYm2jf6W-8agpzh_EkiQAkuCY-F6w8lmCpi2Kl9LfgdB1OElkLAsYFWrWli4_IQOPgzCvhISl4ECA9BWTFy7jy3xsde3Bl25s-V1NwqsJxoc6gSXYoPwZteOxTrddm2JhiWWIVMiUCSLVPNM_CGqQ==",
+    "documents": [],
+    "is_cancelled_or_withdrawn": false,
+    "flags": [],
+    "tech_prefilter_match": true,
+    "tech_match_reasons": [
+      "kw:web_dev",
+      "kw:datos_analitica"
+    ],
+    "budget_band": "within_budget",
+    "decision": "selected",
+    "discard_reason": null,
+    "first_cn_date": "2026-11-24",
+    "deadline_date": "2026-12-01",
+    "deadline_time": "12:00:00"
+  },
+  {
+    "candidate_id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997673",
+    "atom_id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997673",
+    "expediente": "PR-2027-50",
+    "title": "Servei de prestació de treballs tècnics de gestió documental especialitzat per anonimitzar dades personals i/o identificatives de documents (resolucions i comunicacions substitutives en matèria de dret d'accés) que s'han de publicar al Portal de la transparència de la Generalitat de Catalunya",
+    "organo_contratacion": "Departament de la Presidència",
+    "region": "Cataluña",
+    "source": "placsp_1044",
+    "status_code": "PUB",
+    "lot_id": null,
+    "lot_title": null,
+    "pbl_sin_iva": 14235.8,
+    "pbl_con_iva": 17225.32,
+    "vec": 51248.88,
+    "parent_pbl_sin_iva": null,
+    "cpv_codes": [
+      "72512000",
+      "72512000-7"
+    ],
+    "link": "https://contractaciopublica.cat/ca/detall-publicacio/c95c7518-40bc-4aed-bf2d-e391ddb591e5/300948211",
+    "url_json_licitacio": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300948211/g3MCNpQSHXbBrvdjiek-NfnVD5ybJyEvKRcgNK4YgUFUKuDW5q76kWvRQWLnWRqqZbD1AsWaqWfaGWyYk517AB8RqqJtaLIPjYk-pRqmUMBSUHGjX1_7luWgkU7ZSjmV0TKcdhcJflr3QW0VVIS92IoOHT-LV551hct_kcIgYyGejId8Dx9bOy3MmAFBQVnJ_La7v-yWe86bMQIOikToTVpErlx2R6nXeX5bOJQbGZcF77S6Dj6agHsx2azkr-kctdxT_PjGp-OWkNchcOYXwga8gs8392wQWxZp9HPG6tJWDtAEaLQQNLKGNMwaCD1SBUstJjJVVDIDc1dN48eZeg==",
+    "documents": [
+      {
+        "doc_type": "PCAP",
+        "doc_id": "50_PCAP_S.pdf",
+        "title": null,
+        "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302830660/6B2C90BA15F109504C0E200EBCD0DB33"
+      },
+      {
+        "doc_type": "PPT",
+        "doc_id": "50_PPT_S.pdf",
+        "title": null,
+        "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302830661/57A93D3C8158601B092856C472D42A09"
+      }
+    ],
+    "is_cancelled_or_withdrawn": false,
+    "flags": [],
+    "tech_prefilter_match": true,
+    "tech_match_reasons": [
+      "CPV:72512000,72512000-7"
+    ],
+    "budget_band": "within_budget",
+    "decision": "selected",
+    "discard_reason": null,
+    "first_cn_date": "2026-11-24",
+    "deadline_date": "2026-12-09",
+    "deadline_time": "14:00:00"
+  },
+  {
+    "candidate_id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008927#lot-1",
+    "atom_id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008927",
+    "expediente": "2026000129/SERV/HAC",
+    "title": "Servicio de mantenimiento del sistema de control de presencia y de las tabletas de firma electrónica biométrica",
+    "organo_contratacion": "Concejalía Delegada de Modernización Administrativa y Digitalización del Ayuntamiento de Burgos",
+    "region": "PLACSP (Estatal/Adheridas)",
+    "source": "placsp_643",
+    "status_code": "PUB",
+    "lot_id": "1",
+    "lot_title": "Mantenimiento del sistema de firma electrónica biométrica VIDsigner",
+    "pbl_sin_iva": 11925.0,
+    "pbl_con_iva": 14429.25,
+    "vec": null,
+    "parent_pbl_sin_iva": null,
+    "cpv_codes": [
+      "72500000"
+    ],
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=O9%2BDVW%2BvRuY4NavIWzMcHA%3D%3D",
+    "url_json_licitacio": null,
+    "documents": [
+      {
+        "doc_type": "PCAP",
+        "doc_id": "PCAP.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=%2BMSrXeo9FCIJhH6IctqxW3TyQovt6xMBIk9B5YS7JYAUQV0suLumzgCFNxLMoWXqJrLlt1oQC%2BtUn3EcIyyIkb1qw/DRV%2Bt%2BLPANm%2BPVCbn3GVhXrFFqN7yFncy7YfRK"
+      },
+      {
+        "doc_type": "PPT",
+        "doc_id": "PPT.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=8yDzkIgCD1zxpnb53qIszWxydg1XyYSqCerj1OdqslZPZ66gOw%2B798pFBRYcZqp941l92h4XYb8DS7PMw5doA5zasE8DXFjLn17kOkTX7Dxt/o8fNevwsujgRzaBbugn"
+      },
+      {
+        "doc_type": "ANEXO",
+        "doc_id": "Dec Responsable.doc",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=qfAhUXdnZmfU3kX3pFmG/G2nU0ueqbdZQH921qoB5zmKiK5/f3p5klxJQpUBr4h%2BLW6S8zHx5LBTYEWioO/06ZTDQ%2BRzhIftlBY4IFtNEpXfdyQgZAdTm3EfcUAC7CJ6"
+      },
+      {
+        "doc_type": "ANEXO",
+        "doc_id": "Anexo II.doc",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=VQCBwUsben/Sh0D28rh/f%2BvYJKr10Ac0I0n9cfJe4OBVVjHZhPKi3raep3l1tYgispf06XL5CGL44%2BQ7fyMCWryLCeYxh2DvQg7UxQhPj%2Bd45ClyWkoJ44mKM70IFcOu"
+      },
+      {
+        "doc_type": "ANEXO",
+        "doc_id": "Mod Proposicion.doc",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=/XH%2BSt%2BQ%2BC5f%2BzSqLsdAr0QR3sJna0OdwTAAEHoiqxAESZHa82R5erDsRZIPFG1ezQNLJEdZmnHNHfKlPOGC3bj%2BqrmB0DzW%2B5p4tJyhObjfdyQgZAdTm3EfcUAC7CJ6"
+      }
+    ],
+    "is_cancelled_or_withdrawn": false,
+    "flags": [
+      "Lote 1"
+    ],
+    "tech_prefilter_match": true,
+    "tech_match_reasons": [
+      "CPV:72500000"
+    ],
+    "budget_band": "within_budget",
+    "decision": "selected",
+    "discard_reason": null,
+    "first_cn_date": "2026-11-24",
+    "deadline_date": "2026-12-10",
+    "deadline_time": "23:59:00"
+  },
+  {
+    "candidate_id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008927#lot-2",
+    "atom_id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008927",
+    "expediente": "2026000129/SERV/HAC",
+    "title": "Servicio de mantenimiento del sistema de control de presencia y de las tabletas de firma electrónica biométrica",
+    "organo_contratacion": "Concejalía Delegada de Modernización Administrativa y Digitalización del Ayuntamiento de Burgos",
+    "region": "PLACSP (Estatal/Adheridas)",
+    "source": "placsp_643",
+    "status_code": "PUB",
+    "lot_id": "2",
+    "lot_title": "Mantenimiento de la aplicación de control de presencia Evalos 8 (Primion-Digitek)",
+    "pbl_sin_iva": 13275.0,
+    "pbl_con_iva": 16062.75,
+    "vec": null,
+    "parent_pbl_sin_iva": null,
+    "cpv_codes": [
+      "72200000",
+      "72267000"
+    ],
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=O9%2BDVW%2BvRuY4NavIWzMcHA%3D%3D",
+    "url_json_licitacio": null,
+    "documents": [
+      {
+        "doc_type": "PCAP",
+        "doc_id": "PCAP.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=%2BMSrXeo9FCIJhH6IctqxW3TyQovt6xMBIk9B5YS7JYAUQV0suLumzgCFNxLMoWXqJrLlt1oQC%2BtUn3EcIyyIkb1qw/DRV%2Bt%2BLPANm%2BPVCbn3GVhXrFFqN7yFncy7YfRK"
+      },
+      {
+        "doc_type": "PPT",
+        "doc_id": "PPT.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=8yDzkIgCD1zxpnb53qIszWxydg1XyYSqCerj1OdqslZPZ66gOw%2B798pFBRYcZqp941l92h4XYb8DS7PMw5doA5zasE8DXFjLn17kOkTX7Dxt/o8fNevwsujgRzaBbugn"
+      },
+      {
+        "doc_type": "ANEXO",
+        "doc_id": "Dec Responsable.doc",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=qfAhUXdnZmfU3kX3pFmG/G2nU0ueqbdZQH921qoB5zmKiK5/f3p5klxJQpUBr4h%2BLW6S8zHx5LBTYEWioO/06ZTDQ%2BRzhIftlBY4IFtNEpXfdyQgZAdTm3EfcUAC7CJ6"
+      },
+      {
+        "doc_type": "ANEXO",
+        "doc_id": "Anexo II.doc",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=VQCBwUsben/Sh0D28rh/f%2BvYJKr10Ac0I0n9cfJe4OBVVjHZhPKi3raep3l1tYgispf06XL5CGL44%2BQ7fyMCWryLCeYxh2DvQg7UxQhPj%2Bd45ClyWkoJ44mKM70IFcOu"
+      },
+      {
+        "doc_type": "ANEXO",
+        "doc_id": "Mod Proposicion.doc",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=/XH%2BSt%2BQ%2BC5f%2BzSqLsdAr0QR3sJna0OdwTAAEHoiqxAESZHa82R5erDsRZIPFG1ezQNLJEdZmnHNHfKlPOGC3bj%2BqrmB0DzW%2B5p4tJyhObjfdyQgZAdTm3EfcUAC7CJ6"
+      }
+    ],
+    "is_cancelled_or_withdrawn": false,
+    "flags": [
+      "Lote 2"
+    ],
+    "tech_prefilter_match": true,
+    "tech_match_reasons": [
+      "CPV:72200000,72267000"
+    ],
+    "budget_band": "within_budget",
+    "decision": "selected",
+    "discard_reason": null,
+    "first_cn_date": "2026-11-24",
+    "deadline_date": "2026-12-10",
+    "deadline_time": "23:59:00"
+  },
+  {
+    "candidate_id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009809",
+    "atom_id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009809",
+    "expediente": "310/26",
+    "title": "Suministro de Licencias DocuWare y bolsa de horas para actuaciones técnicas de la plataforma.",
+    "organo_contratacion": "Junta de Gobierno del Ayuntamiento de Santander",
+    "region": "PLACSP (Estatal/Adheridas)",
+    "source": "placsp_643",
+    "status_code": "PUB",
+    "lot_id": null,
+    "lot_title": null,
+    "pbl_sin_iva": 23170.0,
+    "pbl_con_iva": 28035.7,
+    "vec": 23170.0,
+    "parent_pbl_sin_iva": null,
+    "cpv_codes": [
+      "48218000"
+    ],
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=3eYPthX%2B0J4ZDGvgaZEVxQ%3D%3D",
+    "url_json_licitacio": null,
+    "documents": [
+      {
+        "doc_type": "PCAP",
+        "doc_id": "Pliego de clausulas administrativas particulares.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=fK0uhojQdzpHk8Vw2lCmQOSiuWym3wTLoRJeFxHmrAWmYTqv%2BXpcdB%2B8g3Au7JHDcje16/RuggqotHDsiWeR921ji6hT9b%2BY5C4Yc/ciL1ht/o8fNevwsujgRzaBbugn"
+      },
+      {
+        "doc_type": "PPT",
+        "doc_id": "Pliego de prescripciones tecnicas.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=4gMYFPFbisNH4/nvIJkihwSxBInHFPpFnHGSIzKk4j2azHt1spXCJeG4aCng7VxebkClBoLJ6Mhz6oTt/Oroh69VwHQOHGvSz0uCcW0zvnmB0nvVKRzfe4rpHcnlPhSZ"
+      },
+      {
+        "doc_type": "ANEXO",
+        "doc_id": "Cuadro de caracteristicas.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=4NOq0sGdPZyckAU0h2gir3YP5pCpa6cQG8W252vOBsOHYUBQUPJbXIPU7oHDXjrvzkPKtiij7jQXQ/QN6uEI14CT0UpNA35RUjiSu%2Bb4xzi1aXEvq3KHa/AEHgtDrQw0"
+      },
+      {
+        "doc_type": "ANEXO",
+        "doc_id": "Anexos.pdf",
+        "title": null,
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Ni8vmjYGnY7TfhTmvCJxkJ1/hkVI1hxfUJlqfIu3oKVU/eyp%2BjN70DX7XR7x02Q38bJajAr3gaWgGEz8nOAqLXDQuhGXQZRR12JyDauA6EP3GVhXrFFqN7yFncy7YfRK"
+      }
+    ],
+    "is_cancelled_or_withdrawn": false,
+    "flags": [],
+    "tech_prefilter_match": true,
+    "tech_match_reasons": [
+      "CPV:48218000"
+    ],
+    "budget_band": "within_budget",
+    "decision": "selected",
+    "discard_reason": null,
+    "first_cn_date": "2026-11-24",
+    "deadline_date": "2026-12-10",
+    "deadline_time": "23:59:00"
+  }
+]

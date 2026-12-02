@@ -1,0 +1,29 @@
+[project]
+name = "licitaciones"
+version = "0.1.0"
+description = "Pipeline de extracción, filtrado y análisis de licitaciones públicas en España"
+readme = "SPECS.md"
+requires-python = ">=3.11"
+dependencies = [
+    "lxml>=5.0",
+    "httpx>=0.27",
+    "pydantic>=2.0",
+    "pymupdf>=1.24",
+    "pdfplumber>=0.11",
+    "python-docx>=1.1",
+    "pytest>=8.0",
+]
+
+[project.scripts]
+licitaciones = "licitaciones.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/licitaciones"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
