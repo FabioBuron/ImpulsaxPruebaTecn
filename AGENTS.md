@@ -2,7 +2,7 @@
 
 ## 1. Arquitectura y Estructura del Repositorio
 
-- [SPECS.md](file:///home/fabio/projects/licitaciones/SPECS.md): fuente de verdad funcional y técnica del proyecto. Léela antes de modificar cualquier fase.
+- [SPECS.md](./SPECS.md): fuente de verdad funcional y técnica del proyecto. Léela antes de modificar cualquier fase.
 - `src/licitaciones/`: código fuente Python (`>=3.11`, gestionado con `uv`).
   - `config.py`: parámetros de ejecución (`--date`, `--max-budget`, `--budget-buffer`, `--topic`, `--tz` y `LICIT_*`).
   - `models.py`: esquemas Pydantic de licitaciones, lotes, documentos, auditoría y ficha final.

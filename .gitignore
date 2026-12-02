@@ -1,4 +1,7 @@
 .venv/
+.env
+.env.*
+!.env.example
 data/raw/
 __pycache__/
 *.py[cod]

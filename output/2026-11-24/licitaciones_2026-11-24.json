@@ -616,7 +616,7 @@
     "baremo": {
       "puntuacion_maxima_declarada": 100.0,
       "criterios": [],
-      "formula_precio_literal": "P = 75 * (PL - Pov) / (PL - Pob) (hasta 75 pts precio + 20 pts experiencia DocuWare on-premise + 5 pts técnicos certificados; excluida post-PPT por renovación de licencias).",
+      "formula_precio_literal": "P = 75 * (PL - Pov) / (PL - Pob) (hasta 75 pts precio + 25 pts experiencia DocuWare [10 años partner + 10 entornos on-premise + 5 técnicos certificados] = 100 pts; excluida post-PPT por renovación de licencias).",
       "criterio_anormalidad_baja_temeraria": "Oferta inferior en más de 10 unidades porcentuales a la media aritmética de las ofertas admitidas (Cuadro Apartado 18, p. 11).",
       "citas": [
         "Cuadro_de_caracteristicas.pdf, Apartados 15 y 18, pp. 8-11"
